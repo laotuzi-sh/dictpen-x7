@@ -1,0 +1,36 @@
+stress start 2026-11-28 18:00:13
+--- shot 1 rc=0 18:00:21 ---
+PHOTO begin
+PHOTO 5MP got=1 2592x1944
+PHOTO /userdisk/photos/IMG_20261128_180016_903.jpg 2592x1944 write=1 510ms
+)PHOTO sensor exp=1829 again=2638 dgain=-1 focus=40
+RAW saved /userdisk/photos/IMG_20261128_180016_903.raw 6469632 bytes
+DNG gray R/G/B=147.4/179.9/120.2 neutral=0.8193,1,0.6682
+DNG ok /userdisk/photos/IMG_20261128_180016_903.dng 2592x1944 bytes=10078644
+PHOTO raw=0 904ms
+--- rec 1 rc=0 18:00:29 ---
+REC start /userdisk/videos/VID_20261128_180022_900.h264 640x480
+preview fps=28.1
+REC stop 3.0s frames=85 fps=28 bytes=725344 -> /userdisk/videos/VID_20261128_180022_900.h264
+--- shot 2 rc=0 18:00:37 ---
+PHOTO begin
+PHOTO 5MP got=1 2592x1944
+PHOTO /userdisk/photos/IMG_20261128_180032_559.jpg 2592x1944 write=1 520ms
+)PHOTO sensor exp=1829 again=3326 dgain=-1 focus=32
+RAW saved /userdisk/photos/IMG_20261128_180032_559.raw 6469632 bytes
+DNG gray R/G/B=176.6/218.0/138.0 neutral=0.8101,1,0.6330
+DNG ok /userdisk/photos/IMG_20261128_180032_559.dng 2592x1944 bytes=10078644
+PHOTO raw=0 892ms
+--- rec 2 rc=0 18:00:44 ---
+REC start /userdisk/videos/VID_20261128_180038_454.h264 640x480
+preview fps=29.7
+REC stop 3.0s frames=90 fps=30 bytes=383219 -> /userdisk/videos/VID_20261128_180038_454.h264
+--- shot 3 rc=0 18:00:52 ---
+PHOTO begin
+PHOTO 5MP got=1 2592x1944
+PHOTO /userdisk/photos/IMG_20261128_180047_992.jpg 2592x1944 write=1 514ms
+)PHOTO sensor exp=1829 again=2975 dgain=-1 focus=0
+RAW saved /userdisk/photos/IMG_20261128_180047_992.raw 6469632 bytes
+DNG gray R/G/B=161.8/198.7/128.8 neutral=0.8141,1,0.6483
+DNG ok /userdisk/photos/IMG_20261128_180047_992.dng 2592x1944 bytes=10078644
+PHOTO raw=0 912ms

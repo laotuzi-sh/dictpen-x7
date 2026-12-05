@@ -1,0 +1,157 @@
+---- camera start 2026-11-27 21:08:33 ----
+---- camera start 2026-11-27 21:08:48 ----
+21:08:50 fps=27.9 frames=28 poll=0.0/0 dq=0.0/0 blit=6.5/7 enc=19.3/38 pres=9.3/13 slow=0
+21:08:51 fps=27.6 frames=28 poll=0.0/0 dq=0.0/0 blit=6.5/7 enc=18.3/32 pres=11.2/13 slow=0
+---- camera start 2026-11-27 21:18:19 ----
+21:18:20 fps=33.5 frames=34 poll=2.9/9 dq=0.0/0 blit=6.3/7 enc=0.0/0 pres=7.4/12 slow=0
+21:18:21 fps=29.6 frames=30 poll=3.0/5 dq=0.0/0 blit=6.3/6 enc=0.0/0 pres=7.0/7 slow=0
+21:18:22 fps=30.6 frames=31 poll=3.4/17 dq=0.0/0 blit=6.3/6 enc=0.0/0 pres=7.1/10 slow=0
+21:18:23 fps=29.6 frames=30 poll=2.9/5 dq=0.0/0 blit=6.3/6 enc=0.0/0 pres=7.0/7 slow=0
+21:18:24 fps=30.6 frames=31 poll=2.9/5 dq=0.0/0 blit=6.3/6 enc=0.0/0 pres=7.0/7 slow=0
+---- camera start 2026-11-28 11:11:02 ----
+---- camera start 2026-11-28 11:11:33 ----
+---- camera start 2026-11-28 11:11:41 ----
+11:11:42 fps=31.0 frames=31 poll=0.5/3 dq=0.0/0 blit=6.4/7 enc=14.2/30 pres=10.3/13 slow=0
+11:11:43 fps=30.0 frames=30 poll=2.2/3 dq=0.0/0 blit=6.3/6 enc=11.4/16 pres=13.1/16 slow=0
+11:11:44 fps=30.2 frames=31 poll=2.4/4 dq=0.0/0 blit=6.3/6 enc=10.9/15 pres=12.9/13 slow=0
+---- camera start 2026-11-28 11:11:48 ----
+---- camera start 2026-11-28 11:11:56 ----
+11:11:57 fps=31.5 frames=32 poll=0.1/1 dq=0.0/0 blit=6.4/7 enc=14.3/32 pres=10.1/13 slow=0
+11:11:58 fps=30.0 frames=30 poll=2.3/3 dq=0.0/0 blit=6.3/6 enc=10.9/16 pres=12.9/13 slow=0
+---- camera start 2026-11-28 11:12:03 ----
+---- camera start 2026-11-28 11:12:11 ----
+11:12:13 fps=29.7 frames=30 poll=0.0/0 dq=0.0/0 blit=6.5/7 enc=17.2/32 pres=9.1/13 slow=0
+11:12:14 fps=31.0 frames=32 poll=0.0/0 dq=0.0/0 blit=6.5/7 enc=16.0/22 pres=9.5/13 slow=0
+---- camera start 2026-11-28 11:12:19 ----
+---- camera start 2026-11-28 18:00:14 ----
+---- camera start 2026-11-28 18:00:22 ----
+18:00:23 fps=29.1 frames=30 poll=0.0/0 dq=0.0/0 blit=6.3/7 enc=19.3/37 pres=7.7/12 slow=0
+18:00:24 fps=30.0 frames=30 poll=0.0/0 dq=0.0/0 blit=6.3/7 enc=19.2/21 pres=7.6/9 slow=0
+---- camera start 2026-11-28 18:00:29 ----
+---- camera start 2026-11-28 18:00:37 ----
+18:00:39 fps=27.9 frames=28 poll=0.0/0 dq=0.0/0 blit=6.4/7 enc=19.6/39 pres=9.2/13 slow=0
+18:00:40 fps=30.1 frames=31 poll=0.0/0 dq=0.0/0 blit=6.4/7 enc=17.0/29 pres=9.5/13 slow=0
+---- camera start 2026-11-28 18:00:45 ----
+---- camera start 2026-11-28 18:00:53 ----
+18:00:55 fps=27.6 frames=28 poll=0.0/0 dq=0.0/0 blit=6.7/9 enc=20.2/39 pres=8.7/22 slow=0
+18:00:56 fps=31.0 frames=31 poll=0.0/0 dq=0.0/0 blit=6.6/7 enc=17.0/23 pres=8.5/13 slow=0
+---- camera start 2026-11-28 18:12:02 ----
+---- camera start 2026-11-28 18:12:10 ----
+---- camera start 2026-11-28 18:12:18 ----
+---- camera start 2026-11-28 18:12:26 ----
+---- camera start 2026-11-28 18:12:34 ----
+---- camera start 2026-11-28 18:12:42 ----
+---- camera start 2026-11-28 18:24:33 ----
+18:24:35 fps=22.3 frames=23 poll=0.0/0 dq=0.0/0 blit=6.7/7 enc=26.2/42 pres=10.9/17 slow=0
+18:24:36 fps=29.1 frames=30 poll=0.0/0 dq=0.0/0 blit=6.4/7 enc=19.9/29 pres=7.8/12 slow=0
+18:24:37 fps=31.3 frames=32 poll=0.4/3 dq=0.0/0 blit=6.4/7 enc=14.6/24 pres=10.3/14 slow=0
+18:24:38 fps=30.1 frames=31 poll=2.0/3 dq=0.0/0 blit=6.3/6 enc=11.8/12 pres=12.7/13 slow=0
+18:24:39 fps=30.1 frames=31 poll=1.5/3 dq=0.0/0 blit=6.3/7 enc=13.6/24 pres=11.5/13 slow=0
+18:24:40 fps=30.0 frames=31 poll=2.3/3 dq=0.0/0 blit=6.3/6 enc=11.6/13 pres=12.7/13 slow=0
+18:24:41 fps=30.2 frames=31 poll=1.3/3 dq=0.0/0 blit=6.3/7 enc=13.6/24 pres=11.7/16 slow=0
+18:24:42 fps=30.1 frames=31 poll=3.2/4 dq=0.0/0 blit=6.3/6 enc=10.7/11 pres=12.7/13 slow=0
+18:24:43 fps=30.1 frames=31 poll=2.5/3 dq=0.0/0 blit=6.3/6 enc=12.3/23 pres=11.9/13 slow=0
+18:24:44 fps=29.8 frames=30 poll=3.2/4 dq=0.0/0 blit=6.3/6 enc=11.2/23 pres=12.6/13 slow=0
+18:24:45 fps=30.3 frames=31 poll=2.5/4 dq=0.0/0 blit=6.3/6 enc=12.0/23 pres=12.0/13 slow=0
+18:24:46 fps=29.8 frames=30 poll=2.9/4 dq=0.0/0 blit=6.3/6 enc=11.6/23 pres=12.4/13 slow=0
+18:24:47 fps=30.4 frames=31 poll=2.5/4 dq=0.0/0 blit=6.3/6 enc=11.6/18 pres=12.2/13 slow=0
+18:24:48 fps=29.8 frames=30 poll=3.0/4 dq=0.0/0 blit=6.3/6 enc=11.8/23 pres=12.1/13 slow=0
+18:24:49 fps=30.4 frames=31 poll=2.7/4 dq=0.0/0 blit=6.3/6 enc=11.3/18 pres=12.3/13 slow=0
+18:24:50 fps=29.8 frames=30 poll=2.9/4 dq=0.0/0 blit=6.3/6 enc=12.0/24 pres=12.0/13 slow=0
+18:24:51 fps=30.3 frames=31 poll=2.8/3 dq=0.0/0 blit=6.3/6 enc=11.1/16 pres=12.5/13 slow=0
+18:24:52 fps=29.8 frames=30 poll=2.3/3 dq=0.0/0 blit=6.3/7 enc=12.8/24 pres=11.8/13 slow=0
+18:24:53 fps=30.3 frames=31 poll=1.8/3 dq=0.0/0 blit=6.3/6 enc=12.3/18 pres=12.2/13 slow=0
+18:24:54 fps=30.0 frames=30 poll=2.1/4 dq=0.0/0 blit=6.3/6 enc=12.8/23 pres=11.9/13 slow=0
+18:24:55 fps=30.2 frames=31 poll=2.9/4 dq=0.0/0 blit=6.3/6 enc=10.9/13 pres=12.7/13 slow=0
+18:24:56 fps=30.1 frames=31 poll=2.4/4 dq=0.0/0 blit=6.3/6 enc=12.3/23 pres=12.0/14 slow=0
+18:24:57 fps=30.1 frames=31 poll=3.2/4 dq=0.0/0 blit=6.3/6 enc=10.7/11 pres=12.7/13 slow=0
+18:24:58 fps=30.0 frames=30 poll=1.7/3 dq=0.0/0 blit=6.3/7 enc=13.4/24 pres=11.5/13 slow=0
+18:24:59 fps=30.2 frames=31 poll=2.2/3 dq=0.0/0 blit=6.3/6 enc=11.6/13 pres=12.7/13 slow=0
+18:25:00 fps=30.0 frames=30 poll=1.6/3 dq=0.0/0 blit=6.3/7 enc=13.7/24 pres=11.4/13 slow=0
+18:25:01 fps=30.2 frames=31 poll=2.2/3 dq=0.0/0 blit=6.3/6 enc=11.7/13 pres=12.7/13 slow=0
+18:25:02 fps=30.1 frames=31 poll=1.6/3 dq=0.0/0 blit=6.3/7 enc=13.5/24 pres=11.5/13 slow=0
+18:25:03 fps=30.1 frames=31 poll=2.3/3 dq=0.0/0 blit=6.3/6 enc=11.6/12 pres=12.7/13 slow=0
+18:25:04 fps=30.1 frames=31 poll=1.5/3 dq=0.0/0 blit=6.3/7 enc=13.5/24 pres=11.6/13 slow=0
+18:25:05 fps=29.8 frames=30 poll=0.2/2 dq=0.0/0 blit=6.6/8 enc=17.2/24 pres=9.3/15 slow=0
+18:25:06 fps=29.9 frames=30 poll=0.0/0 dq=0.0/0 blit=6.6/7 enc=19.5/26 pres=7.1/10 slow=0
+18:25:07 fps=28.0 frames=28 poll=0.0/0 dq=0.0/0 blit=6.9/7 enc=19.8/23 pres=8.8/13 slow=0
+18:25:08 fps=23.3 frames=24 poll=0.0/0 dq=0.0/0 blit=6.8/7 enc=26.2/31 pres=9.6/13 slow=0
+18:25:09 fps=21.6 frames=22 poll=0.0/0 dq=0.0/0 blit=6.6/7 enc=30.1/33 pres=9.2/13 slow=0
+18:25:10 fps=24.8 frames=25 poll=0.0/0 dq=0.0/0 blit=6.6/7 enc=25.0/31 pres=8.5/13 slow=0
+18:25:11 fps=29.1 frames=30 poll=0.0/0 dq=0.0/0 blit=6.7/7 enc=19.8/24 pres=7.7/13 slow=0
+18:25:12 fps=26.8 frames=27 poll=0.0/0 dq=0.0/0 blit=6.7/7 enc=22.0/27 pres=8.5/13 slow=0
+18:25:13 fps=22.3 frames=23 poll=0.0/0 dq=0.0/0 blit=6.5/7 enc=28.9/32 pres=9.1/13 slow=0
+18:25:14 fps=27.5 frames=28 poll=0.0/0 dq=0.0/0 blit=6.7/7 enc=20.8/29 pres=8.6/13 slow=0
+18:25:15 fps=28.2 frames=29 poll=0.0/0 dq=0.0/0 blit=6.6/7 enc=20.4/29 pres=8.1/13 slow=0
+18:25:16 fps=30.2 frames=31 poll=0.0/0 dq=0.0/0 blit=6.3/7 enc=19.3/21 pres=7.2/8 slow=0
+18:25:17 fps=30.1 frames=31 poll=0.0/0 dq=0.0/0 blit=6.3/7 enc=19.4/25 pres=7.3/10 slow=0
+18:25:18 fps=31.1 frames=32 poll=0.0/0 dq=0.0/0 blit=6.4/7 enc=16.7/20 pres=8.8/13 slow=0
+18:25:19 fps=30.0 frames=30 poll=0.2/1 dq=0.0/0 blit=6.3/6 enc=17.3/24 pres=9.3/13 slow=0
+18:25:21 fps=30.4 frames=31 poll=0.2/2 dq=0.0/0 blit=6.3/6 enc=16.1/20 pres=10.0/13 slow=0
+18:25:22 fps=30.1 frames=31 poll=0.0/0 dq=0.0/0 blit=6.3/6 enc=16.4/24 pres=10.3/13 slow=0
+18:25:23 fps=30.1 frames=31 poll=0.9/2 dq=0.0/0 blit=6.3/6 enc=12.9/14 pres=12.8/13 slow=0
+18:25:24 fps=30.1 frames=31 poll=0.6/2 dq=0.0/0 blit=6.3/6 enc=14.5/24 pres=11.5/13 slow=0
+18:25:25 fps=30.0 frames=31 poll=0.8/3 dq=0.0/0 blit=6.3/6 enc=13.3/16 pres=12.6/13 slow=0
+18:25:26 fps=29.9 frames=30 poll=0.1/1 dq=0.0/0 blit=6.5/7 enc=17.6/25 pres=9.1/13 slow=0
+18:25:27 fps=25.8 frames=27 poll=0.0/0 dq=0.0/0 blit=7.0/8 enc=22.6/32 pres=8.9/13 slow=0
+18:25:28 fps=21.6 frames=22 poll=0.0/0 dq=0.0/0 blit=6.8/8 enc=29.8/35 pres=9.4/13 slow=0
+18:25:29 fps=22.4 frames=23 poll=0.0/0 dq=0.0/0 blit=6.8/7 enc=27.6/31 pres=9.8/13 slow=0
+18:25:30 fps=26.8 frames=28 poll=0.0/0 dq=0.0/0 blit=6.9/8 enc=21.1/33 pres=9.1/13 slow=0
+18:25:31 fps=27.7 frames=28 poll=0.0/0 dq=0.0/0 blit=6.7/8 enc=20.5/31 pres=8.6/13 slow=0
+18:25:32 fps=28.0 frames=28 poll=0.0/0 dq=0.0/0 blit=6.6/8 enc=20.4/33 pres=8.6/13 slow=0
+18:25:33 fps=31.4 frames=32 poll=0.4/2 dq=0.0/0 blit=6.5/7 enc=14.0/18 pres=10.7/14 slow=0
+18:25:34 fps=29.9 frames=30 poll=1.3/2 dq=0.0/0 blit=6.4/7 enc=13.7/25 pres=11.7/13 slow=0
+18:25:35 fps=30.3 frames=31 poll=1.6/3 dq=0.0/0 blit=6.4/7 enc=12.4/17 pres=12.4/13 slow=0
+18:25:36 fps=30.0 frames=30 poll=0.8/4 dq=0.0/0 blit=6.3/7 enc=15.4/24 pres=10.5/17 slow=0
+18:25:37 fps=30.2 frames=31 poll=2.9/4 dq=0.0/0 blit=6.3/6 enc=10.8/12 pres=12.7/13 slow=0
+18:25:38 fps=30.1 frames=31 poll=2.3/4 dq=0.0/0 blit=6.3/6 enc=12.4/23 pres=11.9/13 slow=0
+18:25:39 fps=30.1 frames=31 poll=3.1/4 dq=0.0/0 blit=6.3/6 enc=10.8/11 pres=12.7/13 slow=0
+18:25:40 fps=30.1 frames=31 poll=2.5/4 dq=0.0/0 blit=6.3/6 enc=12.2/23 pres=11.9/13 slow=0
+18:25:41 fps=30.1 frames=31 poll=3.0/4 dq=0.0/0 blit=6.3/6 enc=10.8/11 pres=12.8/13 slow=0
+18:25:42 fps=30.1 frames=31 poll=2.4/4 dq=0.0/0 blit=6.3/6 enc=12.3/23 pres=11.9/13 slow=0
+18:25:43 fps=30.1 frames=31 poll=3.1/4 dq=0.0/0 blit=6.3/6 enc=10.8/11 pres=12.7/13 slow=0
+18:25:44 fps=30.1 frames=31 poll=2.4/4 dq=0.0/0 blit=6.3/6 enc=12.3/23 pres=11.9/13 slow=0
+18:25:45 fps=30.1 frames=31 poll=3.0/4 dq=0.0/0 blit=6.3/6 enc=10.8/11 pres=12.8/13 slow=0
+18:25:46 fps=30.1 frames=31 poll=2.4/4 dq=0.0/0 blit=6.3/6 enc=12.4/23 pres=11.9/13 slow=0
+18:25:47 fps=30.1 frames=31 poll=2.6/4 dq=0.0/0 blit=6.3/7 enc=11.2/12 pres=12.8/14 slow=0
+18:25:48 fps=30.1 frames=31 poll=2.4/4 dq=0.0/0 blit=6.3/6 enc=12.4/24 pres=11.9/13 slow=0
+18:25:49 fps=30.1 frames=31 poll=3.0/4 dq=0.0/0 blit=6.3/6 enc=10.9/12 pres=12.8/13 slow=0
+18:25:50 fps=30.1 frames=31 poll=1.4/3 dq=0.0/0 blit=6.4/7 enc=13.6/24 pres=11.5/13 slow=0
+18:25:51 fps=30.1 frames=31 poll=3.1/4 dq=0.0/0 blit=6.3/6 enc=10.7/11 pres=12.7/13 slow=0
+18:25:52 fps=30.1 frames=31 poll=2.4/3 dq=0.0/0 blit=6.3/6 enc=12.3/23 pres=11.9/13 slow=0
+18:25:53 fps=30.1 frames=31 poll=3.1/3 dq=0.0/0 blit=6.3/6 enc=10.8/11 pres=12.7/13 slow=0
+18:25:54 fps=30.1 frames=31 poll=2.4/4 dq=0.0/0 blit=6.3/6 enc=12.3/23 pres=11.9/13 slow=0
+18:25:55 fps=30.1 frames=31 poll=3.1/3 dq=0.0/0 blit=6.3/6 enc=10.8/11 pres=12.7/13 slow=0
+18:25:56 fps=30.1 frames=31 poll=2.2/3 dq=0.0/0 blit=6.3/6 enc=12.8/23 pres=11.6/13 slow=0
+18:25:57 fps=30.1 frames=31 poll=2.2/3 dq=0.0/0 blit=6.3/7 enc=11.6/13 pres=12.8/14 slow=0
+18:25:59 fps=30.1 frames=31 poll=1.5/2 dq=0.0/0 blit=6.3/7 enc=13.5/24 pres=11.6/13 slow=0
+18:26:00 fps=30.1 frames=31 poll=2.3/3 dq=0.0/0 blit=6.3/6 enc=11.6/12 pres=12.7/13 slow=0
+18:26:01 fps=30.1 frames=31 poll=1.1/2 dq=0.0/0 blit=6.3/7 enc=14.1/24 pres=11.4/14 slow=0
+18:26:02 fps=29.9 frames=30 poll=2.2/3 dq=0.0/0 blit=6.3/6 enc=12.1/24 pres=12.5/13 slow=0
+18:26:03 fps=30.3 frames=31 poll=1.1/3 dq=0.0/0 blit=6.4/7 enc=13.5/24 pres=11.7/15 slow=0
+18:26:04 fps=29.7 frames=30 poll=1.9/3 dq=0.0/0 blit=6.3/6 enc=12.6/24 pres=12.4/14 slow=0
+---- camera start 2026-11-28 18:27:37 ----
+18:27:38 fps=29.9 frames=30 poll=0.0/0 dq=0.0/0 blit=6.6/7 enc=16.6/37 pres=9.3/14 slow=0
+18:27:39 fps=31.1 frames=32 poll=1.3/3 dq=0.0/0 blit=6.4/7 enc=13.0/24 pres=11.2/13 slow=0
+---- camera start 2026-11-28 18:27:51 ----
+---- camera start 2026-11-28 18:27:59 ----
+---- camera start 2026-11-28 18:28:07 ----
+---- camera start 2026-11-28 18:28:15 ----
+---- camera start 2026-11-28 18:28:23 ----
+---- camera start 2026-11-28 18:28:31 ----
+---- camera start 2026-11-28 18:30:43 ----
+---- camera start 2026-11-28 18:30:51 ----
+---- camera start 2026-11-28 18:30:59 ----
+---- camera start 2026-11-28 18:31:07 ----
+---- camera start 2026-11-28 18:31:15 ----
+---- camera start 2026-11-28 18:31:23 ----
+---- camera start 2026-11-28 18:54:10 ----
+18:54:11 fps=25.7 frames=26 poll=0.0/0 dq=0.0/0 blit=6.5/7 enc=23.2/31 pres=8.4/12 slow=0
+18:54:12 fps=29.1 frames=30 poll=0.0/0 dq=0.0/0 blit=6.3/7 enc=19.4/29 pres=8.4/13 slow=0
+18:54:14 fps=29.0 frames=30 poll=0.0/0 dq=0.0/0 blit=6.7/8 enc=19.8/24 pres=7.8/14 slow=0
+18:54:15 fps=29.9 frames=30 poll=0.0/0 dq=0.0/0 blit=6.9/7 enc=17.5/24 pres=8.7/12 slow=0
+---- camera start 2026-11-28 18:54:25 ----
+18:54:27 fps=21.7 frames=22 poll=0.0/0 dq=0.0/0 blit=6.7/7 enc=28.7/35 pres=9.7/13 slow=0
+18:54:28 fps=20.7 frames=21 poll=0.0/0 dq=0.0/0 blit=6.7/8 enc=31.4/35 pres=10.0/16 slow=0
+18:54:29 fps=21.1 frames=22 poll=0.0/0 dq=0.0/0 blit=6.7/7 enc=31.0/35 pres=9.3/13 slow=0
+---- camera start 2026-11-28 18:54:56 ----

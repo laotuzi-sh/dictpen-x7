@@ -1,0 +1,24 @@
+# 统一换行符：Shell / Python / C / 文档一律 LF，Windows 脚本用 CRLF
+* text=auto eol=lf
+
+*.sh    text eol=lf
+*.py    text eol=lf
+*.c     text eol=lf
+*.cpp   text eol=lf
+*.h     text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.dts   text eol=lf
+*.log   text eol=lf
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# 二进制
+*.img   binary
+*.bin   binary
+*.ko    binary
+*.dtb   binary
+*.so    binary
+*.jpg   binary
+*.png   binary

@@ -1,0 +1,38 @@
+# 忽略构建产物与体积较大的中间文件
+*.img
+*.bin
+*.dtb
+*.ko
+*.o
+*.a
+*.so
+*.so.*
+*.exe
+*.new
+*.health
+*.h264
+*.mp4
+*.jpg
+*.png
+*.dng
+*.raw
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+
+# 本地环境与凭据（永远不要提交）
+.venv/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.env
+.env.*
+secrets.*
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini

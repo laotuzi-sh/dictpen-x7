@@ -1,0 +1,12 @@
+# 弱网测试：把有道相关域名指向本机，经 SSH 反向隧道（443）送到笔记本代理
+127.0.0.1	hardware-app.youdao.com
+127.0.0.1	rlogs.youdao.com
+127.0.0.1	dict.youdao.com
+127.0.0.1	hardware-push-server.youdao.com
+127.0.0.1	hardware-iot.youdao.com
+127.0.0.1	dictpen-appstore.youdao.com
+127.0.0.1	api-overmind.youdao.com
+127.0.0.1	ai-bookcenter.youdao.com
+127.0.0.1	ydhardwarebusiness.nosdn.127.net
+127.0.0.1	shared.ydstatic.com
+127.0.0.1	shared-https.ydstatic.com
