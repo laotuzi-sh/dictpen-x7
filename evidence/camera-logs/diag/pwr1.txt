@@ -1,0 +1,28 @@
+=== CORES ===
+1
+miniapp-20261120125953.dmp
+=== APPLOG ===
+YD_PEN_APP.log
+SoundPlayer.log
+DictPen_20261120_210105.log
+SoundRecord.log
+=== PRINTK ===
+0	4	1	7
+=== CONSOLE ===
+console=ttyFIQ0
+=== GOV ===
+userspace
+408000
+=== WPA ===
+/etc/wpa_supplicant.conf
+=== PIDS ===
+222  
+421 -c /usr/bin/rkaiq_3A_server
+422  
+423 -t rkaiq_3A
+741 /bin/sh /usr/bin/runSoundRecord
+773 /oem/YoudaoDictPen/output/SoundRecord 
+1154 --profile=a2dp-source --profile=hfp-ag
+2090  
+=== UPTIME ===
+ 21:04:18  up   0:03,  0 users,  load average: 5.00, 2.20, 0.83

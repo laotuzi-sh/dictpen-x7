@@ -1,0 +1,35 @@
+rawstress cycles=5
+--- cycle 1 ---
+ISP vga-before 640x480 frames=25 fps=20.8
+ISP 5mp        2592x1944 frames=17 fps=17.0
+raw S_FMT busy, retry 1
+RAW fmt 2592x1944 stride=3328 size=6469632
+RAW frames=5
+ISP vga-after  640x480 frames=33 fps=22.0
+--- cycle 2 ---
+ISP vga-before 640x480 frames=26 fps=21.7
+ISP 5mp        2592x1944 frames=18 fps=18.0
+RAW fmt 2592x1944 stride=3328 size=6469632
+RAW frames=5
+ISP vga-after  640x480 frames=33 fps=22.0
+--- cycle 3 ---
+ISP vga-before 640x480 frames=25 fps=20.8
+ISP 5mp        2592x1944 frames=18 fps=18.0
+raw S_FMT busy, retry 1
+RAW fmt 2592x1944 stride=3328 size=6469632
+RAW frames=5
+ISP vga-after  640x480 frames=33 fps=22.0
+--- cycle 4 ---
+ISP vga-before 640x480 frames=26 fps=21.7
+ISP 5mp        2592x1944 frames=18 fps=18.0
+raw S_FMT busy, retry 1
+RAW fmt 2592x1944 stride=3328 size=6469632
+RAW frames=5
+ISP vga-after  640x480 frames=33 fps=22.0
+--- cycle 5 ---
+ISP vga-before 640x480 frames=26 fps=21.7
+ISP 5mp        2592x1944 frames=18 fps=18.0
+raw S_FMT busy, retry 1
+RAW fmt 2592x1944 stride=3328 size=6469632
+RAW frames=5
+ISP vga-after  640x480 frames=32 fps=21.3

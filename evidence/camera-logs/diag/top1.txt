@@ -1,0 +1,165 @@
+Mem: 595264K used, 421024K free, 226476K shrd, 1924K buff, 337864K cached
+CPU: 15.6% usr 11.7% sys  0.0% nic 66.6% idle  1.9% io  0.0% irq  3.9% sirq
+Load average: 4.33 2.19 0.85 2/262 2991
+  PID  PPID USER     STAT   VSZ %VSZ CPU %CPU COMMAND
+ 2990  2989 root     R<    3060  0.3   3  5.8 top -b -n 2 -d 6
+ 2985  2984 root     S<    6756  0.6   1  3.9 gst-inspect-1.0 mpph264enc
+   68     2 root     IW<      0  0.0   0  1.9 [kworker/0:1H-kb]
+  222     1 root     S<   2811m281.1   2  0.0 /usr/bin/miniapp
+  350   333 root     S     804m 80.4   3  0.0 {main} /oem/YoudaoDictPen/output/SoundPlayer
+  422   421 root     S     663m 66.3   2  0.0 /usr/bin/rkaiq_3A_server
+  773   741 root     S     472m 47.2   2  0.0 {main} /oem/YoudaoDictPen/output/SoundRecord
+ 1869     1 root     S<    309m 30.9   1  0.0 /usr/bin/adbd
+ 2090     1 root     S<    166m 16.6   0  0.0 /usr/bin/rkaiq_3A_server
+ 1154  1073 root     S     152m 15.2   3  0.0 /usr/bin/bluealsa --profile=a2dp-source --profile=hfp-ag --a2dp-volume --sbc-quality=0
+ 1441  1089 root     S     152m 15.2   1  0.0 /usr/bin/bt-manager 0
+ 1883     1 root     S<    103m 10.3   1  0.0 /usr/bin/mtp-server
+  534   451 root     S    90948  8.8   0  0.0 /usr/bin/wifi-manager 0
+  374   334 root     S    77044  7.5   0  0.0 /usr/bin/sysconfig-manager <DEVICE_SERIAL> OVERHEAD_Y01_SKU_CHN_PRO
+ 1051  1027 root     S    73032  7.1   1  0.0 ntpd -gq
+ 1060  1043 root     S    28620  2.7   1  0.0 /usr/bin/input_subsytem_monitor
+ 1253     1 root     S    26728  2.6   3  0.0 input-event-daemon -v
+ 1144  1114 root     S    21200  2.0   2  0.0 /usr/bin/ota_mgr
+ 2991  2985 root     D<   16012  1.5   2  0.0 /lib64/../libexec/gstreamer-1.0/gst-plugin-scanner -l /usr/bin/gst-inspect-1.0
+  524   450 root     S     7276  0.7   1  0.0 /usr/sbin/wpa_supplicant -Dnl80211 -iwlan0 -c/userdata/cfg/wpa_supplicant.conf
+ 1052  1027 root     S     7072  0.6   3  0.0 sleep 480
+ 2963  1976 root     S     7072  0.6   3  0.0 sleep 8
+ 2986  2984 root     S<    7072  0.6   2  0.0 head -4
+ 1946     1 root     S     6272  0.6   0  0.0 sshd: /sbin/sshd -f /userdisk/ssh/sshd_config [listener] 0 of 10-100 startups
+ 1405  1057 root     S     6008  0.5   0  0.0 /usr/libexec/bluetooth/bluetoothd -C -n -d -E
+ 1046  1033 root     S     4264  0.4   0  0.0 /usr/bin/ueventmon
+  745     1 root     S     3060  0.3   2  0.0 /sbin/syslogd -n -s 1200 -b 10 -l 7 -O /userdata/syslog/messages
+  423   421 root     S     3060  0.3   0  0.0 logger -t rkaiq_3A
+    1     0 root     S     3060  0.3   1  0.0 init
+  754     1 root     S     3060  0.3   3  0.0 /sbin/klogd -n
+ 1976     1 root     S     3060  0.3   0  0.0 sh /userdisk/net/netwatch.sh
+ 1215     1 root     S     3060  0.3   1  0.0 crond
+ 2889     1 root     S     3060  0.3   1  0.0 -/bin/login
+ 2965  1869 root     S<    3060  0.3   1  0.0 /bin/sh -l -c echo Z3N0LWluc3BlY3QtMS4wIG1wcGgyNjRlbmMgMj4vZGV2L251bGwgfCBoZWFkIC00CnQwPSQoZGF0ZSArJXMlTikKdGltZW91dCAyNSBnc3QtbGF1bmNoLTEuMCAtZSB2NGwyc3JjIGRldmljZT0vZGV2L3ZpZGVvMjkgbnVtLWJ1ZmZlcnM9NzUgISB2aWRlby94LXJhdyxmb3JtYXQ9TlYxMix3aWR0aD0xOTIwLGhlaWdodD0xMDgwLGZyYW1lcmF0ZT0xNS8xICEgbXBwaDI2NGVuYyAhIGgyNjRwYXJzZSAhIG1wNG11eCAhIGZpbGVzaW5rIGxvY2F0aW9uPS91c2VyZGlzay9waG90b3MvZ3N0Lm1wNCAyPiYxI
+ 2969  1869 root     S<    3060  0.3   3  0.0 /bin/sh -l -c echo dG9wIC1iIC1uIDIgLWQgNiA+IC91c2VyZGlzay9kaWFnL3RvcDEudHh0IDI+JjE= | base64 -d | sh
+ 1027     1 root     S     3060  0.3   3  0.0 {watch_ntpd.sh} /bin/sh /usr/bin/watch_ntpd.sh
+ 1089     1 root     S     3060  0.3   0  0.0 {runBtMgr} /bin/sh /usr/bin/runBtMgr
+  333     1 root     S     3060  0.3   2  0.0 {runSoundPlayer} /bin/sh /usr/bin/runSoundPlayer start
+  334     1 root     S     3060  0.3   2  0.0 {runSysconfigMgr} /bin/sh /usr/bin/runSysconfigMgr
+  421     1 root     S     3060  0.3   0  0.0 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+  450     1 root     S     3060  0.3   2  0.0 {runWpas} /bin/sh /usr/bin/runWpas
+  451     1 root     S     3060  0.3   3  0.0 {runWifiMgr} /bin/sh /usr/bin/runWifiMgr
+  741     1 root     S     3060  0.3   1  0.0 {runSoundRecord} /bin/sh /usr/bin/runSoundRecord start
+ 1033     1 root     S     3060  0.3   2  0.0 {run_uevent_moni} /bin/sh /usr/bin/run_uevent_monitor
+ 1043     1 root     S     3060  0.3   1  0.0 {run_input_event} /bin/sh /usr/bin/run_input_event_monitor
+ 1057     1 root     S     3060  0.3   1  0.0 {runBluez} /bin/sh /usr/bin/runBluez
+ 1073     1 root     S     3060  0.3   0  0.0 {runBlueAlsa} /bin/sh /usr/bin/runBlueAlsa
+ 1114     1 root     S     3060  0.3   2  0.0 {runOtaMgr} /bin/sh /usr/bin/runOtaMgr
+ 2984  2965 root     S<    3060  0.3   2  0.0 sh
+ 2989  2969 root     S<    3060  0.3   3  0.0 sh
+ 1159     1 root     S     2812  0.2   1  0.0 /usr/sbin/dnsmasq
+  438     1 dbus     S     2680  0.2   0  0.0 dbus-daemon --system
+ 1010     1 dhcpcd   S     2400  0.2   2  0.0 dhcpcd: [manager] [ip4]
+  149     1 root     S     2276  0.2   3  0.0 ubusd
+ 1011  1010 root     S     2216  0.2   0  0.0 dhcpcd: [privileged proxy]
+ 1012  1010 dhcpcd   S     2208  0.2   0  0.0 dhcpcd: [network proxy]
+ 1013  1010 dhcpcd   S     2208  0.2   0  0.0 dhcpcd: [control proxy]
+ 1385     1 root     S     2088  0.2   3  0.0 hciattach -s 1500000 /dev/ttyS1 bes 1500000 flow nosleep
+   10     2 root     IW       0  0.0   0  0.0 [rcu_sched]
+   70     2 root     SW       0  0.0   0  0.0 [kswapd0]
+   83     2 root     IW       0  0.0   1  0.0 [kworker/1:8-mm_]
+   84     2 root     IW       0  0.0   1  0.0 [kworker/1:9-eve]
+   75     2 root     IW       0  0.0   0  0.0 [kworker/0:3-eve]
+    9     2 root     SW       0  0.0   0  0.0 [ksoftirqd/0]
+   67     2 root     IW       0  0.0   3  0.0 [kworker/u8:1-fl]
+   74     2 root     IW       0  0.0   0  0.0 [kworker/0:2-eve]
+  111     2 root     IW<      0  0.0   3  0.0 [kworker/3:1H-kb]
+    7     2 root     IW       0  0.0   1  0.0 [kworker/u8:0-ev]
+ 1149     2 root     IW<      0  0.0   0  0.0 [kworker/0:2H-kb]
+  375     2 root     IW<      0  0.0   1  0.0 [kworker/1:2H-kb]
+   32     2 root     IW       0  0.0   3  0.0 [kworker/3:1-mm_]
+   96     2 root     IW       0  0.0   3  0.0 [kworker/u8:3-ev]
+  109     2 root     IW<      0  0.0   2  0.0 [kworker/2:1H-kb]
+   87     2 root     IW       0  0.0   2  0.0 [kworker/2:3-mm_]
+  115     2 root     SW       0  0.0   3  0.0 [jbd2/mmcblk0p11]
+ 2603     2 root     IW<      0  0.0   1  0.0 [kworker/1:3H-kb]
+   15     2 root     SW       0  0.0   1  0.0 [ksoftirqd/1]
+   20     2 root     SW       0  0.0   2  0.0 [ksoftirqd/2]
+   25     2 root     SW       0  0.0   3  0.0 [ksoftirqd/3]
+  678     2 root     SW       0  0.0   1  0.0 [jbd2/mmcblk0p12]
+ 1879     2 root     SW       0  0.0   0  0.0 [irq/99-dwc3]
+  243     2 root     SW       0  0.0   3  0.0 [irq/95-Hynitron]
+   11     2 root     SW       0  0.0   0  0.0 [migration/0]
+   90     2 root     IW       0  0.0   1  0.0 [kworker/u8:2-ev]
+    2     0 root     SW       0  0.0   1  0.0 [kthreadd]
+    3     2 root     IW<      0  0.0   0  0.0 [rcu_gp]
+    4     2 root     IW<      0  0.0   0  0.0 [rcu_par_gp]
+    5     2 root     IW       0  0.0   0  0.0 [kworker/0:0-eve]
+    6     2 root     IW<      0  0.0   0  0.0 [kworker/0:0H-ev]
+    8     2 root     IW<      0  0.0   0  0.0 [mm_percpu_wq]
+   12     2 root     SW       0  0.0   0  0.0 [cpuhp/0]
+   13     2 root     SW       0  0.0   1  0.0 [cpuhp/1]
+   14     2 root     SW       0  0.0   1  0.0 [migration/1]
+   16     2 root     IW       0  0.0   1  0.0 [kworker/1:0-eve]
+   17     2 root     IW<      0  0.0   1  0.0 [kworker/1:0H-kb]
+   18     2 root     SW       0  0.0   2  0.0 [cpuhp/2]
+   19     2 root     SW       0  0.0   2  0.0 [migration/2]
+   21     2 root     IW       0  0.0   2  0.0 [kworker/2:0-rcu]
+   22     2 root     IW<      0  0.0   2  0.0 [kworker/2:0H-kb]
+   23     2 root     SW       0  0.0   3  0.0 [cpuhp/3]
+   24     2 root     SW       0  0.0   3  0.0 [migration/3]
+   26     2 root     IW       0  0.0   3  0.0 [kworker/3:0-eve]
+   27     2 root     IW<      0  0.0   3  0.0 [kworker/3:0H-kb]
+   28     2 root     SW       0  0.0   0  0.0 [kdevtmpfs]
+   29     2 root     IW       0  0.0   0  0.0 [kworker/0:1-eve]
+   30     2 root     IW       0  0.0   2  0.0 [kworker/2:1-eve]
+   31     2 root     IW       0  0.0   1  0.0 [kworker/1:1-eve]
+   33     2 root     SW       0  0.0   3  0.0 [oom_reaper]
+   34     2 root     IW<      0  0.0   2  0.0 [writeback]
+   63     2 root     IW<      0  0.0   3  0.0 [kblockd]
+   64     2 root     SW       0  0.0   2  0.0 [kconsole]
+   65     2 root     IW<      0  0.0   3  0.0 [devfreq_wq]
+   66     2 root     SW       0  0.0   2  0.0 [watchdogd]
+   69     2 root     SW       0  0.0   0  0.0 [irq/55-rockchip]
+   71     2 root     IW<      0  0.0   1  0.0 [kworker/u9:0-hc]
+   73     2 root     SW       0  0.0   1  0.0 [hwrng]
+   76     2 root     SW       0  0.0   2  0.0 [irq/64-rk817]
+   77     2 root     IW       0  0.0   1  0.0 [kworker/1:2-eve]
+   78     2 root     IW       0  0.0   1  0.0 [kworker/1:3-eve]
+   79     2 root     IW       0  0.0   1  0.0 [kworker/1:4-eve]
+   80     2 root     IW       0  0.0   1  0.0 [kworker/1:5-eve]
+   81     2 root     IW       0  0.0   1  0.0 [kworker/1:6-eve]
+   82     2 root     IW       0  0.0   1  0.0 [kworker/1:7-rcu]
+   85     2 root     IW       0  0.0   1  0.0 [kworker/1:10]
+   86     2 root     IW       0  0.0   2  0.0 [kworker/2:2-eve]
+   91     2 root     IW<      0  0.0   3  0.0 [sdhci]
+   92     2 root     SW       0  0.0   0  0.0 [irq/45-mmc0]
+   94     2 root     IW<      0  0.0   3  0.0 [mmc_complete]
+   95     2 root     SW<      0  0.0   1  0.0 [kworker/1:1H+be]
+   97     2 root     SW       0  0.0   0  0.0 [irq/39-rga2]
+   98     2 root     SW       0  0.0   0  0.0 [irq/89-rockchip]
+   99     2 root     SW       0  0.0   0  0.0 [irq/90-rockchip]
+  100     2 root     SW       0  0.0   0  0.0 [irq/91-rockchip]
+  101     2 root     SW       0  0.0   0  0.0 [irq/92-rockchip]
+  102     2 root     SW       0  0.0   2  0.0 [card0-crtc0]
+  103     2 root     IW<      0  0.0   2  0.0 [rk817-dc-wq]
+  104     2 root     IW<      0  0.0   1  0.0 [rk817-usb-wq]
+  105     2 root     SW       0  0.0   3  0.0 [irq/93-left_inp]
+  106     2 root     SW       0  0.0   0  0.0 [irq/94-right_in]
+  107     2 root     IW<      0  0.0   0  0.0 [rk817-bat-monit]
+  108     2 root     IW<      0  0.0   2  0.0 [rknpu_power_off]
+  116     2 root     IW<      0  0.0   2  0.0 [ext4-rsv-conver]
+  210     2 root     IW<      0  0.0   3  0.0 [cfg80211]
+  238     2 root     IW<      0  0.0   0  0.0 [hyn_wq]
+  260     2 root     IW       0  0.0   3  0.0 [kworker/3:2-eve]
+  264     2 root     IW<      0  0.0   0  0.0 [hyn_esd_workque]
+  359     2 root     IW<      0  0.0   1  0.0 [bes2600_wq]
+  361     2 root     IW<      0  0.0   2  0.0 [bes2600_bh]
+  362     2 root     IW<      0  0.0   1  0.0 [bes_sdio]
+  461     2 root     IW       0  0.0   3  0.0 [kworker/u8:4-be]
+  679     2 root     IW<      0  0.0   3  0.0 [ext4-rsv-conver]
+  787     2 root     SW<      0  0.0   3  0.0 [krfcommd]
+  828     2 root     SW       0  0.0   2  0.0 [tcpc_timer_type]
+  860     2 root     IW<      0  0.0   3  0.0 [kworker/u9:1-hc]
+  925     2 root     SW       0  0.0   3  0.0 [queue_work0]
+  927     2 root     SW       0  0.0   3  0.0 [queue_work1]
+  928     2 root     SW       0  0.0   2  0.0 [queue_work2]
+  933     2 root     SW       0  0.0   0  0.0 [irq/40-ff450000]
+  980     2 root     SW       0  0.0   2  0.0 [irq/100-gsensor]
+ 1384     2 root     IW<      0  0.0   0  0.0 [kworker/u9:2-hc]
+ 1471     2 root     IW<      0  0.0   2  0.0 [f_mtp]

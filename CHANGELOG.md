@@ -21,6 +21,10 @@
 - **外部参考资料**（新增）：`docs/external/adb-access-vendor-method.md`（社区教程，保留原作者署名）
 - **零散源码补齐**：`rawstress.c/.sh`、`rig/t.c`、`sensor/fetch*.py`、`boot/print_range.py`、
   `scan_tail.py`、`scan_uboot.py`、`hooks/ssh/addkey.sh`
+- **成稿手册（新增）**：`docs/manuals/` 4 份 docx（Root 与相机实操手册、Root 持久化说明、
+  相册方案、OTA/root 资料整理）+ 生成脚本 `src/docs-tools/`，docx 内文已就地脱敏
+- **相册源码补齐**：`album.c`、`boot_album.sh`、`deploy_album.sh`、`skip_login_full.txt`
+- **相机日志补齐**：`evidence/camera-logs/`（压测、抓帧、切机、弱网日志）
 
 ### 本轮仍未包含
 

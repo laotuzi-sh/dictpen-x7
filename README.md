@@ -55,6 +55,7 @@
 | **内核模块 ABI 对齐方法论** | ✅ 真机验证 | [`src/abi`](src/abi) · [docs/12](docs/12-kernel-module-abi.md) | `vermagic` 一致但结构体错位：反汇编 + 探针模块双向比对，锁定 3 处配置差异 |
 | **USB 主机存储（OTG U 盘）** | 🟡 挂载读写成功、卸载崩溃 | [`src/abi/offp`](src/abi/offp) · [docs/11](docs/11-usb-storage.md) | 11 个存储模块重编对齐后全部装载成功、vfat 读写正常；`umount` 仍会 panic（未定位） |
 | 实验期部署 / 诊断脚本 | 🧪 一次性脚本 | [`src/deploy`](src/deploy) | 123 个用于内核模块、USB、pstore、分区实验的脚本，路径需自行适配 |
+| 操作手册（Word） | 📄 成稿 | [`docs/manuals`](docs/manuals) | 4 份 docx：Root 与相机实操手册、Root 持久化说明、相册方案、OTA/root 资料整理（已脱敏） |
 
 > 状态含义：✅ 已在真机跑通并留存证据；🟡 关键路径已验证、仍有一步待复测；🧪 实验过程产物，不保证可直接复用。
 
@@ -103,6 +104,7 @@ dictpen-x7/
 │   ├── 11-usb-storage.md
 │   ├── 12-kernel-module-abi.md
 │   ├── external/              # 外部参考资料（保留原作者署名）
+│   ├── manuals/               # 成稿 Word 手册（4 份，已脱敏）
 │   └── BUILD.md
 ├── src/
 │   ├── camera/                # 自研相机：camera.cpp / camserve.c / camwatch.c / 诊断脚本
@@ -111,6 +113,7 @@ dictpen-x7/
 │   ├── kernel/                # 内核模块布局与 rkvenc 审计工具
 │   ├── abi/                   # 内核模块 ABI 对齐：探针模块、偏移反汇编、厂商 .config
 │   ├── diag/                  # 诊断工具：IQ 比对、pstore/oom 分析、720p 回归脚本
+│   ├── docs-tools/            # 生成上面那几份 Word 手册的脚本（python-docx）
 │   ├── vendor/                # 厂商 IQ 标定数据与 WiFi 频段试验
 │   ├── ota/                   # RKAF/HDIFF/ext4 解析、诊断包构建、OTA 服务端
 │   ├── raw/                   # BA10 解包、DNG 封装、RAW 压力测试
@@ -128,6 +131,7 @@ dictpen-x7/
 │   └── iq/                    # 720p LSC 标定补丁
 └── evidence/                  # 设备端原始日志（已脱敏）
     ├── hd-20261128/           # 高清录像可行性取证（设备信息 / dmesg / 探测）
+    ├── camera-logs/           # 相机压测、抓帧、切机日志
     ├── kernel-logs/            # 崩溃与 ramoops 记录
     ├── pstore/                 # 开机 panic 记录
     └── wifi-20261128/          # 频段试验日志
@@ -231,6 +235,7 @@ mount -t vfat /dev/sda1 /mnt     # 只读挂载更安全：-o ro
 | [12 内核模块 ABI 对齐](docs/12-kernel-module-abi.md) | 反汇编取证、探针模块、三处配置差异、验证流程 |
 | [BUILD](docs/BUILD.md) | 工具链、依赖、构建步骤与已知坑 |
 | [外部资料](docs/external/adb-access-vendor-method.md) | 社区 ADB 鉴权绕过方法（原作者署名，非本项目成果） |
+| [Word 手册](docs/manuals) | Root/相机实操手册、Root 持久化、相册方案、OTA/root 资料整理 |
 
 ---
 

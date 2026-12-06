@@ -1,0 +1,15 @@
+Fri Nov 27 19:03:36 CST 2026 switch to <WIFI_SSID> id=1
+OK
+Fri Nov 27 19:03:53 CST 2026 switch ok
+Connected to <MAC> (on wlan0)
+	SSID: <WIFI_SSID_5G>
+	freq: 5240
+	RX: 137378 bytes (186 packets)
+	TX: 21847 bytes (158 packets)
+	signal: -65 dBm
+	rx bitrate: 6.0 MBit/s
+	tx bitrate: 54.0 MBit/s MCS 3 40MHz
+
+	bss flags:	short-preamble short-slot-time
+	dtim period:	1
+	beacon int:	100

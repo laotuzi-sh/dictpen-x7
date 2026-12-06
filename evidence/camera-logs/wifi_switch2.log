@@ -1,0 +1,19 @@
+Fri Nov 27 19:05:47 CST 2026 try 2.4G priority
+OK
+OK
+OK
+OK
+Fri Nov 27 19:06:07 CST 2026 ssid=<WIFI_SSID>
+bssid=<MAC>
+freq=2422
+ssid=<WIFI_SSID>
+id=1
+mode=station
+pairwise_cipher=CCMP
+group_cipher=CCMP
+key_mgmt=WPA2-PSK
+wpa_state=COMPLETED
+ip_address=<DEVICE_IP>
+p2p_device_address=<DEVICE_MAC>
+address=<DEVICE_MAC>
+uuid=4647fc9b-b8b8-5eee-87a5-609ea3271488

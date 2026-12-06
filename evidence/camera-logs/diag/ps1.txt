@@ -1,0 +1,166 @@
+=== PS FULL ===
+PID   USER     TIME  COMMAND
+    1 root      0:00 init
+    2 root      0:00 [kthreadd]
+    3 root      0:00 [rcu_gp]
+    4 root      0:00 [rcu_par_gp]
+    5 root      0:00 [kworker/0:0-eve]
+    6 root      0:00 [kworker/0:0H-ev]
+    7 root      0:00 [kworker/u8:0-ev]
+    8 root      0:00 [mm_percpu_wq]
+    9 root      0:00 [ksoftirqd/0]
+   10 root      0:02 [rcu_sched]
+   11 root      0:00 [migration/0]
+   12 root      0:00 [cpuhp/0]
+   13 root      0:00 [cpuhp/1]
+   14 root      0:00 [migration/1]
+   15 root      0:00 [ksoftirqd/1]
+   16 root      0:00 [kworker/1:0-eve]
+   17 root      0:00 [kworker/1:0H-kb]
+   18 root      0:00 [cpuhp/2]
+   19 root      0:00 [migration/2]
+   20 root      0:00 [ksoftirqd/2]
+   21 root      0:00 [kworker/2:0-rcu]
+   22 root      0:00 [kworker/2:0H-kb]
+   23 root      0:00 [cpuhp/3]
+   24 root      0:00 [migration/3]
+   25 root      0:00 [ksoftirqd/3]
+   26 root      0:00 [kworker/3:0-eve]
+   27 root      0:00 [kworker/3:0H-kb]
+   28 root      0:00 [kdevtmpfs]
+   29 root      0:00 [kworker/0:1-eve]
+   30 root      0:00 [kworker/2:1-eve]
+   31 root      0:00 [kworker/1:1-eve]
+   32 root      0:00 [kworker/3:1-eve]
+   33 root      0:00 [oom_reaper]
+   34 root      0:00 [writeback]
+   63 root      0:00 [kblockd]
+   64 root      0:00 [kconsole]
+   65 root      0:00 [devfreq_wq]
+   66 root      0:00 [watchdogd]
+   67 root      0:00 [kworker/u8:1-rk]
+   68 root      0:00 [kworker/0:1H-kb]
+   69 root      0:00 [irq/55-rockchip]
+   70 root      0:02 [kswapd0]
+   71 root      0:00 [kworker/u9:0-hc]
+   73 root      0:00 [hwrng]
+   74 root      0:00 [kworker/0:2-eve]
+   75 root      0:00 [kworker/0:3-eve]
+   76 root      0:00 [irq/64-rk817]
+   77 root      0:00 [kworker/1:2-eve]
+   78 root      0:00 [kworker/1:3-eve]
+   79 root      0:00 [kworker/1:4-eve]
+   80 root      0:00 [kworker/1:5-eve]
+   81 root      0:00 [kworker/1:6-eve]
+   82 root      0:00 [kworker/1:7-rcu]
+   83 root      0:01 [kworker/1:8-eve]
+   84 root      0:01 [kworker/1:9+eve]
+   85 root      0:00 [kworker/1:10]
+   86 root      0:00 [kworker/2:2-eve]
+   87 root      0:00 [kworker/2:3-mm_]
+   90 root      0:00 [kworker/u8:2-ev]
+   91 root      0:00 [sdhci]
+   92 root      0:00 [irq/45-mmc0]
+   94 root      0:00 [mmc_complete]
+   95 root      0:00 [kworker/1:1H+be]
+   96 root      0:00 [kworker/u8:3-ev]
+   97 root      0:00 [irq/39-rga2]
+   98 root      0:00 [irq/89-rockchip]
+   99 root      0:00 [irq/90-rockchip]
+  100 root      0:00 [irq/91-rockchip]
+  101 root      0:00 [irq/92-rockchip]
+  102 root      0:00 [card0-crtc0]
+  103 root      0:00 [rk817-dc-wq]
+  104 root      0:00 [rk817-usb-wq]
+  105 root      0:00 [irq/93-left_inp]
+  106 root      0:00 [irq/94-right_in]
+  107 root      0:00 [rk817-bat-monit]
+  108 root      0:00 [rknpu_power_off]
+  109 root      0:00 [kworker/2:1H-kb]
+  111 root      0:00 [kworker/3:1H-kb]
+  115 root      0:00 [jbd2/mmcblk0p11]
+  116 root      0:00 [ext4-rsv-conver]
+  149 root      0:00 ubusd
+  210 root      0:00 [cfg80211]
+  222 root      0:10 /usr/bin/miniapp
+  238 root      0:00 [hyn_wq]
+  243 root      0:00 [irq/95-Hynitron]
+  260 root      0:00 [kworker/3:2-eve]
+  264 root      0:00 [hyn_esd_workque]
+  333 root      0:00 {runSoundPlayer} /bin/sh /usr/bin/runSoundPlayer start
+  334 root      0:00 {runSysconfigMgr} /bin/sh /usr/bin/runSysconfigMgr
+  350 root      0:14 {main} /oem/YoudaoDictPen/output/SoundPlayer
+  359 root      0:00 [bes2600_wq]
+  361 root      0:00 [bes2600_bh]
+  362 root      0:00 [bes_sdio]
+  374 root      0:00 /usr/bin/sysconfig-manager <DEVICE_SERIAL> OVERHEAD_Y01_SKU_CHN_PRO
+  375 root      0:00 [kworker/1:2H-kb]
+  421 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+  422 root      0:42 /usr/bin/rkaiq_3A_server
+  423 root      0:02 logger -t rkaiq_3A
+  438 dbus      0:00 dbus-daemon --system
+  450 root      0:00 {runWpas} /bin/sh /usr/bin/runWpas
+  451 root      0:00 {runWifiMgr} /bin/sh /usr/bin/runWifiMgr
+  461 root      0:00 [kworker/u8:4-be]
+  524 root      0:00 /usr/sbin/wpa_supplicant -Dnl80211 -iwlan0 -c/userdata/cfg/wpa_supplicant.conf
+  534 root      0:05 /usr/bin/wifi-manager 0
+  678 root      0:00 [jbd2/mmcblk0p12]
+  679 root      0:00 [ext4-rsv-conver]
+  741 root      0:00 {runSoundRecord} /bin/sh /usr/bin/runSoundRecord start
+  745 root      0:02 /sbin/syslogd -n -s 1200 -b 10 -l 7 -O /userdata/syslog/messages
+  754 root      0:00 /sbin/klogd -n
+  773 root      0:00 {main} /oem/YoudaoDictPen/output/SoundRecord
+  787 root      0:00 [krfcommd]
+  828 root      0:00 [tcpc_timer_type]
+  860 root      0:00 [kworker/u9:1-hc]
+  925 root      0:00 [queue_work0]
+  927 root      0:00 [queue_work1]
+  928 root      0:00 [queue_work2]
+  933 root      0:00 [irq/40-ff450000]
+  980 root      0:00 [irq/100-gsensor]
+ 1010 dhcpcd    0:00 dhcpcd: [manager] [ip4]
+ 1011 root      0:00 dhcpcd: [privileged proxy]
+ 1012 dhcpcd    0:00 dhcpcd: [network proxy]
+ 1013 dhcpcd    0:00 dhcpcd: [control proxy]
+ 1027 root      0:00 {watch_ntpd.sh} /bin/sh /usr/bin/watch_ntpd.sh
+ 1033 root      0:00 {run_uevent_moni} /bin/sh /usr/bin/run_uevent_monitor
+ 1043 root      0:00 {run_input_event} /bin/sh /usr/bin/run_input_event_monitor
+ 1046 root      0:00 /usr/bin/ueventmon
+ 1051 root      0:00 ntpd -gq
+ 1052 root      0:00 sleep 480
+ 1057 root      0:00 {runBluez} /bin/sh /usr/bin/runBluez
+ 1060 root      0:00 /usr/bin/input_subsytem_monitor
+ 1073 root      0:00 {runBlueAlsa} /bin/sh /usr/bin/runBlueAlsa
+ 1089 root      0:00 {runBtMgr} /bin/sh /usr/bin/runBtMgr
+ 1114 root      0:00 {runOtaMgr} /bin/sh /usr/bin/runOtaMgr
+ 1144 root      0:00 /usr/bin/ota_mgr
+ 1149 root      0:00 [kworker/0:2H-kb]
+ 1154 root      0:00 /usr/bin/bluealsa --profile=a2dp-source --profile=hfp-ag --a2dp-volume --sbc-quality=0
+ 1159 root      0:00 /usr/sbin/dnsmasq
+ 1215 root      0:00 crond
+ 1253 root      0:00 input-event-daemon -v
+ 1384 root      0:00 [kworker/u9:2-hc]
+ 1385 root      0:00 hciattach -s 1500000 /dev/ttyS1 bes 1500000 flow nosleep
+ 1405 root      0:00 /usr/libexec/bluetooth/bluetoothd -C -n -d -E
+ 1441 root      0:00 /usr/bin/bt-manager 0
+ 1471 root      0:00 [f_mtp]
+ 1869 root      0:00 /usr/bin/adbd
+ 1879 root      0:00 [irq/99-dwc3]
+ 1883 root      0:00 /usr/bin/mtp-server
+ 1946 root      0:00 sshd: /sbin/sshd -f /userdisk/ssh/sshd_config [listener] 0 of 10-100 startups
+ 1976 root      0:00 sh /userdisk/net/netwatch.sh
+ 2090 root      0:00 /usr/bin/rkaiq_3A_server
+ 2603 root      0:00 [kworker/1:3H-kb]
+ 3007 root      0:00 [kworker/3:2H]
+ 3231 root      0:00 -/bin/login
+ 3353 root      0:00 sleep 8
+ 3355 root      0:00 /bin/sh -l -c echo ewplY2hvICI9PT0gUFMgRlVMTCA9PT0iOyBwcwplY2hvICI9PT0gQlQgREVWSUNFUyA9PT0iOyBibHVldG9vdGhjdGwgZGV2aWNlcyAyPi9kZXYvbnVsbCB8IGhlYWQgLTU7IGJsdWV0b290aGN0bCBpbmZvIDI+L2Rldi9udWxsIHwgZ3JlcCAtRSAnQ29ubmVjdGVkfE5hbWUnIHwgaGVhZCAtNAplY2hvICI9PT0gU1lTR09WIFNUUklOR1MgPT09Ijsgc3RyaW5ncyAvdXNyL2Jpbi9zeXNjb25maWctbWFuYWdlciAyPi9kZXYvbnVsbCB8IGdyZXAgLWlFICd1c2Vyc3BhY2V8Z292ZXJub3J8Y3B1ZnJlcXw0MDgwMDAnIHwgaGVhZCAtNgplY2hvICI9PT0gV0lGSU1HUiBTVFJJTkdTID09PSI7IHN0cmluZ3MgL3Vzci9iaW4vd2lmaS1tYW5hZ2VyIDI+L2Rldi9udWxsIHwgZ3JlcCAtaUUgJ3VzZXJzcGFjZXxnb3Zlcm5vcnxjcHVmcmVxfHBvd2VyX3NhdmUnIHwgaGVhZCAtNgplY2hvICI9PT0gUE9XRVIgQ1RMID09PSI7IGNhdCAvc3lzL3Bvd2VyL3N0YXRlOyBjYXQgL3N5cy9wb3dlci9tZW1fc2xlZXAgMj4vZGV2L251bGwKfSA+IC91c2VyZGlzay9kaWFnL3BzMS50eHQgMj4mMQ== | base64 -d | sh
+ 3365 root      0:00 sh
+ 3366 root      0:00 ps
+=== BT DEVICES ===
+Device <MAC> kaenou
+=== SYSGOV STRINGS ===
+=== WIFIMGR STRINGS ===
+=== POWER CTL ===
+freeze mem
+s2idle [deep]

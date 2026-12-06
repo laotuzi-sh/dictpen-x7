@@ -1,0 +1,24 @@
+--- t=0 3.74 2.19 0.88 gov=userspace
+  222     1 miniapp
+--- t=1 3.60 2.19 0.88 gov=userspace
+  222     1 miniapp
+--- t=2 3.47 2.18 0.89 gov=userspace
+  222     1 miniapp
+--- t=3 3.47 2.18 0.89 gov=userspace
+  222     1 miniapp
+--- t=4 3.35 2.18 0.90 gov=userspace
+  222     1 miniapp
+--- t=5 3.32 2.19 0.91 gov=userspace
+  222     1 miniapp
+--- t=6 3.32 2.19 0.91 gov=userspace
+  222     1 miniapp
+--- t=7 3.22 2.19 0.91 gov=userspace
+  222     1 miniapp
+--- t=8 3.22 2.19 0.91 gov=userspace
+  222     1 miniapp
+--- t=9 3.28 2.22 0.93 gov=userspace
+  222     1 miniapp
+--- t=10 3.26 2.23 0.94 gov=userspace
+  222     1 miniapp
+--- t=11 3.26 2.23 0.94 gov=userspace
+  222     1 miniapp

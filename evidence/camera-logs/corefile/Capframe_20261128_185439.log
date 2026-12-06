@@ -1,0 +1,63 @@
+[32;1m[YD-CAP] INFO: main: [build 16:14:44 Nov 13 2025][0m
+[33;1m[YD-CAP] WARN: Force set Y01/Y03 workmode MODE_CHERRY_NO_OID[0m
+[33;1m[YD-CAP] WARN: Override Orange no crop[0m
+crop param is top 0 left 0 width 496 height 360
+[YD-CAP] NOTE: Get camera calibration crop param: [top=0, left=0, width=496, height=360]
+[YD-CAP] NOTE: sensor_pipe_info:		<- "m00_f_sc2356 5-0030":0 [ENABLED]
+- entity 63: m00_f_sc2356 5-0030 (1 pad, 1 link)
+[0mcam_media.c:142: mdev_topology_graph_traversing [0mParse media device /dev/media0[0m
+[0m[0mcam_media.c:142: mdev_topology_graph_traversing [0mParse media device /dev/media1[0m
+[0m[0mcam_media.c:142: mdev_topology_graph_traversing [0mParse media device /dev/media2[0m
+[0m[0mcam_media.c:142: mdev_topology_graph_traversing [0mParse media device /dev/media3[0m
+[0m[0mcam_media.c:63: mdev_list_del [0mRelease media device /dev/media0[0m
+[0m[0mcam_media.c:63: mdev_list_del [0mRelease media device /dev/media1[0m
+[0m[0mcam_media.c:68: mdev_list_del [0mReleased Media device list cif[0m
+[0m[0mcam_media.c:63: mdev_list_del [0mRelease media device /dev/media2[0m
+[0m[0mcam_media.c:63: mdev_list_del [0mRelease media device /dev/media3[0m
+[0m[0mcam_media.c:68: mdev_list_del [0mReleased Media device list isp[0m
+[0m[32;1m[YD-CAP] INFO: CaptureFrame run with sensor=/dev/v4l-subdev2, mp=/dev/video22, sf=/dev/video23[0m
+[33;1m[YD-CAP] WARN: Override Orange OID no crop[0m
+[YD-CAP] NOTE: Find camera sensor product info: platform_id=2, sensor_id=7
+camera's index is 43
+[31;1m[YD-CAP] ERR: Failed to open /tmp/sensor.conf[0m
+[YD-CAP] NOTE: Not found dynamic sensor configuration, skip
+[YD-CAP] NOTE: Camera video_param [OID]: 496x360, top=0, left=0, width=496, height=360
+[YD-CAP] NOTE: Camera video_param [OCR]: 144x112, top=0, left=0, width=496, height=360
+[32;1m[YD-CAM] INFO: camera_init: [build 16:14:44 Nov 13 2025][0m
+[YD-CAM] NOTE: Setup OID ring buffer: 496x360
+oid_ringbuff num=16 , max_pkg_len=267856
+[YD-CAM] NOTE: Setup OCR ring buffer: 144x112
+ocr_ringbuff num=256 , max_pkg_len=24208
+[1msensor_crop.c:56	NOTE: Get camera crop calibration param 360x496@72,160[0m
+[1msensor_crop.c:69	NOTE: S7 setup sensor crop:[0m
+[1msensor_crop.c:70	NOTE: ORI 360x496@72,160[0m
+[1msensor_crop.c:25	NOTE: S7 Flip and mirror, reset left=160,144[0m
+[1msensor_crop.c:72	NOTE: NEW 496x360@144,168[0m
+[1msc2356.c:15	NOTE: SC2356 set window, cmd=0[0m
+[1msc2356.c:16	NOTE: SC2356 set window, rect=[496x360@144,168][0m
+(youdao_hal_config_init:109)hal config init finished
+(youdao_hal_config_get:155)config "head_key_id" val is "led_control", val_len 1024, len 11
+(youdao_hal_config_get:155)config "head_key_code" val is "134", val_len 1024, len 3
+(youdao_hal_config_init:109)hal config init finished
+(youdao_hal_config_get:155)config "ir_gpio_number" val is "43", val_len 64, len 2
+(youdao_hal_config_get:155)config "white_gpio_number" val is "44", val_len 64, len 2
+camera monitor thread start
+[YD-CAM] NOTE: Camera open device /dev/video22, dev_id=0, fd=4
+[YD-CAM] NOTE: Camera open device /dev/video23, dev_id=1, fd=5
+[YD-CAM] NOTE: Camera open: OID[/dev/video23]=5, OCR[/dev/video22]=4, CTRL[/dev/v4l-subdev2]=6
+[YD-CAM] NOTE: V4L2: Set crop fd=4, top:0, left:0, width:496, height:360
+[YD-CAM] NOTE: IMG_MODE_OID: Set expo/gain OID_MODE
+[YD-CAM] NOTE: Set exp=32, gain=120
+[YD-CAM] NOTE: Camera set image format[OID]: 496x360
+[YD-CAM] NOTE: Camera set image format[OCR]: 144x112
+get frame fmt width=144 height=112 pixelformat=[V4L2_PIX_FMT_YUYV] field=1[other] sizeimage = 24192
+[YD-CAM] NOTE: S7 setup sensor mirror/flip
+[YD-CAM] NOTE: V4L2: Set crop fd=5, top:0, left:0, width:496, height:360
+[YD-CAM] NOTE: IMG_MODE_OID: Set expo/gain OID_MODE
+[YD-CAM] NOTE: Set exp=32, gain=120
+[YD-CAM] NOTE: Camera set image format[OID]: 496x360
+[YD-CAM] NOTE: Camera set image format[OCR]: 144x112
+get frame fmt width=496 height=360 pixelformat=[V4L2_PIX_FMT_YUYV] field=1[other] sizeimage = 267840
+[YD-CAM] NOTE: S7 setup sensor mirror/flip
+camera pusher thread start
+Killed

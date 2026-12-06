@@ -1,0 +1,264 @@
+--- 18:30:43
+MemAvailable:     562844 kB
+CmaTotal:         131072 kB
+CmaAllocated:      51772 kB
+CmaReleased:       79300 kB
+CmaFree:               0 kB
+ 18:30:43  up   0:02,  0 users,  load average: 1.70, 0.69, 0.26
+dpms=On gov=performance freq=1416000 ied=1654 kd=
+[  123.578143] rk817-bat: info END.
+[  123.580781] rk817-bat: Caloffset: 0x7feb
+[  123.580791] rk817-bat: IOFFSET: 0x7feb
+[  123.581292] rk817-bat: Caloffset: 0x7feb
+--- 18:30:45
+MemAvailable:     864404 kB
+CmaTotal:         131072 kB
+CmaAllocated:      47620 kB
+CmaReleased:       83452 kB
+CmaFree:           75800 kB
+ 18:30:45  up   0:02,  0 users,  load average: 1.72, 0.71, 0.27
+dpms=On gov=performance freq=1416000 ied= kd=
+[  126.026839] rockchip-csi2-dphy csi2-dphy0: csi2_dphy_s_stream stream on:0, dphy0
+[  126.026865] rockchip-csi2-dphy csi2-dphy0: csi2_dphy_s_stream stream on:0, dphy0
+[  126.026872] sc2356 5-0030: --- sc2356_s_stream 1024
+[  126.030215] rkcif-mipi-lvds: stream[0] stopping finished, dma_en 0x0
+--- 18:30:47
+MemAvailable:     889560 kB
+CmaTotal:         131072 kB
+CmaAllocated:      24324 kB
+CmaReleased:      106748 kB
+CmaFree:          101432 kB
+ 18:30:47  up   0:02,  0 users,  load average: 1.72, 0.71, 0.27
+dpms=On gov=performance freq=1416000 ied= kd=
+[  129.022152] rockchip-mipi-csi2 mipi2-csi2: stream ON
+[  129.022188] rockchip-csi2-dphy3: dphy3, data_rate_mbps 902
+[  129.022206] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:1, dphy3
+[  129.022211] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:1, dphy3
+--- 18:30:49
+MemAvailable:     886724 kB
+CmaTotal:         131072 kB
+CmaAllocated:      17596 kB
+CmaReleased:      113476 kB
+CmaFree:          106160 kB
+ 18:30:49  up   0:02,  0 users,  load average: 1.66, 0.72, 0.27
+dpms=On gov=performance freq=1416000 ied= kd=
+[  131.030338] sc2356 5-0030: Set VTS_H: 0x1
+[  131.030469] sc2356 5-0030: Set VTS_L: 0x8b
+[  131.030474] sc2356 5-0030: cur_vts=0x18b
+[  131.032180] sc2356 5-0030: QUICK_STREAM_ONLY mode , wait QUICK_STREAM cmd to stream on
+--- 18:30:51
+MemAvailable:     498364 kB
+CmaTotal:         131072 kB
+CmaAllocated:      17596 kB
+CmaReleased:      113476 kB
+CmaFree:             256 kB
+ 18:30:51  up   0:02,  0 users,  load average: 1.66, 0.72, 0.27
+dpms=On gov=performance freq=1416000 ied= kd=
+[  133.204022] RKNPU: allocate size: 65536 with cache size: 65536
+[  133.245895] [test_start_up_time] startup==home==finish
+[  133.249701] [test_start_up_time] bootComplete
+[  133.414159] watchdog drivers/watchdog/watchdog_dev.c: control_store: 603: stop
+--- 18:30:53
+MemAvailable:     745564 kB
+CmaTotal:         131072 kB
+CmaAllocated:      47620 kB
+CmaReleased:       83452 kB
+CmaFree:           41980 kB
+ 18:30:53  up   0:02,  0 users,  load average: 1.61, 0.72, 0.28
+dpms=On gov=performance freq=1416000 ied= kd=
+[  134.026845] rockchip-csi2-dphy csi2-dphy0: csi2_dphy_s_stream stream on:0, dphy0
+[  134.026875] rockchip-csi2-dphy csi2-dphy0: csi2_dphy_s_stream stream on:0, dphy0
+[  134.026882] sc2356 5-0030: --- sc2356_s_stream 1024
+[  134.030210] rkcif-mipi-lvds: stream[0] stopping finished, dma_en 0x0
+--- 18:30:55
+MemAvailable:     785228 kB
+CmaTotal:         131072 kB
+CmaAllocated:       1792 kB
+CmaReleased:      129280 kB
+CmaFree:           88636 kB
+ 18:30:55  up   0:02,  0 users,  load average: 1.61, 0.72, 0.28
+dpms=On gov=performance freq=1416000 ied= kd=
+[  137.426788] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  137.426814] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  137.433559] rkcif-mipi-lvds2: stream[0] stopping finished, dma_en 0x0
+[  137.437726] stream_cif_mipi_id0: close video, entity use_count 2
+--- 18:30:57
+MemAvailable:     614276 kB
+CmaTotal:         131072 kB
+CmaAllocated:      17596 kB
+CmaReleased:      113476 kB
+CmaFree:             828 kB
+ 18:30:57  up   0:02,  0 users,  load average: 1.61, 0.72, 0.28
+dpms=On gov=performance freq=1416000 ied= kd=
+[  139.067550] sc2356 5-0030: QUICK_STREAM_ONLY mode , wait QUICK_STREAM cmd to stream on
+[  139.390352] [test_start_up_time] primaryStartup->initial
+[  139.398215] [test_start_up_time] primaryStartup->startup
+[  139.401031] [test_start_up_time] startup==preload==start
+--- 18:30:59
+MemAvailable:     781420 kB
+CmaTotal:         131072 kB
+CmaAllocated:      12372 kB
+CmaReleased:      118700 kB
+CmaFree:           86936 kB
+ 18:30:59  up   0:02,  0 users,  load average: 1.80, 0.78, 0.30
+dpms=On gov=performance freq=1416000 ied= kd=
+[  140.638598] [test_start_up_time] startup==home==finish
+[  140.642093] [test_start_up_time] bootComplete
+[  140.788929] watchdog drivers/watchdog/watchdog_dev.c: control_store: 603: stop
+[  141.476111] rkcif-mipi-lvds: stream[0] start stopping, total mode 0x1, cur 0x1
+--- 18:31:01
+MemAvailable:     733184 kB
+CmaTotal:         131072 kB
+CmaAllocated:      60636 kB
+CmaReleased:       70436 kB
+CmaFree:           37684 kB
+ 18:31:01  up   0:02,  0 users,  load average: 1.80, 0.78, 0.30
+dpms=On gov=performance freq=1416000 ied= kd=
+[  143.805941] rockchip-mipi-csi2 mipi2-csi2: stream ON
+[  143.805973] rockchip-csi2-dphy3: dphy3, data_rate_mbps 902
+[  143.805991] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:1, dphy3
+[  143.805996] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:1, dphy3
+--- 18:31:04
+MemAvailable:     792584 kB
+CmaTotal:         131072 kB
+CmaAllocated:       1792 kB
+CmaReleased:      129280 kB
+CmaFree:           96132 kB
+ 18:31:04  up   0:02,  0 users,  load average: 1.90, 0.81, 0.31
+dpms=On gov=performance freq=1416000 ied= kd=
+[  145.826877] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream_stop stream stop, dphy3
+[  145.826882] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  145.826905] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  145.833544] rkcif-mipi-lvds2: stream[0] stopping finished, dma_en 0x0
+--- 18:31:06
+MemAvailable:     587112 kB
+CmaTotal:         131072 kB
+CmaAllocated:      17596 kB
+CmaReleased:      113476 kB
+CmaFree:           48328 kB
+ 18:31:06  up   0:02,  0 users,  load average: 1.90, 0.81, 0.31
+dpms=On gov=performance freq=1416000 ied=3938 kd=
+[  147.009431] sc2356 5-0030: QUICK_STREAM_ONLY mode , wait QUICK_STREAM cmd to stream on
+[  147.266165] [test_start_up_time] primaryStartup->initial
+[  147.274108] [test_start_up_time] primaryStartup->startup
+[  147.276912] [test_start_up_time] startup==preload==start
+--- 18:31:08
+MemAvailable:     744044 kB
+CmaTotal:         131072 kB
+CmaAllocated:      47620 kB
+CmaReleased:       83452 kB
+CmaFree:           49380 kB
+ 18:31:08  up   0:02,  0 users,  load average: 1.90, 0.81, 0.31
+dpms=On gov=performance freq=1416000 ied= kd=
+[  149.920224] rockchip-csi2-dphy csi2-dphy0: csi2_dphy_s_stream stream on:0, dphy0
+[  149.920248] rockchip-csi2-dphy csi2-dphy0: csi2_dphy_s_stream stream on:0, dphy0
+[  149.920256] sc2356 5-0030: --- sc2356_s_stream 1024
+[  149.923530] rkcif-mipi-lvds: stream[0] stopping finished, dma_en 0x0
+--- 18:31:10
+MemAvailable:     715908 kB
+CmaTotal:         131072 kB
+CmaAllocated:      60636 kB
+CmaReleased:       70436 kB
+CmaFree:           21596 kB
+ 18:31:10  up   0:02,  0 users,  load average: 1.91, 0.83, 0.32
+dpms=On gov=performance freq=1416000 ied= kd=
+[  151.719547] rockchip-mipi-csi2 mipi2-csi2: stream ON
+[  151.719582] rockchip-csi2-dphy3: dphy3, data_rate_mbps 902
+[  151.719600] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:1, dphy3
+[  151.719605] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:1, dphy3
+--- 18:31:12
+MemAvailable:     792620 kB
+CmaTotal:         131072 kB
+CmaAllocated:       1792 kB
+CmaReleased:      129280 kB
+CmaFree:           96008 kB
+ 18:31:12  up   0:02,  0 users,  load average: 1.91, 0.83, 0.32
+dpms=On gov=performance freq=1416000 ied= kd=
+[  153.703514] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream_stop stream stop, dphy3
+[  153.703519] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  153.703548] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  153.710199] rkcif-mipi-lvds2: stream[0] stopping finished, dma_en 0x0
+--- 18:31:14
+MemAvailable:     500564 kB
+CmaTotal:         131072 kB
+CmaAllocated:      17596 kB
+CmaReleased:      113476 kB
+CmaFree:            1668 kB
+ 18:31:14  up   0:02,  0 users,  load average: 2.00, 0.87, 0.34
+dpms=On gov=performance freq=1416000 ied=524 kd=
+[  156.304055] [test_start_up_time] startup==preload==finish
+[  156.307354] [test_start_up_time] startup==home==start
+[  156.411160] [test_start_up_time] startup==home==finish
+[  156.414879] [test_start_up_time] bootComplete
+--- 18:31:16
+MemAvailable:     736136 kB
+CmaTotal:         131072 kB
+CmaAllocated:      47620 kB
+CmaReleased:       83452 kB
+CmaFree:           49580 kB
+ 18:31:16  up   0:02,  0 users,  load average: 2.00, 0.87, 0.34
+dpms=On gov=performance freq=1416000 ied= kd=
+[  157.843583] rockchip-csi2-dphy csi2-dphy0: csi2_dphy_s_stream stream on:0, dphy0
+[  157.843612] rockchip-csi2-dphy csi2-dphy0: csi2_dphy_s_stream stream on:0, dphy0
+[  157.843620] sc2356 5-0030: --- sc2356_s_stream 1024
+[  157.846899] rkcif-mipi-lvds: stream[0] stopping finished, dma_en 0x0
+--- 18:31:18
+MemAvailable:     747372 kB
+CmaTotal:         131072 kB
+CmaAllocated:      37012 kB
+CmaReleased:       94060 kB
+CmaFree:           60220 kB
+ 18:31:18  up   0:02,  0 users,  load average: 2.16, 0.92, 0.36
+dpms=On gov=performance freq=1416000 ied= kd=
+[  160.573571] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  160.580160] rkcif-mipi-lvds2: stream[0] stopping finished, dma_en 0x0
+[  160.580246] stream_cif_mipi_id0: open video, entity use_countt 3
+[  160.580283] rkcif-mipi-lvds2: rkcif_s_fmt_vid_cap_mplane queue busy
+--- 18:31:20
+MemAvailable:     783760 kB
+CmaTotal:         131072 kB
+CmaAllocated:       1792 kB
+CmaReleased:      129280 kB
+CmaFree:           96192 kB
+ 18:31:20  up   0:02,  0 users,  load average: 2.16, 0.92, 0.36
+dpms=On gov=performance freq=1416000 ied= kd=
+[  161.660122] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  161.660149] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  161.666995] rkcif-mipi-lvds2: stream[0] stopping finished, dma_en 0x0
+[  162.690241] before miniapp
+--- 18:31:22
+MemAvailable:     482660 kB
+CmaTotal:         131072 kB
+CmaAllocated:      17596 kB
+CmaReleased:      113476 kB
+CmaFree:               0 kB
+ 18:31:22  up   0:02,  0 users,  load average: 2.16, 0.92, 0.36
+dpms=On gov=performance freq=1416000 ied=941 kd=
+[  164.262451] [test_start_up_time] startup==home==start
+[  164.355501] [test_start_up_time] startup==home==finish
+[  164.359004] [test_start_up_time] bootComplete
+[  164.502633] watchdog drivers/watchdog/watchdog_dev.c: control_store: 603: stop
+--- 18:31:24
+MemAvailable:     734328 kB
+CmaTotal:         131072 kB
+CmaAllocated:      47620 kB
+CmaReleased:       83452 kB
+CmaFree:           50636 kB
+ 18:31:24  up   0:02,  0 users,  load average: 2.30, 0.97, 0.38
+dpms=On gov=performance freq=1416000 ied= kd=
+[  166.708183] ignore IEEE80211_CONF_CHANGE_MONITOR (0)IEEE80211_CONF_CHANGE_IDLE (1)
+[  166.708223] bes2600_set_key, cmd:1 cipher:0x000fac04 idx:1
+[  166.735548] [STA] multicast: <MAC>
+[  166.738985] [STA] multicast: <MAC>
+--- 18:31:27
+MemAvailable:     900144 kB
+CmaTotal:         131072 kB
+CmaAllocated:      24324 kB
+CmaReleased:      106748 kB
+CmaFree:          102596 kB
+ 18:31:27  up   0:02,  0 users,  load average: 2.30, 0.97, 0.38
+dpms=On gov=performance freq=1416000 ied= kd=
+[  168.920479] mmc1: card 0001 removed
+[  168.920663] bes2600_chrdev_free done
+[  168.929395] name=bes2600 action=remove do not match bes2600 change return
+[  168.930565] name=bes2600 action=remove do not match bes2600 change return

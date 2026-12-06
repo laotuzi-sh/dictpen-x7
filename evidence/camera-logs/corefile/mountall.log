@@ -1,0 +1,11 @@
+Will now mount all partitions in /etc/fstab
+Note: Create /.skip_fsck to skip fsck
+ - The check might take a while if didn't shutdown properly!
+Handling userdisk: /dev/mmcblk0p12 /userdisk ext4 defaults 2
+Checking /dev/mmcblk0p12(ext4)
+e2fsck 1.46.5 (30-Dec-2021)
+userdisk: recovering journal
+Setting free inodes count to 1529558 (was 1529583)
+Setting free blocks count to 4591076 (was 4616837)
+userdisk: clean, 17802/1547360 files, 1627671/6218747 blocks
+Mounting /dev/mmcblk0p12(ext4) on /userdisk 
