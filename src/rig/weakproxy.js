@@ -12,7 +12,7 @@ const CFG = {
   stallEveryMs: Number(process.env.WEAK_STALL_EVERY || 8000),
   stallForMs: Number(process.env.WEAK_STALL_FOR || 1200),
 };
-const RESOLVERS = (process.env.WEAK_DNS || '223.5.5.5,192.168.1.1').split(',');
+const RESOLVERS = (process.env.WEAK_DNS || '223.5.5.5,<LAN_IP>').split(',');
 const resolver = new dns.Resolver();
 resolver.setServers(RESOLVERS);
 const dnsCache = new Map();

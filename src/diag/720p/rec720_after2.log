@@ -1,0 +1,35 @@
+=== rec720_after start Sun Dec  6 09:02:32 CST 2026
+cf_guards=396
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 775)
+crc_before=8
+v4l2 /dev/video29 1280x720 fmt=NV12 stride=1280 sizeimage=1382400
+buffers=4 memory=mmap len=1382400
+mpp avc 1280x720 stride=1280x720 fps=60 bps=6912000 mode=copy
+dbg v4l2_ts=368171779
+dbg frame=1 put=8.2ms got=1 inflight=0
+dbg v4l2_ts=368188476
+dbg frame=2 put=7.3ms got=1 inflight=0
+dbg v4l2_ts=368205140
+dbg frame=3 put=7.2ms got=1 inflight=0
+dbg v4l2_ts=368221790
+dbg frame=4 put=7.2ms got=1 inflight=0
+dbg v4l2_ts=368238456
+dbg frame=5 put=7.2ms got=1 inflight=0
+dbg frame=6 put=7.2ms got=1 inflight=0
+dbg frame=7 put=7.2ms got=1 inflight=0
+dbg frame=8 put=7.2ms got=1 inflight=0
+dbg frame=9 put=7.3ms got=1 inflight=0
+dbg frame=10 put=7.2ms got=1 inflight=0
+t=2.0s frames=118 (58.7 fps) pkts=118 bytes=1394400
+vidrec /dev/video29 1280x720@60 copy frames=238 pkts=239 bytes=2590414 time=4.01s fps=59.36 kbps=5168
+vidrec rc=0
+crc_after=8
+-rw-r--r-- 1 root root 2590414 Dec  6 09:02 /userdisk/vidrec/rec720_after.h264
+--- YAVG sample
+--- restore 2592
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 1223)
+ 1521 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+ 1522 root      0:00 /usr/bin/rkaiq_3A_server
+ 1523 root      0:00 logger -t rkaiq_3A
+ 1588 root      0:00 /usr/bin/CaptureFrame
+=== rec720_after done Sun Dec  6 09:02:46 CST 2026

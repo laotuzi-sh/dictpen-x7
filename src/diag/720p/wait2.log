@@ -1,0 +1,14 @@
+=== wait2 start Sun Dec  6 09:15:44 CST 2026
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 2967)
+<<<
+mode=1 wait=2 rc=0 stream_ms=810 size=2332800
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 3889)
+<<<
+mode=0 wait=2 rc=0 stream_ms=270 size=22674816
+--- restore
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 4029)
+  300 root      0:00 /usr/bin/rkaiq_3A_server
+  301 root      0:00 logger -t rkaiq_3A
+  381 root      0:00 /usr/bin/CaptureFrame
+ 4095 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+=== wait2 done Sun Dec  6 09:15:54 CST 2026

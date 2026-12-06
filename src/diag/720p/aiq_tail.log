@@ -1,0 +1,273 @@
+Dec  6 09:13:27 <DEVICE_HOSTNAME> kern.info kernel: [    4.770800] input: gsensor_wakeup as /devices/platform/ff200000.i2c/i2c-0/0-0026/input/input6
+Dec  6 09:13:27 <DEVICE_HOSTNAME> kern.info kernel: [    4.770975] input: gsensor_xyz as /devices/platform/ff200000.i2c/i2c-0/0-0026/input/input7
+Dec  6 09:13:27 <DEVICE_HOSTNAME> kern.info kernel: [    4.771199] input: gsensor_orient as /devices/platform/ff200000.i2c/i2c-0/0-0026/input/input8
+Dec  6 09:13:27 <DEVICE_HOSTNAME> kern.err kernel: [    4.771308] [MIR3DA] sensor_init is called, line: 1035
+Dec  6 09:13:27 <DEVICE_HOSTNAME> kern.warn kernel: [    4.771805] [MIR3DA] Found Gsensor MIR3DA !
+Dec  6 09:13:27 <DEVICE_HOSTNAME> kern.warn kernel: [    4.771814] [MIR3DA] Probe gsensor module: NSA_NTO
+Dec  6 09:13:28 <DEVICE_HOSTNAME> kern.info kernel: [    5.260924] mpp_rkvdec2 ff340100.rkvdec: link mode probe finish
+Dec  6 09:13:28 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream stop event success ...
+Dec  6 09:13:28 <DEVICE_HOSTNAME> kern.info kernel: [    5.337811] rkcif-mipi-lvds: stream[0] start stopping, total mode 0x1, cur 0x1
+Dec  6 09:13:29 <DEVICE_HOSTNAME> kern.info kernel: [    6.393899] bes2600_sta_add mode:2, MFP:0
+Dec  6 09:13:29 <DEVICE_HOSTNAME> kern.info kernel: [    6.565063] gc05a2_720 2-0037: detected gc05a2 sensor
+Dec  6 09:13:29 <DEVICE_HOSTNAME> kern.warn kernel: [    6.565137] rockchip-csi2-dphy3: No link between dphy and sensor
+Dec  6 09:13:30 <DEVICE_HOSTNAME> kern.warn kernel: [    7.319466] dw-apb-uart ff670000.serial: failed to request DMA, use interrupt mode
+Dec  6 09:13:30 <DEVICE_HOSTNAME> kern.err kernel: [    7.549167] husb320 0-0021: husb320_attached_snk: donot support sink mode
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-isp-subdev is null
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-input-params is null
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-statistics is null
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp_mainpath is null
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: Cound not find rkisp dev names, skipped /dev/media0
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media0
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-isp-subdev is null
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-input-params is null
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-statistics is null
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp_mainpath is null
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: Cound not find rkisp dev names, skipped /dev/media1
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media1
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-isp-subdev devname: /dev/v4l-subdev3
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-input-params devname: /dev/video28
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-statistics devname: /dev/video27
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp_mainpath devname: /dev/video22
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: rkaiq log level ff1
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:rk_aiq_init_lib, ISP HW ver: 321
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ************************** VERSION INFOS **************************
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: version release date: 2023-10-23
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A:          AIQ:       AIQ v5.0x4.1
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ************************ VERSION INFOS END ************************
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-isp-subdev devname: /dev/v4l-subdev9
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-input-params devname: /dev/video35
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-statistics devname: /dev/video34
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp_mainpath devname: /dev/video29
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media4
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media5
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media6
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media7
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media8
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media9
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media10
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media11
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media12
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media13
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media14
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media15
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:E:invalid main scene len!
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: IPCSERVER:K:cid[0] Process path:/tmp/UNIX.domain0, sockfd:15
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_init success. iq:/etc/iqfiles//sc2356_default_default.json
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_setMulCamConc: cc:1
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:unknown format
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:unknown format
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ADEBAYER:E:no latest params !
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_prepare success. mode:0 
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: subscribe events from /dev/video28 success !
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream start event... sensor_entity_name:m00_f_sc2356 5-0030
+Dec  6 09:13:30 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:E:invalid main scene len!
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:failed to set hflip (val: 0)
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: IPCSERVER:K:cid[1] Process path:/tmp/UNIX.domain1, sockfd:41
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_init success. iq:/etc/iqfiles//gc05a2_default_default.json
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_setMulCamConc: cc:1
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:failed to set hdr mode 0
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_prepare success. mode:0 
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: subscribe events from /dev/video35 success !
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media3: wait stream start event... sensor_entity_name:m01_b_gc05a2 2-0037
+Dec  6 09:13:31 <DEVICE_HOSTNAME> kern.info kernel: [    8.785080] sc2356 5-0030: Sync window mode[496x360@144,168]
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream start event success ...
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: device manager start
+Dec  6 09:13:31 <DEVICE_HOSTNAME> kern.info kernel: [    8.821843] Set crop mode [ACT]: w=496,h=360,top=0,left=0
+Dec  6 09:13:31 <DEVICE_HOSTNAME> kern.info kernel: [    8.846629] sc2356 5-0030: Streaming mode [496x360]
+Dec  6 09:13:31 <DEVICE_HOSTNAME> kern.info kernel: [    8.846650] sc2356 5-0030: Sync window mode[496x360@144,168]
+Dec  6 09:13:31 <DEVICE_HOSTNAME> kern.info kernel: [    8.847917] sc2356 5-0030: Set vblank: val=35, cur_mode->height=360
+Dec  6 09:13:31 <DEVICE_HOSTNAME> kern.info kernel: [    8.849965] sc2356 5-0030: QUICK_STREAM_ONLY mode , wait QUICK_STREAM cmd to stream on
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:K:cid[0] start success. isGroup:0, isOnline:0, isMultiIsp:0, init_ens:0x1bf48ffe662a
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_start success.
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: rkisp_init engine succeed
+Dec  6 09:13:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream stop event...
+Dec  6 09:13:45 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream stop event success ...
+Dec  6 09:13:45 <DEVICE_HOSTNAME> kern.info kernel: [   22.704102] rkcif-mipi-lvds: stream[0] start stopping, total mode 0x1, cur 0x1
+Dec  6 09:13:45 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_stop success.
+Dec  6 09:13:45 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream start event... sensor_entity_name:m00_f_sc2356 5-0030
+Dec  6 09:13:46 <DEVICE_HOSTNAME> kern.info kernel: [   24.238934] gc05a2_720 2-0037: gc05a2_set_fmt: mode->mipi_freq_idx(0)
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-isp-subdev is null
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-input-params is null
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-statistics is null
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp_mainpath is null
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: Cound not find rkisp dev names, skipped /dev/media0
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media0
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-isp-subdev is null
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-input-params is null
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-statistics is null
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp_mainpath is null
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: Cound not find rkisp dev names, skipped /dev/media1
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media1
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-isp-subdev devname: /dev/v4l-subdev3
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-input-params devname: /dev/video28
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-statistics devname: /dev/video27
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp_mainpath devname: /dev/video22
+Dec  6 09:13:47 <DEVICE_HOSTNAME> user.notice rkaiq_3A: rkaiq log level ff1
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:rk_aiq_init_lib, ISP HW ver: 321
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ************************** VERSION INFOS **************************
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: version release date: 2023-10-23
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A:          AIQ:       AIQ v5.0x4.1
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ************************ VERSION INFOS END ************************
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-isp-subdev devname: /dev/v4l-subdev9
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-input-params devname: /dev/video35
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-statistics devname: /dev/video34
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp_mainpath devname: /dev/video29
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media4
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media5
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media6
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media7
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media8
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media9
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media10
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media11
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media12
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media13
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media14
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media15
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:E:invalid main scene len!
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:E:invalid main scene len!
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: IPCSERVER:K:cid[0] Process path:/tmp/UNIX.domain0, sockfd:21
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_init success. iq:/etc/iqfiles//sc2356_default_default.json
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_setMulCamConc: cc:1
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:unknown format
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:unknown format
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ADEBAYER:E:no latest params !
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_prepare success. mode:0 
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: subscribe events from /dev/video28 success !
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream start event... sensor_entity_name:m00_f_sc2356 5-0030
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:failed to set hflip (val: 0)
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: IPCSERVER:K:cid[1] Process path:/tmp/UNIX.domain1, sockfd:41
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_init success. iq:/etc/iqfiles//gc05a2_default_default.json
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_setMulCamConc: cc:1
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:failed to set hdr mode 0
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_prepare success. mode:0 
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: subscribe events from /dev/video35 success !
+Dec  6 09:13:48 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media3: wait stream start event... sensor_entity_name:m01_b_gc05a2 2-0037
+Dec  6 09:14:09 <DEVICE_HOSTNAME> kern.info kernel: [   46.948835] gc05a2_720 2-0037: gc05a2_set_fmt: mode->mipi_freq_idx(0)
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-isp-subdev is null
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-input-params is null
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-statistics is null
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp_mainpath is null
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: Cound not find rkisp dev names, skipped /dev/media0
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media0
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-isp-subdev is null
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-input-params is null
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-statistics is null
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp_mainpath is null
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: Cound not find rkisp dev names, skipped /dev/media1
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media1
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-isp-subdev devname: /dev/v4l-subdev3
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-input-params devname: /dev/video28
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-statistics devname: /dev/video27
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp_mainpath devname: /dev/video22
+Dec  6 09:14:09 <DEVICE_HOSTNAME> user.notice rkaiq_3A: rkaiq log level ff1
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:rk_aiq_init_lib, ISP HW ver: 321
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ************************** VERSION INFOS **************************
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: version release date: 2023-10-23
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A:          AIQ:       AIQ v5.0x4.1
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ************************ VERSION INFOS END ************************
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-isp-subdev devname: /dev/v4l-subdev9
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-input-params devname: /dev/video35
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-statistics devname: /dev/video34
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp_mainpath devname: /dev/video29
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media4
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media5
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media6
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media7
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media8
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media9
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media10
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media11
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media12
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media13
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media14
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media15
+Dec  6 09:14:10 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:E:invalid main scene len!
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:E:invalid main scene len!
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: IPCSERVER:K:cid[0] Process path:/tmp/UNIX.domain0, sockfd:21
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_init success. iq:/etc/iqfiles//sc2356_default_default.json
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_setMulCamConc: cc:1
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:unknown format
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:unknown format
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ADEBAYER:E:no latest params !
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_prepare success. mode:0 
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: subscribe events from /dev/video28 success !
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream start event... sensor_entity_name:m00_f_sc2356 5-0030
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:failed to set hflip (val: 0)
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: IPCSERVER:K:cid[1] Process path:/tmp/UNIX.domain1, sockfd:41
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_init success. iq:/etc/iqfiles//gc05a2_default_default.json
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_setMulCamConc: cc:1
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:failed to set hdr mode 0
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_prepare success. mode:0 
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: subscribe events from /dev/video35 success !
+Dec  6 09:14:11 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media3: wait stream start event... sensor_entity_name:m01_b_gc05a2 2-0037
+Dec  6 09:14:31 <DEVICE_HOSTNAME> kern.info kernel: [   68.637240] gc05a2_720 2-0037: gc05a2_set_fmt: mode->mipi_freq_idx(0)
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-isp-subdev is null
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-input-params is null
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-statistics is null
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp_mainpath is null
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: Cound not find rkisp dev names, skipped /dev/media0
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media0
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-isp-subdev is null
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-input-params is null
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp-statistics is null
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: media get entity by name: rkisp_mainpath is null
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: Cound not find rkisp dev names, skipped /dev/media1
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media1
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-isp-subdev devname: /dev/v4l-subdev3
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-input-params devname: /dev/video28
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-statistics devname: /dev/video27
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp_mainpath devname: /dev/video22
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: rkaiq log level ff1
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:rk_aiq_init_lib, ISP HW ver: 321
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ************************** VERSION INFOS **************************
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: version release date: 2023-10-23
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A:          AIQ:       AIQ v5.0x4.1
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ************************ VERSION INFOS END ************************
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-isp-subdev devname: /dev/v4l-subdev9
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-input-params devname: /dev/video35
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp-statistics devname: /dev/video34
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: get rkisp_mainpath devname: /dev/video29
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media4
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media5
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media6
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media7
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media8
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media9
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media10
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media11
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media12
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media13
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media14
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ERR: Bad media topology for: /dev/media15
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:E:invalid main scene len!
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: IPCSERVER:K:cid[0] Process path:/tmp/UNIX.domain0, sockfd:15
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_init success. iq:/etc/iqfiles//sc2356_default_default.json
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_setMulCamConc: cc:1
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:unknown format
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:unknown format
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: ADEBAYER:E:no latest params !
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_prepare success. mode:0 
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: subscribe events from /dev/video28 success !
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream start event... sensor_entity_name:m00_f_sc2356 5-0030
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:E:invalid main scene len!
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:failed to set hflip (val: 0)
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: IPCSERVER:K:cid[1] Process path:/tmp/UNIX.domain1, sockfd:41
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_init success. iq:/etc/iqfiles//gc05a2_default_default.json
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_setMulCamConc: cc:1
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:E:failed to set hdr mode 0
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[1] rk_aiq_uapi_sysctl_prepare success. mode:0 
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: subscribe events from /dev/video35 success !
+Dec  6 09:14:31 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media3: wait stream start event... sensor_entity_name:m01_b_gc05a2 2-0037
+Dec  6 09:14:32 <DEVICE_HOSTNAME> kern.info kernel: [   69.918212] sc2356 5-0030: Sync window mode[496x360@144,168]
+Dec  6 09:14:32 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream start event success ...
+Dec  6 09:14:32 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: device manager start
+Dec  6 09:14:32 <DEVICE_HOSTNAME> kern.info kernel: [   69.950023] Set crop mode [ACT]: w=496,h=360,top=0,left=0
+Dec  6 09:14:32 <DEVICE_HOSTNAME> kern.info kernel: [   69.967219] sc2356 5-0030: Streaming mode [496x360]
+Dec  6 09:14:32 <DEVICE_HOSTNAME> kern.info kernel: [   69.967244] sc2356 5-0030: Sync window mode[496x360@144,168]
+Dec  6 09:14:32 <DEVICE_HOSTNAME> kern.info kernel: [   69.968893] sc2356 5-0030: Set vblank: val=35, cur_mode->height=360
+Dec  6 09:14:32 <DEVICE_HOSTNAME> kern.info kernel: [   69.971051] sc2356 5-0030: QUICK_STREAM_ONLY mode , wait QUICK_STREAM cmd to stream on
+Dec  6 09:14:32 <DEVICE_HOSTNAME> user.notice rkaiq_3A: CAMHW:K:cid[0] start success. isGroup:0, isOnline:0, isMultiIsp:0, init_ens:0x1bf48ffe662a
+Dec  6 09:14:32 <DEVICE_HOSTNAME> user.notice rkaiq_3A: XCORE:K:cid[0] rk_aiq_uapi_sysctl_start success.
+Dec  6 09:14:32 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: rkisp_init engine succeed
+Dec  6 09:14:32 <DEVICE_HOSTNAME> user.notice rkaiq_3A: DBG: /dev/media2: wait stream stop event...

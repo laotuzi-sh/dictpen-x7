@@ -1,0 +1,9 @@
+===== Sat Nov 28 20:34:26 CST 2026 =====
+power_save: Power save: off
+          Bit Rate=81 Mb/s   Tx-Power=20 dBm   
+Connected to <MAC> (on wlan0)
+	SSID: <WIFI_SSID_5G>
+	freq: 5200
+	RX: 35852 bytes (110 packets)
+	TX: 13685 bytes (100 packets)
+	signal: -61 dBm

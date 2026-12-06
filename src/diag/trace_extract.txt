@@ -1,0 +1,87 @@
+== call trace segment (ramoops-0 lines 1830-1905) ==
+<5>[  238.360681] sd 1024:0:0:0: [sdamk] Write Protect is off
+<7>[  238.360687] sd 1024:0:0:0: [sdamk] Mode Sense: 0b 00 00 08
+<3>[  238.360822] sd 1024:0:0:0: [sdamk] No Caching mode page found
+<3>[  238.360828] sd 1024:0:0:0: [sdamk] Assuming drive cache: write through
+<1>[  238.360849] Unable to handle kernel NULL pointer dereference at virtual address 0000000000000030
+<1>[  238.360852] Mem abort info:
+<1>[  238.360854]   ESR = 0x96000005
+<1>[  238.360858]   EC = 0x25: DABT (current EL), IL = 32 bits
+<1>[  238.360861]   SET = 0, FnV = 0
+<1>[  238.360863]   EA = 0, S1PTW = 0
+<1>[  238.360865] Data abort info:
+<1>[  238.360868]   ISV = 0, ISS = 0x00000005
+<1>[  238.360871]   CM = 0, WnR = 0
+<1>[  238.360876] user pgtable: 4k pages, 39-bit VAs, pgdp=0000000028429000
+<1>[  238.360878] [0000000000000030] pgd=0000000000000000, p4d=0000000000000000, pud=0000000000000000
+<0>[  238.360890] Internal error: Oops: 96000005 [#1] SMP
+<4>[  238.360894] Modules linked in: usb_storage(O) exfat(O) vfat(O) fat(O) nls_cp437(O) sd_mod(O) scsi_mod(O) scsi_common(O) sg_pool(O) gc05a2_720(O) rk_vcodec(O) fake_keys gs_da267 dio4480 hci_uart usb_device_notify xhci_plat_hcd xhci_hcd uvcvideo usbmon usbhid dwc3_of_simple dwc3 gspca_main usb_f_uvc usb_f_mtp snd_usb_audio snd_usbmidi_lib snd_seq_midi snd_seq_midi_event snd_rawmidi snd_hwdep tcpc_husb320_cc tcpci_core_cc roles typec_displayport usb_f_fs libcomposite udc_core usbcore rfcomm bluetooth typec bes2600 mac80211 libarc4 cfg80211 rfkill_rk rfkill dw9714 hynitron_touch gc05a2 [last unloaded: rk_vcodec]
+<4>[  238.361023] CPU: 1 PID: 96 Comm: kworker/u8:3 Tainted: G           O      5.10.160 #5
+<4>[  238.361025] Hardware name: Rockchip RK3562 ORANGE LP4 V10 Board (DT)
+<4>[  238.361038] Workqueue: events_unbound async_run_entry_fn
+<4>[  238.361045] pstate: 00000005 (nzcv daif -PAN -UAO -TCO BTYPE=--)
+<4>[  238.361053] pc : elv_support_iosched+0x0/0x30
+<4>[  238.361058] lr : elevator_init_mq+0x18/0x130
+<4>[  238.361060] sp : ffffffc00916bb80
+<4>[  238.361063] x29: ffffffc00916bb80 x28: 0000000000000000 
+<4>[  238.361069] x27: 0000000000000000 x26: 0000000000000000 
+<4>[  238.361075] x25: ffffff802846c410 x24: ffffff8003501178 
+<4>[  238.361081] x23: 0000000000000001 x22: 0000000000000000 
+<4>[  238.361086] x21: 0000000000000000 x20: 0000000000000000 
+<4>[  238.361092] x19: ffffff8027743000 x18: ffffff803d640000 
+<4>[  238.361098] x17: 0000000000000000 x16: 0000000000000000 
+<4>[  238.361104] x15: ffffffffffffffff x14: 0000000000000000 
+<4>[  238.361109] x13: ffffffc00895cf00 x12: 303a303a303a3432 
+<4>[  238.361115] x11: 00000000000006b8 x10: 00000000ffffffea 
+<4>[  238.361121] x9 : 000000000000000d x8 : ffffffc00916b720 
+<4>[  238.361127] x7 : ffffff80039b8e00 x6 : 0000000000000000 
+<4>[  238.361133] x5 : 0000000000000000 x4 : 0000000000000000 
+<4>[  238.361138] x3 : 0000000000000001 x2 : 0000000000000000 
+<4>[  238.361144] x1 : ffffff8027743000 x0 : 0000000000000000 
+<4>[  238.361150] Call trace:
+<4>[  238.361156]  elv_support_iosched+0x0/0x30
+<4>[  238.361163]  __device_add_disk+0x34/0x384
+<4>[  238.361166]  device_add_disk+0x10/0x18
+<4>[  238.361178]  sd_probe+0x2f8/0x3e0 [sd_mod]
+<4>[  238.361186]  really_probe+0x234/0x34c
+<4>[  238.361191]  driver_probe_device+0x98/0xa8
+<4>[  238.361196]  __device_attach_driver+0x9c/0xb0
+<4>[  238.361200]  bus_for_each_drv+0x7c/0x8c
+<4>[  238.361206]  __device_attach_async_helper+0x60/0x94
+<4>[  238.361210]  async_run_entry_fn+0x48/0x10c
+<4>[  238.361216]  process_one_work+0x17c/0x210
+<4>[  238.361220]  worker_thread+0x198/0x294
+<4>[  238.361226]  kthread+0xd8/0xe8
+<4>[  238.361231]  ret_from_fork+0x10/0x18
+<4>[  238.361235] 
+<4>[  238.361235] PC: 0xffffffc0082cd9b4:
+<4>[  238.361237] d7b4  9ba17f41 97fb904a aa0003f4 b4000440 f9000760 b900237a b9494b23 11000460
+<4>[  238.361254] d7d4  b9094b20 14000007 2a0503e3 110004a5 91006084 17ffffde 3100047f 54fffee0
+<4>[  238.361270] d7f4  52800319 d2800101 f940077b 9bb97c79 900025a2 9125c442 8b19037a 91004354
+<4>[  238.361287] d814  aa1403e0 94018a3b aa1403e0 2a1503e1 d2800004 52840003 52800102 97fb90f5
+<4>[  238.361303] d834  aa0003f4 b4000080 f8396b60 52800020 29015740 aa1803e0 940d9c38 f9000274
+<4>[  238.361320] d854  b40001b4 aa1403e4 2a1603e1 91004260 f0fff663 f0fff662 9105b063 91043042
+<4>[  238.361336] d874  97fb3b00 2a0003f4 340000a0 aa1303e0 97fff9b7 12800174 1400000a 37000237
+<4>[  238.361352] d894  36080117 52800002 52800101 900025a0 9125e000 97f9b5ad f9006e60 b4fffe80
+<4>[  238.361368] d8b4  2a1403e0 a94153f3 a9425bf5 a94363f7 a9446bf9 f9402bfb a8c67bfd d65f03c0
+<4>[  238.361385] d8d4  2a1603e1 91016260 97ffff74 34fffda0 17ffffe7 a9bf7bfd 910003fd b9405c22
+<4>[  238.361401] d8f4  7100005f f9406c22 1a9f07e3 b4000042 321f0063 b9400822 b9401421 97ffff72
+<4>[  238.361417] d914  a8c17bfd d65f03c0 d5184600 d5184600 d5384615 521b0aa0 d5184615 f9403002
+<4>[  238.361433] d934  b40000c2 f9402c01 f9000041 b4000041 f9000422 a905fc1f b9401c01 120f7821
+<4>[  238.361449] d954  b9001c01 d65f03c0 aa0103e0 b9401c21 368000c1 a9bf7bfd 910003fd 97fffff0
+<4>[  238.361466] d974  a8c17bfd d65f03c0 d65f03c0 f9400000 b4000120 f85c8003 d101a002 eb03003f
+<4>[  238.361482] d994  54000062 f9400800 17fffffa 54000068 aa0203e0 d65f03c0 f9400400 17fffff5
+<4>[  238.361498] d9b4* f9401801 b40000e1 f942c800 b40000e0 b9405800 d27a0000 53061800 d65f03c0
+<4>[  238.361514] d9d4  52800000 17fffffe 52800020 17fffffc a9bc7bfd 910003fd a90153f3 aa0003f3
+<4>[  238.361531] d9f4  a9025bf5 a90363f7 f9400c20 b4000340 91010277 aa0103f4 aa1703e0 aa0203f5
+<4>[  238.361547] da14  aa0303f6 940d9c9f f85f0260 d1004278 b40001e0 f9400e83 aa1603e2 aa1503e1
+== sd.c elevator refs ==
+== sd_probe source 1 ==
+3386:static int sd_probe(struct device *dev)
+== scsi_mq_alloc_queue ==
+1879:struct request_queue *scsi_mq_alloc_queue(struct scsi_device *sdev)
+1881:	sdev->request_queue = blk_mq_init_queue(&sdev->host->tag_set);
+== block elevator_init_mq ==
+/userdisk/kbuild/linux-5.10.160/block/blk-mq.c:3310:		elevator_init_mq(q);
+/userdisk/kbuild/linux-5.10.160/block/elevator.c:662:void elevator_init_mq(struct request_queue *q)
+/userdisk/kbuild/linux-5.10.160/block/genhd.c:784:		elevator_init_mq(disk->queue);

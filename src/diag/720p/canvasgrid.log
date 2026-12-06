@@ -1,0 +1,12 @@
+=== canvasgrid start Sat Dec  5 18:05:02 CST 2026
+cf_guards=389 cf_pid=3310
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+camera rc=1
+ls: cannot access '/userdisk/cam/canvas_0.png': No such file or directory
+ls: cannot access '/userdisk/cam/canvas_180.png': No such file or directory
+  463 root      0:00 /usr/bin/CaptureFrame
+ 3247 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+ 3248 root      0:01 /usr/bin/rkaiq_3A_server
+ 3249 root      0:00 logger -t rkaiq_3A
+=== canvasgrid done Sat Dec  5 18:05:18 CST 2026

@@ -1,0 +1,250 @@
+0000000000004c10 <sd_probe>:
+    4c10:	d503233f 	paciasp
+    4c14:	a9bb7bfd 	stp	x29, x30, [sp, #-80]!
+    4c18:	910003fd 	mov	x29, sp
+    4c1c:	a90153f3 	stp	x19, x20, [sp, #16]
+    4c20:	d105e013 	sub	x19, x0, #0x178
+    4c24:	a9025bf5 	stp	x21, x22, [sp, #32]
+    4c28:	aa0003f5 	mov	x21, x0
+    4c2c:	aa1303e0 	mov	x0, x19
+    4c30:	94000000 	bl	0 <scsi_autopm_get_device>
+    4c34:	39424261 	ldrb	w1, [x19, #144]
+    4c38:	7100003f 	cmp	w1, #0x0
+    4c3c:	7a541824 	ccmp	w1, #0x14, #0x4, ne	// ne = any
+    4c40:	54000780 	b.eq	4d30 <sd_probe+0x120>  // b.none
+    4c44:	7100383f 	cmp	w1, #0xe
+    4c48:	7a471824 	ccmp	w1, #0x7, #0x4, ne	// ne = any
+    4c4c:	540008c1 	b.ne	4d64 <sd_probe+0x154>  // b.any
+    4c50:	90000000 	adrp	x0, 0 <kmalloc_caches>
+    4c54:	5281b801 	mov	w1, #0xdc0                 	// #3520
+    4c58:	f9400000 	ldr	x0, [x0]
+    4c5c:	94000000 	bl	0 <kmem_cache_alloc>
+    4c60:	aa0003f4 	mov	x20, x0
+    4c64:	b40007c0 	cbz	x0, 4d5c <sd_probe+0x14c>
+    4c68:	12800001 	mov	w1, #0xffffffff            	// #-1
+    4c6c:	52800200 	mov	w0, #0x10                  	// #16
+    4c70:	a90363f7 	stp	x23, x24, [sp, #48]
+    4c74:	94000000 	bl	0 <__alloc_disk_node>
+    4c78:	aa0003f7 	mov	x23, x0
+    4c7c:	b4001860 	cbz	x0, 4f88 <sd_probe+0x378>
+    4c80:	90000016 	adrp	x22, 0 <sd_default_probe>
+    4c84:	910002d6 	add	x22, x22, #0x0
+    4c88:	aa1603e0 	mov	x0, x22
+    4c8c:	52819803 	mov	w3, #0xcc0                 	// #3264
+    4c90:	12800002 	mov	w2, #0xffffffff            	// #-1
+    4c94:	52800001 	mov	w1, #0x0                   	// #0
+    4c98:	94000000 	bl	0 <ida_alloc_range>
+    4c9c:	2a0003f8 	mov	w24, w0
+    4ca0:	37f80660 	tbnz	w0, #31, 4d6c <sd_probe+0x15c>
+    4ca4:	529d89e6 	mov	w6, #0xec4f                	// #60495
+    4ca8:	91003ae0 	add	x0, x23, #0xe
+    4cac:	9100b2e2 	add	x2, x23, #0x2c
+    4cb0:	9100aee1 	add	x1, x23, #0x2b
+    4cb4:	2a1803e5 	mov	w5, w24
+    4cb8:	72a9d886 	movk	w6, #0x4ec4, lsl #16
+    4cbc:	52800347 	mov	w7, #0x1a                  	// #26
+    4cc0:	3900aeff 	strb	wzr, [x23, #43]
+    4cc4:	14000007 	b	4ce0 <sd_probe+0xd0>
+    4cc8:	d363fc63 	lsr	x3, x3, #35
+    4ccc:	1b079464 	msub	w4, w3, w7, w5
+    4cd0:	51000465 	sub	w5, w3, #0x1
+    4cd4:	11018484 	add	w4, w4, #0x61
+    4cd8:	381ffc24 	strb	w4, [x1, #-1]!
+    4cdc:	340005a3 	cbz	w3, 4d90 <sd_probe+0x180>
+    4ce0:	9ba67ca3 	umull	x3, w5, w6
+    4ce4:	eb01001f 	cmp	x0, x1
+    4ce8:	54ffff01 	b.ne	4cc8 <sd_probe+0xb8>  // b.any
+    4cec:	aa1303e1 	mov	x1, x19
+    4cf0:	d2800002 	mov	x2, #0x0                   	// #0
+    4cf4:	90000003 	adrp	x3, 0 <sd_default_probe>
+    4cf8:	90000000 	adrp	x0, 0 <sd_default_probe>
+    4cfc:	91000063 	add	x3, x3, #0x0
+    4d00:	91000000 	add	x0, x0, #0x0
+    4d04:	94000000 	bl	0 <sdev_prefix_printk>
+    4d08:	aa1603e0 	mov	x0, x22
+    4d0c:	128002b6 	mov	w22, #0xffffffea            	// #-22
+    4d10:	2a1803e1 	mov	w1, w24
+    4d14:	94000000 	bl	0 <ida_free>
+    4d18:	aa1703e0 	mov	x0, x23
+    4d1c:	94000000 	bl	0 <put_disk>
+    4d20:	aa1403e0 	mov	x0, x20
+    4d24:	94000000 	bl	0 <kfree>
+    4d28:	a94363f7 	ldp	x23, x24, [sp, #48]
+    4d2c:	14000004 	b	4d3c <sd_probe+0x12c>
+    4d30:	12800256 	mov	w22, #0xffffffed            	// #-19
+    4d34:	7100503f 	cmp	w1, #0x14
+    4d38:	54fff8c1 	b.ne	4c50 <sd_probe+0x40>  // b.any
+    4d3c:	aa1303e0 	mov	x0, x19
+    4d40:	94000000 	bl	0 <scsi_autopm_put_device>
+    4d44:	a94153f3 	ldp	x19, x20, [sp, #16]
+    4d48:	2a1603e0 	mov	w0, w22
+    4d4c:	a9425bf5 	ldp	x21, x22, [sp, #32]
+    4d50:	a8c57bfd 	ldp	x29, x30, [sp], #80
+    4d54:	d50323bf 	autiasp
+    4d58:	d65f03c0 	ret
+    4d5c:	12800176 	mov	w22, #0xfffffff4            	// #-12
+    4d60:	17fffff7 	b	4d3c <sd_probe+0x12c>
+    4d64:	12800256 	mov	w22, #0xffffffed            	// #-19
+    4d68:	17fffff5 	b	4d3c <sd_probe+0x12c>
+    4d6c:	aa1303e1 	mov	x1, x19
+    4d70:	90000003 	adrp	x3, 0 <sd_default_probe>
+    4d74:	90000000 	adrp	x0, 0 <sd_default_probe>
+    4d78:	91000063 	add	x3, x3, #0x0
+    4d7c:	91000000 	add	x0, x0, #0x0
+    4d80:	d2800002 	mov	x2, #0x0                   	// #0
+    4d84:	12800176 	mov	w22, #0xfffffff4            	// #-12
+    4d88:	94000000 	bl	0 <sdev_prefix_printk>
+    4d8c:	17ffffe3 	b	4d18 <sd_probe+0x108>
+    4d90:	cb010042 	sub	x2, x2, x1
+    4d94:	f90023f9 	str	x25, [sp, #64]
+    4d98:	94000000 	bl	0 <memmove>
+    4d9c:	528c8e60 	mov	w0, #0x6473                	// #25715
+    4da0:	79001ae0 	strh	w0, [x23, #12]
+    4da4:	b903229f 	str	wzr, [x20, #800]
+    4da8:	910462c0 	add	x0, x22, #0x118
+    4dac:	b81fc2bf 	stur	wzr, [x21, #-4]
+    4db0:	528000a1 	mov	w1, #0x5                   	// #5
+    4db4:	a9004e80 	stp	x0, x19, [x20]
+    4db8:	f9400660 	ldr	x0, [x19, #8]
+    4dbc:	f9018a97 	str	x23, [x20, #784]
+    4dc0:	b9033281 	str	w1, [x20, #816]
+    4dc4:	b9034e98 	str	w24, [x20, #844]
+    4dc8:	b940e801 	ldr	w1, [x0, #232]
+    4dcc:	350000c1 	cbnz	w1, 4de4 <sd_probe+0x1d4>
+    4dd0:	39424261 	ldrb	w1, [x19, #144]
+    4dd4:	71001c3f 	cmp	w1, #0x7
+    4dd8:	54001020 	b.eq	4fdc <sd_probe+0x3cc>  // b.none
+    4ddc:	5283a981 	mov	w1, #0x1d4c                	// #7500
+    4de0:	94000000 	bl	0 <blk_queue_rq_timeout>
+    4de4:	91004299 	add	x25, x20, #0x10
+    4de8:	910282d6 	add	x22, x22, #0xa0
+    4dec:	aa1903e0 	mov	x0, x25
+    4df0:	94000000 	bl	0 <device_initialize>
+    4df4:	910c02a0 	add	x0, x21, #0x300
+    4df8:	94000000 	bl	0 <get_device>
+    4dfc:	f9402aa2 	ldr	x2, [x21, #80]
+    4e00:	f9002a80 	str	x0, [x20, #80]
+    4e04:	f9017296 	str	x22, [x20, #736]
+    4e08:	b5000042 	cbnz	x2, 4e10 <sd_probe+0x200>
+    4e0c:	f94002a2 	ldr	x2, [x21]
+    4e10:	90000001 	adrp	x1, 0 <sd_default_probe>
+    4e14:	91000021 	add	x1, x1, #0x0
+    4e18:	aa1903e0 	mov	x0, x25
+    4e1c:	94000000 	bl	0 <dev_set_name>
+    4e20:	aa1903e0 	mov	x0, x25
+    4e24:	94000000 	bl	0 <device_add>
+    4e28:	2a0003f6 	mov	w22, w0
+    4e2c:	35000b20 	cbnz	w0, 4f90 <sd_probe+0x380>
+    4e30:	f9003eb4 	str	x20, [x21, #120]
+    4e34:	d3441f00 	ubfx	x0, x24, #4, #4
+    4e38:	1101e002 	add	w2, w0, #0x78
+    4e3c:	373800b8 	tbnz	w24, #7, 4e50 <sd_probe+0x240>
+    4e40:	7100001f 	cmp	w0, #0x0
+    4e44:	11010000 	add	w0, w0, #0x40
+    4e48:	52800102 	mov	w2, #0x8                   	// #8
+    4e4c:	1a821002 	csel	w2, w0, w2, ne	// ne = any
+    4e50:	531c0f01 	ubfiz	w1, w24, #4, #4
+    4e54:	90000000 	adrp	x0, 0 <sd_default_probe>
+    4e58:	12182f18 	and	w24, w24, #0xfff00
+    4e5c:	91000000 	add	x0, x0, #0x0
+    4e60:	91014000 	add	x0, x0, #0x50
+    4e64:	2a180021 	orr	w1, w1, w24
+    4e68:	290006e2 	stp	w2, w1, [x23]
+    4e6c:	128005e4 	mov	w4, #0xffffffd0            	// #-48
+    4e70:	f901dee0 	str	x0, [x23, #952]
+    4e74:	52804005 	mov	w5, #0x200                 	// #512
+    4e78:	f901e6f4 	str	x20, [x23, #968]
+    4e7c:	52800043 	mov	w3, #0x2                   	// #2
+    4e80:	52800022 	mov	w2, #0x1                   	// #1
+    4e84:	aa1703e0 	mov	x0, x23
+    4e88:	f9400681 	ldr	x1, [x20, #8]
+    4e8c:	f9400421 	ldr	x1, [x1, #8]
+    4e90:	f901e2e1 	str	x1, [x23, #960]
+    4e94:	b9008665 	str	w5, [x19, #132]
+    4e98:	394d8681 	ldrb	w1, [x20, #865]
+    4e9c:	f901969f 	str	xzr, [x20, #808]
+    4ea0:	0a040021 	and	w1, w1, w4
+    4ea4:	b9035683 	str	w3, [x20, #852]
+    4ea8:	321b0021 	orr	w1, w1, #0x20
+    4eac:	7906ba82 	strh	w2, [x20, #860]
+    4eb0:	390d8681 	strb	w1, [x20, #865]
+    4eb4:	97fff87f 	bl	30b0 <sd_revalidate_disk>
+    4eb8:	52800800 	mov	w0, #0x40                  	// #64
+    4ebc:	b903d2e0 	str	w0, [x23, #976]
+    4ec0:	b9411e60 	ldr	w0, [x19, #284]
+    4ec4:	36000100 	tbz	w0, #0, 4ee4 <sd_probe+0x2d4>
+    4ec8:	79405ae0 	ldrh	w0, [x23, #44]
+    4ecc:	52800821 	mov	w1, #0x41                  	// #65
+    4ed0:	52800062 	mov	w2, #0x3                   	// #3
+    4ed4:	79005ee2 	strh	w2, [x23, #46]
+    4ed8:	32000000 	orr	w0, w0, #0x1
+    4edc:	79005ae0 	strh	w0, [x23, #44]
+    4ee0:	b903d2e1 	str	w1, [x23, #976]
+    4ee4:	f9400660 	ldr	x0, [x19, #8]
+    4ee8:	aa1503e1 	mov	x1, x21
+    4eec:	94000000 	bl	0 <blk_pm_runtime_init>
+    4ef0:	79424260 	ldrh	w0, [x19, #288]
+    4ef4:	37700580 	tbnz	w0, #14, 4fa4 <sd_probe+0x394>
+    4ef8:	aa1703e1 	mov	x1, x23
+    4efc:	d2800002 	mov	x2, #0x0                   	// #0
+    4f00:	aa1503e0 	mov	x0, x21
+    4f04:	94000000 	bl	0 <device_add_disk>
+    4f08:	aa1703e0 	mov	x0, x23
+    4f0c:	97fff869 	bl	30b0 <sd_revalidate_disk>
+    4f10:	7946c680 	ldrh	w0, [x20, #866]
+    4f14:	36580040 	tbz	w0, #11, 4f1c <sd_probe+0x30c>
+    4f18:	f9018e9f 	str	xzr, [x20, #792]
+    4f1c:	f9418a82 	ldr	x2, [x20, #784]
+    4f20:	90000004 	adrp	x4, 0 <sd_default_probe>
+    4f24:	b9411e60 	ldr	w0, [x19, #284]
+    4f28:	91000084 	add	x4, x4, #0x0
+    4f2c:	f9400681 	ldr	x1, [x20, #8]
+    4f30:	12000000 	and	w0, w0, #0x1
+    4f34:	7100001f 	cmp	w0, #0x0
+    4f38:	90000000 	adrp	x0, 0 <sd_default_probe>
+    4f3c:	91000000 	add	x0, x0, #0x0
+    4f40:	b40003e2 	cbz	x2, 4fbc <sd_probe+0x3ac>
+    4f44:	9a800084 	csel	x4, x4, x0, eq	// eq = none
+    4f48:	90000003 	adrp	x3, 0 <sd_default_probe>
+    4f4c:	90000000 	adrp	x0, 0 <sd_default_probe>
+    4f50:	91003042 	add	x2, x2, #0xc
+    4f54:	91000063 	add	x3, x3, #0x0
+    4f58:	91000000 	add	x0, x0, #0x0
+    4f5c:	94000000 	bl	0 <sdev_prefix_printk>
+    4f60:	aa1303e0 	mov	x0, x19
+    4f64:	94000000 	bl	0 <scsi_autopm_put_device>
+    4f68:	a94153f3 	ldp	x19, x20, [sp, #16]
+    4f6c:	2a1603e0 	mov	w0, w22
+    4f70:	a9425bf5 	ldp	x21, x22, [sp, #32]
+    4f74:	a94363f7 	ldp	x23, x24, [sp, #48]
+    4f78:	f94023f9 	ldr	x25, [sp, #64]
+    4f7c:	a8c57bfd 	ldp	x29, x30, [sp], #80
+    4f80:	d50323bf 	autiasp
+    4f84:	d65f03c0 	ret
+    4f88:	12800176 	mov	w22, #0xfffffff4            	// #-12
+    4f8c:	17ffff65 	b	4d20 <sd_probe+0x110>
+    4f90:	aa1903e0 	mov	x0, x25
+    4f94:	94000000 	bl	0 <put_device>
+    4f98:	a94363f7 	ldp	x23, x24, [sp, #48]
+    4f9c:	f94023f9 	ldr	x25, [sp, #64]
+    4fa0:	17ffff67 	b	4d3c <sd_probe+0x12c>
+    4fa4:	f9400261 	ldr	x1, [x19]
+    4fa8:	aa1503e0 	mov	x0, x21
+    4fac:	f9404c21 	ldr	x1, [x1, #152]
+    4fb0:	b9416821 	ldr	w1, [x1, #360]
+    4fb4:	94000000 	bl	0 <pm_runtime_set_autosuspend_delay>
+    4fb8:	17ffffd0 	b	4ef8 <sd_probe+0x2e8>
+    4fbc:	9a800084 	csel	x4, x4, x0, eq	// eq = none
+    4fc0:	90000003 	adrp	x3, 0 <sd_default_probe>
+    4fc4:	90000000 	adrp	x0, 0 <sd_default_probe>
+    4fc8:	91000063 	add	x3, x3, #0x0
+    4fcc:	91000000 	add	x0, x0, #0x0
+    4fd0:	d2800002 	mov	x2, #0x0                   	// #0
+    4fd4:	94000000 	bl	0 <sdev_prefix_printk>
+    4fd8:	17ffffe2 	b	4f60 <sd_probe+0x350>
+    4fdc:	528927c1 	mov	w1, #0x493e                	// #18750
+    4fe0:	94000000 	bl	0 <blk_queue_rq_timeout>
+    4fe4:	17ffff80 	b	4de4 <sd_probe+0x1d4>
+    4fe8:	d503201f 	nop
+    4fec:	d503201f 	nop
+

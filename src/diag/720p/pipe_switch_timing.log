@@ -1,0 +1,15 @@
+=== timing start Sun Dec  6 09:13:45 CST 2026
+guards=395
+--- mode=1
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 1587)
+mode=1 rc=124 elapsed_ms=21040 size=0
+--- mode=0
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 2402)
+mode=0 rc=124 elapsed_ms=21020 size=0
+--- restore
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 2729)
+ 2967 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+ 2968 root      0:00 /usr/bin/rkaiq_3A_server
+ 2969 root      0:00 logger -t rkaiq_3A
+ 3048 root      0:00 /usr/bin/CaptureFrame
+=== timing done Sun Dec  6 09:14:33 CST 2026

@@ -152,7 +152,7 @@ def make_servers(ip, directory):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Serve the X7 no-write diagnostic OTA on the Windows hotspot")
-    parser.add_argument("--ip", default="192.168.137.1", help="Windows hotspot IP; verify with ipconfig")
+    parser.add_argument("--ip", default="<LAN_IP>", help="Windows hotspot IP; verify with ipconfig")
     parser.add_argument("--dir", default=os.path.dirname(os.path.abspath(__file__)))
     args = parser.parse_args()
     api_server, image_server = make_servers(args.ip, args.dir)

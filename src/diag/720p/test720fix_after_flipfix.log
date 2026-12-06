@@ -1,0 +1,85 @@
+=== test720fix start Sat Dec  5 18:00:46 CST 2026
+=== A. switch to 720p
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 1573)
++ media-ctl -d /dev/media1 --link "m01_b_gc05a2 2-0037":0 -> "rockchip-csi2-dphy3":0[1]
+rc=0
++ media-ctl -d /dev/media1 --set-v4l2 "m01_b_gc05a2 2-0037":0[fmt:SGRBG10_1X10/1280x720]
+rc=0
++ media-ctl -d /dev/media1 --set-v4l2 "rockchip-csi2-dphy3":0[fmt:SGRBG10_1X10/1280x720]
+rc=0
++ media-ctl -d /dev/media1 --set-v4l2 "rockchip-mipi-csi2":0[fmt:SGRBG10_1X10/1280x720]
+rc=0
++ media-ctl -d /dev/media3 --set-v4l2 "rkcif-mipi-lvds2":0[fmt:SGRBG10_1X10/1280x720]
+rc=0
++ media-ctl -d /dev/media3 --set-v4l2 "rkisp-isp-subdev":0[fmt:SGRBG10_1X10/1280x720]
+rc=0
++ v4l2-ctl -d /dev/video29 --set-fmt-video=width=1280,height=720,pixelformat=NV12
+rc=0
+crc_before_isp=8
+  615 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+  616 root      0:00 /usr/bin/rkaiq_3A_server
+  617 root      0:00 logger -t rkaiq_3A
+--- capture isp 720p skip120 count20
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 59.96 fps
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 59.95 fps
+<<<<<<<<<<<<<<<<<<<
+cap_rc=0
+-rw-r--r-- 1 root root 27648000 Dec  5 18:00 /userdisk/vidrec/fix720_isp.raw
+Ymean=  90
+Ystats=
+lavfi.signalstats.YMIN=20
+lavfi.signalstats.YAVG=94.4111
+lavfi.signalstats.YMAX=255
+exposure: 619
+analogue_gain: 16384
+crc_after_isp=8
+=== B. 720p RAW CRC check
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 615)
++ v4l2-ctl -d /dev/video11 --set-fmt-video=width=1280,height=720,pixelformat=BA10
+rc=0
+crc_before_raw=8
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 60.03 fps
+<<<
+cap_rc=0
+-rw-r--r-- 1 root root 6451200 Dec  5 18:01 /userdisk/vidrec/fix720_raw.raw
+crc_after_raw=8
+[  538.605255] rockchip-mipi-csi2 mipi2-csi2: stream OFF
+[  538.610000] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream_stop stream stop, dphy3
+[  538.610032] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  538.610118] rockchip-csi2-dphy csi2-dphy3: csi2_dphy_s_stream stream on:0, dphy3
+[  538.610150] gc05a2_720 2-0037: gc05a2_s_stream: on: 0, 1280x720@60
+[  538.612806] rkcif-mipi-lvds2: stream[0] stopping finished, dma_en 0x0
+[  538.648103] gc05a2_720 2-0037: gc05a2_s_power(1183) on(0)
+[  538.648926] stream_cif_mipi_id0: close video, entity use_count 0
+=== C. restore 2592 + regression
++ media-ctl -d /dev/media1 --set-v4l2 "m01_b_gc05a2 2-0037":0[fmt:SGRBG10_1X10/2592x1944]
+rc=0
++ media-ctl -d /dev/media1 --set-v4l2 "rockchip-csi2-dphy3":0[fmt:SGRBG10_1X10/2592x1944]
+rc=0
++ media-ctl -d /dev/media1 --set-v4l2 "rockchip-mipi-csi2":0[fmt:SGRBG10_1X10/2592x1944]
+rc=0
++ media-ctl -d /dev/media3 --set-v4l2 "rkcif-mipi-lvds2":0[fmt:SGRBG10_1X10/2592x1944]
+rc=0
++ media-ctl -d /dev/media3 --set-v4l2 "rkisp-isp-subdev":0[fmt:SGRBG10_1X10/2592x1944]
+rc=0
++ v4l2-ctl -d /dev/video29 --set-fmt-video=width=640,height=480,pixelformat=NV12
+rc=0
+  827 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+  828 root      0:00 /usr/bin/rkaiq_3A_server
+  829 root      0:00 logger -t rkaiq_3A
+--- capture isp 2592->640x480 skip60 count10
+<<<<<<<<<<<<<<<<<<<<<<< 29.91 fps, dropped buffers: 9
+<<<<<<<<<<<<<<<<<<<<< 29.95 fps, dropped buffers: 8
+<<<<<<<<<<<<<<<<<<<< 29.95 fps, dropped buffers: 10
+<<<<<<
+cap_rc=0
+-rw-r--r-- 1 root root 4608000 Dec  5 18:01 /userdisk/vidrec/fix2592_isp.raw
+Ymean=  58
+Ystats=
+lavfi.signalstats.YMIN=19
+lavfi.signalstats.YAVG=69.9689
+lavfi.signalstats.YMAX=129
+exposure: 1836
+analogue_gain: 6596
+crc_after_2592=8
+=== test720fix done Sat Dec  5 18:01:10 CST 2026

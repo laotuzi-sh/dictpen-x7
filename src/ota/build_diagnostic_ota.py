@@ -153,7 +153,7 @@ def hashes_and_metadata():
             raise RuntimeError("OTA segments do not cover the complete image")
     version = metadata["data"]["version"]
     filename = os.path.basename(OUTPUT)
-    url = "http://192.168.137.1:14514/" + filename
+    url = "http://<LAN_IP>:14514/" + filename
     version["segmentMd5"] = json.dumps(segments, separators=(",", ":"))
     version["md5sum"] = whole_md5.hexdigest()
     version["sha"] = whole_sha256.hexdigest()

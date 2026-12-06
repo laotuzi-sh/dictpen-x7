@@ -1,0 +1,64 @@
+﻿ssh : Warning: Permanently added '[<DEVICE_IP>]:2222' (ED25519) to the list of known hosts.
+所在位置 行:15 字符: 1768
++ ... g_enc.txt'; ssh -i $k -p 2222 -o BatchMode=yes -o StrictHostKeyChecki ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: Perman...of known hosts.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+### dmesg | grep -iE venc|mpp|rkvdec|h264
+[    4.894150] mpp_service mpp-srv: 0d40b4ed5cee author: Yandong Lin 2023-05-29 video: rockchip: mpp: fix some issue for ccu flow
+[    4.894159] mpp_service mpp-srv: probe start
+[    4.895422] mpp_jpgdec ff450000.jpegd: Adding to iommu group 4
+[    4.895613] mpp_jpgdec ff450000.jpegd: probe device
+[    4.897558] mpp_jpgdec ff450000.jpegd: probing finish
+[    4.898328] mpp_rkvdec2 ff340100.rkvdec: Adding to iommu group 1
+[    4.898527] mpp_rkvdec2 ff340100.rkvdec: rkvdec, probing start
+[    4.898853] rkvdec2_init:996: failed on clk_get clk_core
+[    4.898860] rkvdec2_init:999: failed on clk_get clk_cabac
+[    4.898898] mpp_rkvdec2 ff340100.rkvdec: shared_niu_a is not found!
+[    4.898901] rkvdec2_init:1022: No niu aclk reset resource define
+[    4.898906] mpp_rkvdec2 ff340100.rkvdec: shared_niu_h is not found!
+[    4.898910] rkvdec2_init:1025: No niu hclk reset resource define
+[    4.898915] mpp_rkvdec2 ff340100.rkvdec: shared_video_core is not found!
+[    4.898918] rkvdec2_init:1028: No core reset resource define
+[    4.898924] mpp_rkvdec2 ff340100.rkvdec: shared_video_cabac is not found!
+[    4.898927] rkvdec2_init:1031: No cabac reset resource define
+[    4.899015] mpp_rkvdec2 ff340100.rkvdec: could not find property rcb-iova
+[    4.899077] mpp_rkvdec2 ff340100.rkvdec: link mode probe finish
+[    4.899142] mpp_rkvdec2 ff340100.rkvdec: probing finish
+[    4.899495] mpp_service mpp-srv: probe success
+(grep-exit=True)
+
+### dmesg | grep -iE venc|mpp|rkvdec|h264 | tail -50
+[    4.894150] mpp_service mpp-srv: 0d40b4ed5cee author: Yandong Lin 2023-05-29 video: rockchip: mpp: fix some issue for ccu flow
+[    4.894159] mpp_service mpp-srv: probe start
+[    4.895422] mpp_jpgdec ff450000.jpegd: Adding to iommu group 4
+[    4.895613] mpp_jpgdec ff450000.jpegd: probe device
+[    4.897558] mpp_jpgdec ff450000.jpegd: probing finish
+[    4.898328] mpp_rkvdec2 ff340100.rkvdec: Adding to iommu group 1
+[    4.898527] mpp_rkvdec2 ff340100.rkvdec: rkvdec, probing start
+[    4.898853] rkvdec2_init:996: failed on clk_get clk_core
+[    4.898860] rkvdec2_init:999: failed on clk_get clk_cabac
+[    4.898898] mpp_rkvdec2 ff340100.rkvdec: shared_niu_a is not found!
+[    4.898901] rkvdec2_init:1022: No niu aclk reset resource define
+[    4.898906] mpp_rkvdec2 ff340100.rkvdec: shared_niu_h is not found!
+[    4.898910] rkvdec2_init:1025: No niu hclk reset resource define
+[    4.898915] mpp_rkvdec2 ff340100.rkvdec: shared_video_core is not found!
+[    4.898918] rkvdec2_init:1028: No core reset resource define
+[    4.898924] mpp_rkvdec2 ff340100.rkvdec: shared_video_cabac is not found!
+[    4.898927] rkvdec2_init:1031: No cabac reset resource define
+[    4.899015] mpp_rkvdec2 ff340100.rkvdec: could not find property rcb-iova
+[    4.899077] mpp_rkvdec2 ff340100.rkvdec: link mode probe finish
+[    4.899142] mpp_rkvdec2 ff340100.rkvdec: probing finish
+[    4.899495] mpp_service mpp-srv: probe success
+
+### grep rockchip/rga in dmesg
+[    0.614580] rga2 ff440000.rga: Adding to iommu group 3
+[    0.614746] rga: rga2, irq = 39, match scheduler
+[    0.615288] rga: rga2 hardware loaded successfully, hw_version:3.6.92812.
+[    0.615363] rga: rga2 probe successfully
+[    0.615477] rga_iommu: IOMMU binding successfully, default mapping core[0x4]
+[    0.615680] rga: Module initialized. v1.2.25
+[    4.894150] mpp_service mpp-srv: 0d40b4ed5cee author: Yandong Lin 2023-05-29 video: rockchip: mpp: fix some issue for ccu flow
+[    4.894159] mpp_service mpp-srv: probe start
+[    4.899495] mpp_service mpp-srv: probe success

@@ -1,0 +1,16 @@
+# 设备 diag 日志中检索编码相关记录（只读）
+采集时间：2026-11-28
+检索命令：grep -i -e mpp -e h264 -e venc -e encod /userdisk/diag/*.log
+
+## 结果
+0 条匹配，无输出。
+
+## /userdisk/diag/*.log 文件列表
+```
+-rw-r--r-- 1 root root 1580752 Nov 28 19:57 /userdisk/diag/app_samples.log
+-rw-r--r-- 1 root root   50759 Nov 28 19:45 /userdisk/diag/boot.log
+-rw-r--r-- 1 root root   11943 Nov 28 19:45 /userdisk/diag/events.log
+```
+
+## 补充：/userdisk/cam/last_run.log 中同样检索 mpp/h264/venc/encod
+0 条匹配（该日志全部是拍照/RAW/DNG 流程记录，见 raw_from_device/last_run.log）。

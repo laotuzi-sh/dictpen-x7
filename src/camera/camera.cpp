@@ -185,7 +185,9 @@ static int drm_init(void) {
 static uint32_t canvas[CW * CH];
 
 static int g_rot = 90;        // 90 / 270: 逻辑画布 -> 480x960 panel 的旋转方向
-static int g_img_rot = 180;   // 0/90/180/270: 画面独立旋转 (实机标定: 180 与按钮同向)
+static int g_img_rot = 0;     // 0/90/180/270: 画面独立旋转 (sensor 0x0101=0x03 与厂商一致时取 0)
+static int g_rec_fps = REC_FPS;   // 当前编码帧率: 720p60 录像模式为 60, 其余为 30
+static int g_pipe720 = 0;         // 当前 sensor/ISP 是否已切到自建 720p60 模式
 static int g_keep_display = 0; // 退出后保持显示的秒数 (交给主界面接管)
 static int g_mode = 0;        // 0=相机 1=相册
 static volatile sig_atomic_t g_run = 1;
@@ -564,12 +566,21 @@ static void build_preview_maps(void) {
             pvy[dy] = (g_img_rot == 90) ? ry : (cam.w - 1 - ry);   // 源 X
         }
     } else {
+        // 0/180: 等比缩放居中, 16:9 源(720p)上下留黑边
+        int dw = MEDIA_W, dh = cam.w ? (MEDIA_W * cam.h / cam.w) : MEDIA_H;
+        if (dh > MEDIA_H) {
+            dh = MEDIA_H;
+            dw = cam.h ? (MEDIA_H * cam.w / cam.h) : MEDIA_W;
+        }
+        int ox = (MEDIA_W - dw) / 2, oy = (MEDIA_H - dh) / 2;
         for (int dx = 0; dx < MEDIA_W; dx++) {
-            int sx = dx * cam.w / MEDIA_W;
+            if (dx < ox || dx >= ox + dw) { pvx[dx] = -1; continue; }
+            int sx = (dx - ox) * cam.w / dw;
             pvx[dx] = (g_img_rot == 180) ? (cam.w - 1 - sx) : sx;
         }
         for (int dy = 0; dy < MEDIA_H; dy++) {
-            int sy = dy * cam.h / MEDIA_H;
+            if (dy < oy || dy >= oy + dh) { pvy[dy] = -1; continue; }
+            int sy = (dy - oy) * cam.h / dh;
             pvy[dy] = (g_img_rot == 180) ? (cam.h - 1 - sy) : sy;
         }
     }
@@ -594,11 +605,16 @@ static void blit_preview_canvas(const uint8_t *data) {
     } else {
         for (int dy = 0; dy < MEDIA_H; dy++) {
             int sy = pvy[dy];
+            uint32_t *orow = canvas + (size_t)dy * CW;
+            if (sy < 0) {
+                for (int dx = 0; dx < MEDIA_W; dx++) orow[dx] = 0x000000;
+                continue;
+            }
             const uint8_t *yrow = data + (size_t)sy * st;
             const uint8_t *uvrow = uvp + (size_t)(sy >> 1) * st;
-            uint32_t *orow = canvas + (size_t)dy * CW;
             for (int dx = 0; dx < MEDIA_W; dx++) {
                 int sx = pvx[dx];
+                if (sx < 0) { orow[dx] = 0x000000; continue; }
                 orow[dx] = yuv_px(yrow[sx], uvrow[sx & ~1] - 128, uvrow[(sx & ~1) + 1] - 128);
             }
         }
@@ -798,12 +814,12 @@ static int mpp_enc_open(int w, int h) {
     mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:bps_max", REC_BITRATE * 17 / 16);
     mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:bps_min", REC_BITRATE * 15 / 16);
     mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:fps_in_flex", 0);
-    mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:fps_in_num", REC_FPS);
+    mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:fps_in_num", g_rec_fps);
     mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:fps_in_denorm", 1);
     mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:fps_out_flex", 0);
-    mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:fps_out_num", REC_FPS);
+    mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:fps_out_num", g_rec_fps);
     mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:fps_out_denorm", 1);
-    mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:gop", REC_FPS * 2);
+    mpp_enc_cfg_set_s32(g_mpp_cfg, "rc:gop", g_rec_fps * 2);
     mpp_enc_cfg_set_s32(g_mpp_cfg, "codec:type", MPP_VIDEO_CodingAVC);
     if (g_mpp_mpi->control(g_mpp, MPP_ENC_SET_CFG, g_mpp_cfg)) {
         fprintf(stderr, "MPP SET_CFG fail\n");
@@ -820,22 +836,13 @@ static int mpp_enc_open(int w, int h) {
     if (!g_mpp_nv12) { mpp_enc_close(); return -1; }
     g_mpp_w = w; g_mpp_h = h; g_mpp_pts = 0;
     g_use_mpp = 1;
-    printf("REC encoder MPP avc %dx%d %d fps %d bps\n", w, h, REC_FPS, REC_BITRATE);
+    printf("REC encoder MPP avc %dx%d %d fps %d bps\n", w, h, g_rec_fps, REC_BITRATE);
     return 0;
 }
 
-// 把旋转后的 I420 拼成 NV12（按 16 对齐 stride）送入硬编
-static void mpp_enc_write(const uint8_t *y, const uint8_t *u, const uint8_t *v) {
+// 把 g_mpp_nv12 中的一帧送入 MPP 编码并写出码流
+static void mpp_enc_submit(void) {
     int w = g_mpp_w, h = g_mpp_h, hs = (w + 15) & ~15, vs = (h + 15) & ~15;
-    for (int r = 0; r < h; r++)
-        memcpy(g_mpp_nv12 + (size_t)r * hs, y + (size_t)r * w, w);
-    uint8_t *uvd = g_mpp_nv12 + (size_t)hs * h;
-    for (int r = 0; r < h / 2; r++) {
-        const uint8_t *ur = u + (size_t)r * (w / 2);
-        const uint8_t *vr = v + (size_t)r * (w / 2);
-        uint8_t *d = uvd + (size_t)r * hs;
-        for (int c = 0; c < w / 2; c++) { d[c * 2] = ur[c]; d[c * 2 + 1] = vr[c]; }
-    }
     memcpy(mpp_buffer_get_ptr(g_mpp_buf), g_mpp_nv12, (size_t)hs * vs * 3 / 2);
 
     MppFrame f = NULL;
@@ -846,7 +853,7 @@ static void mpp_enc_write(const uint8_t *y, const uint8_t *u, const uint8_t *v) 
     mpp_frame_set_ver_stride(f, vs);
     mpp_frame_set_fmt(f, MPP_FMT_YUV420SP);
     mpp_frame_set_buffer(f, g_mpp_buf);
-    mpp_frame_set_pts(f, (RK_S64)(g_mpp_pts * 1000000 / REC_FPS));
+    mpp_frame_set_pts(f, (RK_S64)(g_mpp_pts * 1000000 / g_rec_fps));
     g_mpp_pts++;
     int ret = g_mpp_mpi->encode_put_frame(g_mpp, f);
     mpp_frame_deinit(&f);
@@ -869,6 +876,32 @@ static void mpp_enc_write(const uint8_t *y, const uint8_t *u, const uint8_t *v) 
         pkt = NULL;
         break;
     }
+}
+
+// 把旋转后的 I420 拼成 NV12（按 16 对齐 stride）送入硬编
+static void mpp_enc_write(const uint8_t *y, const uint8_t *u, const uint8_t *v) {
+    int w = g_mpp_w, h = g_mpp_h, hs = (w + 15) & ~15;
+    for (int r = 0; r < h; r++)
+        memcpy(g_mpp_nv12 + (size_t)r * hs, y + (size_t)r * w, w);
+    uint8_t *uvd = g_mpp_nv12 + (size_t)hs * h;
+    for (int r = 0; r < h / 2; r++) {
+        const uint8_t *ur = u + (size_t)r * (w / 2);
+        const uint8_t *vr = v + (size_t)r * (w / 2);
+        uint8_t *d = uvd + (size_t)r * hs;
+        for (int c = 0; c < w / 2; c++) { d[c * 2] = ur[c]; d[c * 2 + 1] = vr[c]; }
+    }
+    mpp_enc_submit();
+}
+
+// g_img_rot==0 时直接把 V4L2 的 NV12 拷入编码缓冲，省掉一次 YUV 转换
+static void mpp_enc_write_nv12(const uint8_t *nv12, int w, int h, int stride) {
+    int hs = (w + 15) & ~15;
+    const uint8_t *uv = nv12 + (size_t)stride * h;
+    for (int r = 0; r < h; r++)
+        memcpy(g_mpp_nv12 + (size_t)r * hs, nv12 + (size_t)r * stride, (size_t)w);
+    for (int r = 0; r < h / 2; r++)
+        memcpy(g_mpp_nv12 + (size_t)hs * h + (size_t)r * hs, uv + (size_t)r * stride, (size_t)w);
+    mpp_enc_submit();
 }
 #endif
 
@@ -906,8 +939,8 @@ static int enc_init(int w, int h) {
     p.iPicHeight = h;
     p.iTargetBitrate = REC_BITRATE;
     p.iRCMode = RC_BITRATE_MODE;
-    p.fMaxFrameRate = REC_FPS;
-    p.uiIntraPeriod = REC_FPS * 2;
+    p.fMaxFrameRate = g_rec_fps;
+    p.uiIntraPeriod = g_rec_fps * 2;
     p.iTemporalLayerNum = 1;
     p.iSpatialLayerNum = 1;
     p.iMultipleThreadIdc = 2;
@@ -917,7 +950,7 @@ static int enc_init(int w, int h) {
     p.bEnableSceneChangeDetect = false;
     p.sSpatialLayers[0].iVideoWidth = w;
     p.sSpatialLayers[0].iVideoHeight = h;
-    p.sSpatialLayers[0].fFrameRate = REC_FPS;
+    p.sSpatialLayers[0].fFrameRate = g_rec_fps;
     p.sSpatialLayers[0].iSpatialBitrate = REC_BITRATE;
     p.sSpatialLayers[0].uiProfileIdc = PRO_BASELINE;
     p.sSpatialLayers[0].sSliceArgument.uiSliceMode = SM_SINGLE_SLICE;
@@ -928,6 +961,15 @@ static int enc_init(int w, int h) {
 }
 
 static void enc_frame(const uint8_t *data) {
+#ifdef HAVE_MPP
+    if (g_use_mpp && g_img_rot == 0) {
+        mpp_enc_write_nv12(data, cam.w, cam.h, cam.stride);
+        g_rec_frames++;
+        if (g_fts_n < (int)(sizeof(g_fts) / sizeof(g_fts[0])))
+            g_fts[g_fts_n++] = g_v4l_ts ? (double)g_v4l_ts / 1000.0 : now_ms();
+        return;
+    }
+#endif
     nv12_to_i420_rot(data, cam.w, cam.h, cam.stride, i420_y, i420_u, i420_v);
 #ifdef HAVE_MPP
     if (g_use_mpp) {
@@ -992,6 +1034,69 @@ static int wait_with_timeout(pid_t pid, int ms, int *st) {
     return 0;
 }
 
+// ---------------- 720p60 录像管线切换 ----------------
+// 录像时把 sensor/ISP 切到 1280x720@60，结束后恢复 2592->480 预览。
+// AIQ 必须重启，并在其进入 wait stream start 事件后再开流（实测等待 2s 足够）。
+static void hb_touch(void);   // 前置声明: 切换耗时长, 需维持 camera.sh 看门狗心跳
+
+static int media_ctl_fmt(const char *dev, const char *ent, const char *fmt) {
+    char cmd[512];
+    snprintf(cmd, sizeof(cmd), "media-ctl -d %s --set-v4l2 '\"%s\":0[fmt:%s]' 2>/dev/null",
+             dev, ent, fmt);
+    return system(cmd);
+}
+
+static int pipe_apply(int is720) {
+    const char *fmt = is720 ? "SGRBG10_1X10/1280x720" : "SGRBG10_1X10/2592x1944";
+    int w = is720 ? 1280 : 640, h = is720 ? 720 : 480;
+    printf("PIPE apply %s\n", is720 ? "720p60" : "2592->480p");
+    hb_touch();
+    cam_close();
+    system("start-stop-daemon -K -p /tmp/.rkaiq_3A 2>/dev/null");
+    system("killall -9 rkaiq_3A_server 2>/dev/null");
+    usleep(300000);
+    system("rm -f /tmp/.rkaiq_3A");
+    system("media-ctl -d /dev/media1 --link '\"m01_b_gc05a2 2-0037\":0 -> \"rockchip-csi2-dphy3\":0[1]' 2>/dev/null");
+    media_ctl_fmt("/dev/media1", "m01_b_gc05a2 2-0037", fmt);
+    media_ctl_fmt("/dev/media1", "rockchip-csi2-dphy3", fmt);
+    media_ctl_fmt("/dev/media1", "rockchip-mipi-csi2", fmt);
+    media_ctl_fmt("/dev/media3", "rkcif-mipi-lvds2", fmt);
+    media_ctl_fmt("/dev/media3", "rkisp-isp-subdev", fmt);
+    system("setsid /usr/bin/load_3A_server.sh >/dev/null 2>&1 &");
+    usleep(2000000);
+    hb_touch();
+    if (cam_open() < 0) { printf("PIPE cam_open fail\n"); return -1; }
+    if (cam_config(w, h, 4) < 0) { printf("PIPE cam_config fail\n"); cam_close(); return -1; }
+    int got = 0;
+    for (int i = 0; i < 20; i++) {
+        hb_touch();
+        int idx = cam_wait(200);
+        if (idx >= 0) { cam_requeue(idx); got = 1; break; }
+    }
+    hb_touch();
+    g_seq_init = 0;
+    build_preview_maps();
+    if (!got) { printf("PIPE no frame\n"); cam_close(); return -1; }
+    printf("PIPE apply ok %dx%d\n", cam.w, cam.h);
+    return 0;
+}
+
+static int pipe_switch(int to720) {
+    if (g_pipe720 == to720) return 0;
+    ui_toast(to720 ? "切换720P60..." : "恢复预览...", 2);
+    if (pipe_apply(to720) == 0) { g_pipe720 = to720; return 0; }
+    printf("PIPE switch %d fail, restore %d\n", to720, g_pipe720);
+    pipe_apply(g_pipe720);
+    return -1;
+}
+
+static void rec_restore_pipe(void) {
+    if (!g_pipe720) return;
+    printf("REC restore preview mode\n");
+    g_rec_fps = REC_FPS;
+    if (pipe_switch(0) != 0) printf("REC restore 480p fail\n");
+}
+
 static void rec_start(void) {
     if (g_rec) return;
     mkdir("/userdisk/videos", 0755);
@@ -1004,17 +1109,25 @@ static void rec_start(void) {
             return;
         }
     }
+    if (!g_pipe720) {
+        if (pipe_switch(1) != 0) {
+            printf("REC 720p60 unavailable, fallback 480p30\n");
+            ui_toast("720P不可用,用480P", 2);
+        }
+    }
+    if (cam.fd < 0) { printf("REC no camera\n"); ui_toast("相机不可用", 2); return; }
+    g_rec_fps = g_pipe720 ? 60 : REC_FPS;
     media_path(g_vfile, sizeof(g_vfile), "/userdisk/videos", "VID", "h264");
     snprintf(g_vmp4, sizeof(g_vmp4), "%s", g_vfile);
     char *dot = strrchr(g_vmp4, '.');
     if (dot) strcpy(dot, ".mp4");
     if (g_img_rot == 90 || g_img_rot == 270) {
-        if (enc_init(cam.h, cam.w) < 0) return;
+        if (enc_init(cam.h, cam.w) < 0) { rec_restore_pipe(); return; }
     } else {
-        if (enc_init(cam.w, cam.h) < 0) return;
+        if (enc_init(cam.w, cam.h) < 0) { rec_restore_pipe(); return; }
     }
     g_vf = fopen(g_vfile, "wb");
-    if (!g_vf) { perror("open video"); return; }
+    if (!g_vf) { perror("open video"); rec_restore_pipe(); return; }
     g_rec = true;
     g_rec_start = now_ms();
     g_rec_frames = 0;
@@ -1063,7 +1176,7 @@ static void rec_stop(void) {
         WelsDestroySVCEncoder(g_enc);
         g_enc = NULL;
     }
-    if (g_rec_frames <= 0) { unlink(g_vfile); unlink(fpsf); return; }
+    if (g_rec_frames <= 0) { unlink(g_vfile); unlink(fpsf); rec_restore_pipe(); return; }
     const char *ff = access("/usr/bin/ffmpeg", X_OK) == 0 ? "/usr/bin/ffmpeg" : "ffmpeg";
     char fr[32];
     snprintf(fr, sizeof(fr), "%d", mfps);
@@ -1090,6 +1203,7 @@ static void rec_stop(void) {
         printf("MP4 failed rc=%d, keep %s\n",
                WIFEXITED(st) ? WEXITSTATUS(st) : -1, g_vfile);
     }
+    rec_restore_pipe();
 }
 
 // ---------------- 旋转输出 ----------------
@@ -3195,9 +3309,14 @@ int main(int argc, char **argv) {
                 int idx = cam_wait(0);
                 d_dq = now_ms() - tq0;
                 if (idx >= 0) {
-                    double tb0 = now_ms();
-                    blit_preview_canvas(cam.buf[idx]);
-                    d_blit = now_ms() - tb0;
+                    // 720p60 录像时预览隔帧渲染(30fps)，把 CPU 留给 60fps 编码
+                    int do_preview = 1;
+                    if (g_rec && g_rec_fps >= 60) do_preview = ((g_rec_frames & 1) == 0);
+                    if (do_preview) {
+                        double tb0 = now_ms();
+                        blit_preview_canvas(cam.buf[idx]);
+                        d_blit = now_ms() - tb0;
+                    }
                     if (g_rec) {
                         double te0 = now_ms();
                         enc_frame(cam.buf[idx]);
@@ -3207,10 +3326,12 @@ int main(int argc, char **argv) {
                             rec_stop();
                         }
                     }
-                    ui_rec_overlay();
-                    double ts0 = now_ms();
-                    present();
-                    d_pres = now_ms() - ts0;
+                    if (do_preview) {
+                        ui_rec_overlay();
+                        double ts0 = now_ms();
+                        present();
+                        d_pres = now_ms() - ts0;
+                    }
                     cam_requeue(idx);
                     fps_frames++;
                     framed = 1;

@@ -1,0 +1,43 @@
+########## start Sat Nov 28 20:28:02 CST 2026 ##########
+manager_after_kill=3698
+OK
+t=0 wpa_state=DISCONNECTED
+t=1 wpa_state=SCANNING
+t=2 wpa_state=SCANNING
+t=3 wpa_state=COMPLETED
+===== link =====
+Connected to <MAC> (on wlan0)
+	SSID: <WIFI_SSID_5G>
+	freq: 5200
+	RX: 1084 bytes (11 packets)
+	TX: 481 bytes (5 packets)
+	signal: -64 dBm
+	rx bitrate: 6.0 MBit/s
+	tx bitrate: 6.0 MBit/s
+
+	bss flags:	short-preamble short-slot-time
+	dtim period:	1
+	beacon int:	100
+===== station =====
+	tx retries:	14
+	tx failed:	1
+	signal:  	-64 dBm
+	signal avg:	-66 dBm
+	beacon signal avg:	-64 dBm
+	tx bitrate:	6.0 MBit/s
+	rx bitrate:	6.0 MBit/s
+===== ping =====
+ping: socket: Address family not supported by protocol
+ping: connect: Network is unreachable
+===== speed =====
+bytes=0 speed=0B/s time=0.000000s
+===== restore 5G =====
+OK
+manager_restored=3842 3698
+Connected to <MAC> (on wlan0)
+	SSID: <WIFI_SSID_5G>
+	freq: 5200
+	RX: 21338 bytes (46 packets)
+	TX: 5038 bytes (27 packets)
+	signal: -63 dBm
+########## done Sat Nov 28 20:28:10 CST 2026 ##########

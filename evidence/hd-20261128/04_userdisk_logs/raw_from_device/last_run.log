@@ -1,0 +1,41 @@
+DRM ok 480x960 mode=480x960 pitch=1920
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+input touch=8(hyn_ts) pwr=6 home=7 x=0..480 y=0..960 swap=0
+camera ready 640x480 -> canvas 960x480 rot=270 imgrot=0
+PHOTO begin
+VCM /dev/v4l-subdev8 (m01_b_dw9714 2-000c
+)AF begin 640x480
+AF coarse f=0 s=320.1
+AF coarse f=16 s=39.6
+AF coarse f=32 s=319.5
+AF coarse f=48 s=319.9
+AF coarse f=64 s=320.2
+AF fine f=56 s=320.7
+AF fine f=60 s=321.1
+AF fine f=64 s=320.5
+AF best=60 sharp=321.1
+S_FMT 2592x1944 stride=2592 size=7558272 planes=1
+PHOTO 5MP got=1 2592x1944
+PHOTO /userdisk/photos/IMG_20261128_190535_120.jpg 2592x1944 write=1 513ms
+SENSOR /dev/v4l-subdev7 (m01_b_gc05a2 2-0037
+)PHOTO sensor exp=1829 again=2565 dgain=-1 focus=60
+RAW S_FMT busy, retry 1
+RAW fmt 2592x1944 stride=3328 size=6469632 fourcc=BA10
+RAW free=16877.5MB need=23.8MB
+RAW frame 1 idx=0 len=6496256 used=6469632
+RAW frame 2 idx=1 len=6496256 used=6469632
+RAW frame 3 idx=0 len=6496256 used=6469632
+RAW frame 4 idx=1 len=6496256 used=6469632
+RAW frame 5 idx=0 len=6496256 used=6469632
+RAW pack rt=1 lag1=-0.206 lag2=0.949 ok=1
+RAW saved /userdisk/photos/IMG_20261128_190535_120.raw 6469632 bytes
+DNG gray R/G/B=159.0/196.3/127.7 neutral=0.8103,1,0.6505
+DNG ok /userdisk/photos/IMG_20261128_190535_120.dng 2592x1944 bytes=11130346 preview=1
+RAW dng=0 184ms
+RAW json /userdisk/photos/IMG_20261128_190535_120.json
+PHOTO raw=0 914ms
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+keepdisplay child=4004 sec=8
+camera exit

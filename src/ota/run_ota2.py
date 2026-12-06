@@ -8,7 +8,7 @@ Serves:
              GET  /health                                 -> ok
   port 14514 GET/HEAD /<image>.img with HTTP Range        -> the firmware image
 
-Run:  python run_ota2.py --ip 192.168.137.1
+Run:  python run_ota2.py --ip <LAN_IP>
 """
 
 import argparse
@@ -208,7 +208,7 @@ def make_servers(ip, directory, image_name, metadata_name, payload_name):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Serve the round-2 DictPen X7 diagnostic OTA")
-    parser.add_argument("--ip", default="192.168.137.1")
+    parser.add_argument("--ip", default="<LAN_IP>")
     parser.add_argument("--dir", default=os.path.dirname(os.path.abspath(__file__)))
     parser.add_argument("--image", default=DEFAULTS["image"])
     parser.add_argument("--metadata", default=DEFAULTS["metadata"])

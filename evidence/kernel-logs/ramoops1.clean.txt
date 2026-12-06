@@ -1,0 +1,2306 @@
+Panic#2 Part1
+<4>[  629.637587] usb_storage: Unknown symbol scsi_is_host_device (err -2)
+<4>[  629.637604] usb_storage: Unknown symbol scsi_eh_restore_cmnd (err -2)
+<4>[  629.637680] usb_storage: Unknown symbol scsi_add_host_with_dma (err -2)
+<3>[  629.637762] usb_storage: module using GPL-only symbols uses symbols from proprietary module scsi_common.
+<4>[  629.637767] usb_storage: Unknown symbol scsi_normalize_sense (err -2)
+<4>[  629.637784] usb_storage: Unknown symbol scsi_host_alloc (err -2)
+<1>[  650.961553] rk817-bat: CC or CV charge...
+<1>[  650.965709] rk817-bat: thzy =1=res:25==test===###voltage:3814
+<1>[  650.965963] rk817-bat: 
+<1>[  650.965963] 
+<1>[  650.965963] ==22222222222REGE9 ====== 0xaa
+<1>[  650.965967] rk817-bat: thzy #####420######150#########450########
+<1>[  650.965967] 
+<1>[  650.965969] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[  676.556859] rk817-bat: RELAX_STS: 0
+<1>[  676.556866] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[  676.556869] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[  676.557503] rk817-bat: value = 0x133cb42
+<1>[  676.558018] rk817-bat: xxxxxxxxxxxxxxvalue = 0x133cb42
+<1>[  676.558024] rk817-bat: capacity = 385486
+<1>[  676.560237] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[  676.560249] rk817-bat: valtage usb: 4942
+<1>[  676.560650] rk817-bat: UPDATE: voltage_avg = 3884
+<1>[  676.560650] voltage_sys = 3902
+<1>[  676.560650] curren_avg = 569
+<1>[  676.560650] rsoc = 29905
+<1>[  676.560650] chrg_status = 3
+<1>[  676.560650] PWRON_CUR = -99
+<1>[  676.560650] remain_cap = 385486
+<1>[  676.562435] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3799, ocv_soc: 33
+<1>[  676.562444] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 29, battery->rsoc / 1000: 29
+<1>[  676.563439] rk817-bat: info start:
+<1>[  676.563447] rk817-bat: info: voltage_k = 70
+<1>[  676.563450] rk817-bat: info: voltage_b = 15
+<1>[  676.563452] rk817-bat: info: voltage = 3884
+<1>[  676.563455] rk817-bat: info: voltage_sys = 3902
+<1>[  676.563457] rk817-bat: info: current = 569
+<1>[  676.563459] rk817-bat: info: FCC = 1289
+<1>[  676.563462] rk817-bat: info: remain_cap = 385486
+<1>[  676.563465] rk817-bat: info: sm_remain_cap = 385486
+<1>[  676.563467] rk817-bat: info: sm_link = 1000
+<1>[  676.563470] rk817-bat: info: smooth_soc = 29944
+<1>[  676.563473] rk817-bat: info: zero_remain_cap = 0
+<1>[  676.563475] rk817-bat: info: zero_link = 0
+<1>[  676.563478] rk817-bat: info: zero_dsoc = 0
+<1>[  676.563480] rk817-bat: info: remain_cap = 385486
+<1>[  676.563483] rk817-bat: info: dsoc = 29005, dsoc/1000 = 29
+<1>[  676.563486] rk817-bat: info: rsoc = 29905
+<1>[  676.563488] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[  676.563491] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[  676.563496] rk817-bat: dsoc/1000 = 29, dsoc = 29005, rsoc = 29905, info: zero_link = 0, voltage = 3884, sm_link = 1000, remain_cap = 385486
+<1>[  676.563498] rk817-bat: info END.
+<1>[  676.563500] rk817-bat: info END.
+<1>[  676.566492] rk817-bat: Caloffset: 0x7fea
+<1>[  676.566499] rk817-bat: IOFFSET: 0x7fea
+<1>[  676.567026] rk817-bat: Caloffset: 0x7fea
+<1>[  681.679936] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=29005, current=569, fake_offline=0
+<1>[  681.679944] rk817-bat: step3: smooth algorithm...
+<1>[  681.681332] rk817-bat: smooth: smooth_soc = 29944, dsoc = 29005, battery->sm_linek = 1000
+<1>[  681.681340] rk817-bat: smooth: sm_remain_cap = 385486, remain_cap = 386243
+<1>[  681.681343] rk817-bat: smooth: delta_cap = 757, dsoc = 29005
+<1>[  681.681346] rk817-bat: smooth: ydsoc = 58, fcc = 1289
+<1>[  681.681728] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=58; cap:old=385486, new:386243; delta_cap=757
+<1>[  681.681733] rk817-bat: smooth: smooth_soc = 30002, dsoc = 30002
+<1>[  681.681736] rk817-bat: smooth: delta_cap = 757, dsoc = 30002
+<1>[  681.682289] rk817-bat: changed: dsoc=30002, rsoc=29964, v=3884, ov=3704 c=569, cap=386243, f=1289
+<1>[  681.682298] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[  681.682298] init=0, sw=0, calib=0, below0=0, force=0
+<1>[  681.693032] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  681.693853] rk817-bat: +++aa++thzy+++++ adc value: 0x2722
+<1>[  681.693864] rk817-bat: xxxxxxxxxxxxxtemperature:420  K : 18  b: 0x13
+<1>[  681.693867] rk817-bat: ++++++++++++ bat_ts_vol: 197
+<1>[  681.693871] rk817-bat: xxxxxxxxxxxxx+res: 5564
+<1>[  681.694009] rk817-bat: YYYYYYYY: ntc_data[0] : 5564, ntc_data[1]: 5564, ntc_data[2]: 5564
+<1>[  681.694016] rk817-bat: i: 1, ntc_data[0]: 5564, ntc_data[1]: 5564, ntc_data[2]: 5564, ntc_res: 5564 ,temp: 5564
+<1>[  681.694019] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5564
+<1>[  681.694022] rk817-bat: 0000000000000000000000000 the use tempture res: 5564
+<1>[  681.694304] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 354
+<1>[  681.694309] rk817-bat: ****************change tscur********************
+<1>[  681.694446] rk817-bat: thzy [battery] res=5564 i=82 temp=420 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[  681.697029] rk817-bat: 
+<1>[  681.697029]  work REGE9 ====== 0xaa
+<1>[  681.697179] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  681.697316] rk817-bat: CHRG_CUR_SEL: 0x1
+<1>[  681.697446] rk817-bat: REG0xF1 ====== 0x82
+<1>[  681.697576] rk817-bat: REG0xEB====== 0xb3
+<1>[  681.697580] rk817-bat: battery->stop_smooth: 0
+<6>[  687.985216] bes2600_update_pwr_table pwr_tbl_idx=2
+<6>[  687.985216] 
+<6>[  690.054052] bes2600_update_pwr_table pwr_tbl_idx=1
+<6>[  690.054052] 
+<1>[  712.400200] rk817-bat: CC or CV charge...
+<1>[  712.404392] rk817-bat: thzy =1=res:25==test===###voltage:3818
+<1>[  712.404661] rk817-bat: 
+<1>[  712.404661] 
+<1>[  712.404661] ==22222222222REGE9 ====== 0xaa
+<1>[  712.404666] rk817-bat: thzy #####420######150#########450########
+<1>[  712.404666] 
+<1>[  712.404669] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[  737.997253] rk817-bat: RELAX_STS: 0
+<1>[  737.997260] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[  737.997263] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[  737.997903] rk817-bat: value = 0x13b7ed0
+<1>[  737.998413] rk817-bat: xxxxxxxxxxxxxxvalue = 0x13b7ed0
+<1>[  737.998418] rk817-bat: capacity = 395118
+<1>[  738.000219] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[  738.000227] rk817-bat: valtage usb: 4934
+<1>[  738.000490] rk817-bat: UPDATE: voltage_avg = 3888
+<1>[  738.000490] voltage_sys = 3906
+<1>[  738.000490] curren_avg = 569
+<1>[  738.000490] rsoc = 30653
+<1>[  738.000490] chrg_status = 3
+<1>[  738.000490] PWRON_CUR = -99
+<1>[  738.000490] remain_cap = 395118
+<1>[  738.002289] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3803, ocv_soc: 34
+<1>[  738.002298] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 30, battery->rsoc / 1000: 30
+<1>[  738.003294] rk817-bat: info start:
+<1>[  738.003301] rk817-bat: info: voltage_k = 70
+<1>[  738.003304] rk817-bat: info: voltage_b = 15
+<1>[  738.003306] rk817-bat: info: voltage = 3888
+<1>[  738.003309] rk817-bat: info: voltage_sys = 3906
+<1>[  738.003312] rk817-bat: info: current = 569
+<1>[  738.003314] rk817-bat: info: FCC = 1289
+<1>[  738.003316] rk817-bat: info: remain_cap = 395118
+<1>[  738.003319] rk817-bat: info: sm_remain_cap = 395118
+<1>[  738.003322] rk817-bat: info: sm_link = 1000
+<1>[  738.003325] rk817-bat: info: smooth_soc = 30687
+<1>[  738.003327] rk817-bat: info: zero_remain_cap = 0
+<1>[  738.003329] rk817-bat: info: zero_link = 0
+<1>[  738.003332] rk817-bat: info: zero_dsoc = 0
+<1>[  738.003334] rk817-bat: info: remain_cap = 395118
+<1>[  738.003337] rk817-bat: info: dsoc = 30002, dsoc/1000 = 30
+<1>[  738.003339] rk817-bat: info: rsoc = 30653
+<1>[  738.003342] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[  738.003345] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[  738.003350] rk817-bat: dsoc/1000 = 30, dsoc = 30002, rsoc = 30653, info: zero_link = 0, voltage = 3888, sm_link = 1000, remain_cap = 395118
+<1>[  738.003352] rk817-bat: info END.
+<1>[  738.003354] rk817-bat: info END.
+<1>[  738.006297] rk817-bat: Caloffset: 0x7fea
+<1>[  738.006304] rk817-bat: IOFFSET: 0x7fea
+<1>[  738.006870] rk817-bat: Caloffset: 0x7fea
+<1>[  743.120159] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=30002, current=569, fake_offline=0
+<1>[  743.120166] rk817-bat: step3: smooth algorithm...
+<1>[  743.121574] rk817-bat: smooth: smooth_soc = 30687, dsoc = 30002, battery->sm_linek = 1000
+<1>[  743.121580] rk817-bat: smooth: sm_remain_cap = 395118, remain_cap = 395875
+<1>[  743.121583] rk817-bat: smooth: delta_cap = 757, dsoc = 30002
+<1>[  743.121586] rk817-bat: smooth: ydsoc = 58, fcc = 1289
+<1>[  743.122082] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=58; cap:old=395118, new:395875; delta_cap=757
+<1>[  743.122091] rk817-bat: smooth: smooth_soc = 30745, dsoc = 30002
+<1>[  743.122094] rk817-bat: smooth: delta_cap = 757, dsoc = 30002
+<1>[  743.123013] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  743.123786] rk817-bat: +++aa++thzy+++++ adc value: 0x284f
+<1>[  743.123793] rk817-bat: xxxxxxxxxxxxxtemperature:410  K : 18  b: 0x13
+<1>[  743.123795] rk817-bat: ++++++++++++ bat_ts_vol: 202
+<1>[  743.123799] rk817-bat: xxxxxxxxxxxxx+res: 5738
+<1>[  743.123932] rk817-bat: YYYYYYYY: ntc_data[0] : 5677, ntc_data[1]: 5710, ntc_data[2]: 5738
+<1>[  743.123938] rk817-bat: i: 1, ntc_data[0]: 5738, ntc_data[1]: 5710, ntc_data[2]: 5738, ntc_res: 5738 ,temp: 5728
+<1>[  743.123941] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5728
+<1>[  743.123944] rk817-bat: 0000000000000000000000000 the use tempture res: 5728
+<1>[  743.124202] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 352
+<1>[  743.124206] rk817-bat: ****************change tscur********************
+<1>[  743.124340] rk817-bat: thzy [battery] res=5728 i=81 temp=410 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[  743.126524] rk817-bat: 
+<1>[  743.126524]  work REGE9 ====== 0xaa
+<1>[  743.126661] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  743.126792] rk817-bat: CHRG_CUR_SEL: 0x1
+<1>[  743.126922] rk817-bat: REG0xF1 ====== 0x82
+<1>[  743.127051] rk817-bat: REG0xEB====== 0xb3
+<1>[  743.127055] rk817-bat: battery->stop_smooth: 0
+<1>[  763.602762] rk817-bat: changed: dsoc=31005, rsoc=30973, v=3890, ov=3704 c=569, cap=399246, f=1289
+<1>[  763.602775] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[  763.602775] init=0, sw=0, calib=0, below0=0, force=0
+<1>[  773.840526] rk817-bat: CC or CV charge...
+<1>[  773.844296] rk817-bat: thzy =1=res:25==test===###voltage:3823
+<1>[  773.844560] rk817-bat: 
+<1>[  773.844560] 
+<1>[  773.844560] ==22222222222REGE9 ====== 0xaa
+<1>[  773.844564] rk817-bat: thzy #####410######150#########450########
+<1>[  773.844564] 
+<1>[  773.844567] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<6>[  774.450098] mpp_service mpp-srv: remove device
+<6>[  774.450505] mpp_jpgdec ff450000.jpegd: remove device
+<6>[  774.452223] mpp_rkvdec2 ff340100.rkvdec: remove device
+<4>[  775.487222] rk_vcodec: Unknown symbol __check_object_size (err -2)
+<4>[  775.487445] rk_vcodec: Unknown symbol rockchip_ipa_get_static_power (err -2)
+<4>[  775.487524] rk_vcodec: Unknown symbol rockchip_uninit_opp_table (err -2)
+<4>[  775.487566] rk_vcodec: Unknown symbol rockchip_ipa_power_model_init (err -2)
+<4>[  775.487611] rk_vcodec: Unknown symbol __list_add_valid (err -2)
+<4>[  775.487718] rk_vcodec: Unknown symbol __list_del_entry_valid (err -2)
+<4>[  775.510883] rk_vcodec: Unknown symbol __check_object_size (err -2)
+<4>[  775.511086] rk_vcodec: Unknown symbol rockchip_ipa_get_static_power (err -2)
+<4>[  775.511154] rk_vcodec: Unknown symbol rockchip_uninit_opp_table (err -2)
+<4>[  775.511192] rk_vcodec: Unknown symbol rockchip_ipa_power_model_init (err -2)
+<4>[  775.511229] rk_vcodec: Unknown symbol __list_add_valid (err -2)
+<4>[  775.511315] rk_vcodec: Unknown symbol __list_del_entry_valid (err -2)
+<6>[  788.561498] mpp_service mpp-srv: 0d40b4ed5cee author: Yandong Lin 2023-05-29 video: rockchip: mpp: fix some issue for ccu flow
+<6>[  788.561508] mpp_service mpp-srv: probe start
+<6>[  788.563988] mpp_jpgdec ff450000.jpegd: probe device
+<6>[  788.566294] mpp_jpgdec ff450000.jpegd: probing finish
+<6>[  788.567009] mpp_rkvdec2 ff340100.rkvdec: rkvdec, probing start
+<3>[  788.567331] rkvdec2_init:996: failed on clk_get clk_core
+<3>[  788.567338] rkvdec2_init:999: failed on clk_get clk_cabac
+<3>[  788.567374] mpp_rkvdec2 ff340100.rkvdec: shared_niu_a is not found!
+<3>[  788.567378] rkvdec2_init:1022: No niu aclk reset resource define
+<3>[  788.567383] mpp_rkvdec2 ff340100.rkvdec: shared_niu_h is not found!
+<3>[  788.567386] rkvdec2_init:1025: No niu hclk reset resource define
+<3>[  788.567392] mpp_rkvdec2 ff340100.rkvdec: shared_video_core is not found!
+<3>[  788.567395] rkvdec2_init:1028: No core reset resource define
+<3>[  788.567400] mpp_rkvdec2 ff340100.rkvdec: shared_video_cabac is not found!
+<3>[  788.567404] rkvdec2_init:1031: No cabac reset resource define
+<3>[  788.567443] mpp_rkvdec2 ff340100.rkvdec: could not find property rcb-iova
+<6>[  788.567498] mpp_rkvdec2 ff340100.rkvdec: link mode probe finish
+<6>[  788.567549] mpp_rkvdec2 ff340100.rkvdec: probing finish
+<6>[  788.567863] mpp_service mpp-srv: probe success
+<1>[  799.437212] rk817-bat: RELAX_STS: 0
+<1>[  799.437219] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[  799.437222] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[  799.437849] rk817-bat: value = 0x1435399
+<1>[  799.438352] rk817-bat: xxxxxxxxxxxxxxvalue = 0x1435399
+<1>[  799.438358] rk817-bat: capacity = 404888
+<1>[  799.440500] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[  799.440508] rk817-bat: valtage usb: 4939
+<1>[  799.440769] rk817-bat: UPDATE: voltage_avg = 3893
+<1>[  799.440769] voltage_sys = 3911
+<1>[  799.440769] curren_avg = 569
+<1>[  799.440769] rsoc = 31411
+<1>[  799.440769] chrg_status = 3
+<1>[  799.440769] PWRON_CUR = -99
+<1>[  799.440769] remain_cap = 404888
+<1>[  799.442691] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3808, ocv_soc: 36
+<1>[  799.442702] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 31, battery->rsoc / 1000: 31
+<1>[  799.443679] rk817-bat: info start:
+<1>[  799.443688] rk817-bat: info: voltage_k = 70
+<1>[  799.443692] rk817-bat: info: voltage_b = 15
+<1>[  799.443695] rk817-bat: info: voltage = 3893
+<1>[  799.443697] rk817-bat: info: voltage_sys = 3911
+<1>[  799.443699] rk817-bat: info: current = 569
+<1>[  799.443702] rk817-bat: info: FCC = 1289
+<1>[  799.443704] rk817-bat: info: remain_cap = 404888
+<1>[  799.443707] rk817-bat: info: sm_remain_cap = 404888
+<1>[  799.443709] rk817-bat: info: sm_link = 1000
+<1>[  799.443712] rk817-bat: info: smooth_soc = 31440
+<1>[  799.443714] rk817-bat: info: zero_remain_cap = 0
+<1>[  799.443716] rk817-bat: info: zero_link = 0
+<1>[  799.443718] rk817-bat: info: zero_dsoc = 0
+<1>[  799.443721] rk817-bat: info: remain_cap = 404888
+<1>[  799.443724] rk817-bat: info: dsoc = 31005, dsoc/1000 = 31
+<1>[  799.443727] rk817-bat: info: rsoc = 31411
+<1>[  799.443729] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[  799.443732] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[  799.443737] rk817-bat: dsoc/1000 = 31, dsoc = 31005, rsoc = 31411, info: zero_link = 0, voltage = 3893, sm_link = 1000, remain_cap = 404888
+<1>[  799.443739] rk817-bat: info END.
+<1>[  799.443741] rk817-bat: info END.
+<1>[  799.446683] rk817-bat: Caloffset: 0x7fea
+<1>[  799.446692] rk817-bat: IOFFSET: 0x7fea
+<1>[  799.447201] rk817-bat: Caloffset: 0x7fea
+<1>[  804.560161] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=31005, current=569, fake_offline=0
+<1>[  804.560170] rk817-bat: step3: smooth algorithm...
+<1>[  804.561572] rk817-bat: smooth: smooth_soc = 31440, dsoc = 31005, battery->sm_linek = 1000
+<1>[  804.561579] rk817-bat: smooth: sm_remain_cap = 404888, remain_cap = 405713
+<1>[  804.561582] rk817-bat: smooth: delta_cap = 825, dsoc = 31005
+<1>[  804.561586] rk817-bat: smooth: ydsoc = 64, fcc = 1289
+<1>[  804.562295] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=64; cap:old=404888, new:405713; delta_cap=825
+<1>[  804.562304] rk817-bat: smooth: smooth_soc = 31504, dsoc = 31005
+<1>[  804.562307] rk817-bat: smooth: delta_cap = 825, dsoc = 31005
+<1>[  804.563533] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  804.564315] rk817-bat: +++aa++thzy+++++ adc value: 0x28ed
+<1>[  804.564322] rk817-bat: xxxxxxxxxxxxxtemperature:410  K : 18  b: 0x13
+<1>[  804.564325] rk817-bat: ++++++++++++ bat_ts_vol: 205
+<1>[  804.564328] rk817-bat: xxxxxxxxxxxxx+res: 5823
+<1>[  804.564461] rk817-bat: YYYYYYYY: ntc_data[0] : 5823, ntc_data[1]: 5823, ntc_data[2]: 5823
+<1>[  804.564466] rk817-bat: i: 1, ntc_data[0]: 5823, ntc_data[1]: 5823, ntc_data[2]: 5823, ntc_res: 5823 ,temp: 5823
+<1>[  804.564469] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5823
+<1>[  804.564472] rk817-bat: 0000000000000000000000000 the use tempture res: 5823
+<1>[  804.564729] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 352
+<1>[  804.564732] rk817-bat: ****************change tscur********************
+<1>[  804.564866] rk817-bat: thzy [battery] res=5823 i=81 temp=410 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[  804.567377] rk817-bat: 
+<1>[  804.567377]  work REGE9 ====== 0xaa
+<1>[  804.567514] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  804.567646] rk817-bat: CHRG_CUR_SEL: 0x1
+<1>[  804.567776] rk817-bat: REG0xF1 ====== 0x82
+<1>[  804.567907] rk817-bat: REG0xEB====== 0xb3
+<1>[  804.567910] rk817-bat: battery->stop_smooth: 0
+<1>[  835.283618] rk817-bat: CC or CV charge...
+<1>[  835.287852] rk817-bat: thzy =1=res:25==test===###voltage:3827
+<1>[  835.288115] rk817-bat: 
+<1>[  835.288115] 
+<1>[  835.288115] ==22222222222REGE9 ====== 0xaa
+<1>[  835.288119] rk817-bat: thzy #####400######150#########450########
+<1>[  835.288119] 
+<1>[  835.288123] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[  845.522415] rk817-bat: changed: dsoc=32002, rsoc=31976, v=3896, ov=3704 c=569, cap=412180, f=1289
+<1>[  845.522429] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[  845.522429] init=0, sw=0, calib=0, below0=0, force=0
+<1>[  860.877341] rk817-bat: RELAX_STS: 0
+<1>[  860.877351] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[  860.877353] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[  860.878004] rk817-bat: value = 0x14b0810
+<1>[  860.878524] rk817-bat: xxxxxxxxxxxxxxvalue = 0x14b0810
+<1>[  860.878528] rk817-bat: capacity = 414588
+<1>[  860.880354] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[  860.880367] rk817-bat: valtage usb: 4925
+<1>[  860.880645] rk817-bat: UPDATE: voltage_avg = 3897
+<1>[  860.880645] voltage_sys = 3915
+<1>[  860.880645] curren_avg = 569
+<1>[  860.880645] rsoc = 32163
+<1>[  860.880645] chrg_status = 3
+<1>[  860.880645] PWRON_CUR = -99
+<1>[  860.880645] remain_cap = 414588
+<1>[  860.882576] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3812, ocv_soc: 37
+<1>[  860.882587] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 32, battery->rsoc / 1000: 32
+<1>[  860.883602] rk817-bat: info start:
+<1>[  860.883611] rk817-bat: info: voltage_k = 70
+<1>[  860.883613] rk817-bat: info: voltage_b = 15
+<1>[  860.883616] rk817-bat: info: voltage = 3897
+<1>[  860.883619] rk817-bat: info: voltage_sys = 3915
+<1>[  860.883621] rk817-bat: info: current = 569
+<1>[  860.883624] rk817-bat: info: FCC = 1289
+<1>[  860.883626] rk817-bat: info: remain_cap = 414588
+<1>[  860.883629] rk817-bat: info: sm_remain_cap = 414588
+<1>[  860.883632] rk817-bat: info: sm_link = 1000
+<1>[  860.883634] rk817-bat: info: smooth_soc = 32188
+<1>[  860.883637] rk817-bat: info: zero_remain_cap = 0
+<1>[  860.883639] rk817-bat: info: zero_link = 0
+<1>[  860.883642] rk817-bat: info: zero_dsoc = 0
+<1>[  860.883644] rk817-bat: info: remain_cap = 414588
+<1>[  860.883648] rk817-bat: info: dsoc = 32002, dsoc/1000 = 32
+<1>[  860.883650] rk817-bat: info: rsoc = 32163
+<1>[  860.883653] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[  860.883656] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[  860.883661] rk817-bat: dsoc/1000 = 32, dsoc = 32002, rsoc = 32163, info: zero_link = 0, voltage = 3897, sm_link = 1000, remain_cap = 414588
+<1>[  860.883663] rk817-bat: info END.
+<1>[  860.883665] rk817-bat: info END.
+<1>[  860.886417] rk817-bat: Caloffset: 0x7fea
+<1>[  860.886425] rk817-bat: IOFFSET: 0x7fea
+<1>[  860.886947] rk817-bat: Caloffset: 0x7fea
+<1>[  866.000195] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=32002, current=569, fake_offline=0
+<1>[  866.000205] rk817-bat: step3: smooth algorithm...
+<1>[  866.001605] rk817-bat: smooth: smooth_soc = 32188, dsoc = 32002, battery->sm_linek = 1000
+<1>[  866.001614] rk817-bat: smooth: sm_remain_cap = 414588, remain_cap = 415345
+<1>[  866.001619] rk817-bat: smooth: delta_cap = 757, dsoc = 32002
+<1>[  866.001622] rk817-bat: smooth: ydsoc = 58, fcc = 1289
+<1>[  866.002360] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=58; cap:old=414588, new:415345; delta_cap=757
+<1>[  866.002371] rk817-bat: smooth: smooth_soc = 32246, dsoc = 32002
+<1>[  866.002374] rk817-bat: smooth: delta_cap = 757, dsoc = 32002
+<1>[  866.003532] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  866.004309] rk817-bat: +++aa++thzy+++++ adc value: 0x2968
+<1>[  866.004319] rk817-bat: xxxxxxxxxxxxxtemperature:400  K : 18  b: 0x13
+<1>[  866.004321] rk817-bat: ++++++++++++ bat_ts_vol: 207
+<1>[  866.004325] rk817-bat: xxxxxxxxxxxxx+res: 5914
+<1>[  866.004465] rk817-bat: YYYYYYYY: ntc_data[0] : 5914, ntc_data[1]: 5914, ntc_data[2]: 5914
+<1>[  866.004470] rk817-bat: i: 1, ntc_data[0]: 5914, ntc_data[1]: 5914, ntc_data[2]: 5914, ntc_res: 5914 ,temp: 5914
+<1>[  866.004474] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5914
+<1>[  866.004476] rk817-bat: 0000000000000000000000000 the use tempture res: 5914
+<1>[  866.004738] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 350
+<1>[  866.004742] rk817-bat: ****************change tscur********************
+<1>[  866.004878] rk817-bat: thzy [battery] res=5914 i=80 temp=400 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[  866.007237] rk817-bat: 
+<1>[  866.007237]  work REGE9 ====== 0xaa
+<1>[  866.007381] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  866.007511] rk817-bat: CHRG_CUR_SEL: 0x1
+<1>[  866.007640] rk817-bat: REG0xF1 ====== 0x82
+<1>[  866.007770] rk817-bat: REG0xEB====== 0xb3
+<1>[  866.007773] rk817-bat: battery->stop_smooth: 0
+<1>[  896.720908] rk817-bat: CC or CV charge...
+<1>[  896.725191] rk817-bat: thzy =1=res:25==test===###voltage:3831
+<1>[  896.725455] rk817-bat: 
+<1>[  896.725455] 
+<1>[  896.725455] ==22222222222REGE9 ====== 0xaa
+<1>[  896.725462] rk817-bat: thzy #####400######150#########450########
+<1>[  896.725462] 
+<1>[  896.725465] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<12>[  906.552438] before miniapp
+<12>[  906.735985] [test_start_up_time] show logo start
+<12>[  907.331278] [test_start_up_time] primaryStartup->initial
+<12>[  907.401950] [test_start_up_time] primaryStartup->startup
+<12>[  907.405251] [test_start_up_time] startup==preload==start
+<6>[  908.849520] RKNPU: allocate iova start: 0x00000000eae90000, size: 245760
+<6>[  908.849682] RKNPU: allocate size: 122880 with cache size: 122880
+<12>[  909.118214] [test_start_up_time] startup==preload==finish
+<12>[  909.122162] [test_start_up_time] startup==home==start
+<12>[  909.255798] [test_start_up_time] startup==home==finish
+<12>[  909.260403] [test_start_up_time] bootComplete
+<4>[  909.527829] watchdog drivers/watchdog/watchdog_dev.c: control_store: 603: stop
+<1>[  922.317218] rk817-bat: RELAX_STS: 0
+<1>[  922.317227] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[  922.317229] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[  922.317872] rk817-bat: value = 0x152bce1
+<1>[  922.318380] rk817-bat: xxxxxxxxxxxxxxvalue = 0x152bce1
+<1>[  922.318387] rk817-bat: capacity = 424220
+<1>[  922.321564] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[  922.321573] rk817-bat: valtage usb: 4923
+<1>[  922.322044] rk817-bat: UPDATE: voltage_avg = 3901
+<1>[  922.322044] voltage_sys = 3919
+<1>[  922.322044] curren_avg = 569
+<1>[  922.322044] rsoc = 32910
+<1>[  922.322044] chrg_status = 3
+<1>[  922.322044] PWRON_CUR = -99
+<1>[  922.322044] remain_cap = 424220
+<1>[  922.323830] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3816, ocv_soc: 38
+<1>[  922.323839] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 32, battery->rsoc / 1000: 32
+<1>[  922.324831] rk817-bat: info start:
+<1>[  922.324842] rk817-bat: info: voltage_k = 70
+<1>[  922.324844] rk817-bat: info: voltage_b = 15
+<1>[  922.324847] rk817-bat: info: voltage = 3901
+<1>[  922.324849] rk817-bat: info: voltage_sys = 3919
+<1>[  922.324852] rk817-bat: info: current = 569
+<1>[  922.324854] rk817-bat: info: FCC = 1289
+<1>[  922.324857] rk817-bat: info: remain_cap = 424220
+<1>[  922.324860] rk817-bat: info: sm_remain_cap = 424220
+<1>[  922.324862] rk817-bat: info: sm_link = 1000
+<1>[  922.324865] rk817-bat: info: smooth_soc = 32930
+<1>[  922.324868] rk817-bat: info: zero_remain_cap = 0
+<1>[  922.324870] rk817-bat: info: zero_link = 0
+<1>[  922.324872] rk817-bat: info: zero_dsoc = 0
+<1>[  922.324875] rk817-bat: info: remain_cap = 424220
+<1>[  922.324879] rk817-bat: info: dsoc = 32002, dsoc/1000 = 32
+<1>[  922.324881] rk817-bat: info: rsoc = 32910
+<1>[  922.324884] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[  922.324886] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[  922.324892] rk817-bat: dsoc/1000 = 32, dsoc = 32002, rsoc = 32910, info: zero_link = 0, voltage = 3901, sm_link = 1000, remain_cap = 424220
+<1>[  922.324894] rk817-bat: info END.
+<1>[  922.324896] rk817-bat: info END.
+<1>[  922.328748] rk817-bat: Caloffset: 0x7fed
+<1>[  922.328756] rk817-bat: IOFFSET: 0x7fed
+<1>[  922.329262] rk817-bat: Caloffset: 0x7fed
+<1>[  927.443473] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=32002, current=569, fake_offline=0
+<1>[  927.443480] rk817-bat: step3: smooth algorithm...
+<1>[  927.444845] rk817-bat: smooth: smooth_soc = 32930, dsoc = 32002, battery->sm_linek = 1000
+<1>[  927.444849] rk817-bat: smooth: sm_remain_cap = 424220, remain_cap = 425184
+<1>[  927.444852] rk817-bat: smooth: delta_cap = 964, dsoc = 32002
+<1>[  927.444854] rk817-bat: smooth: ydsoc = 74, fcc = 1289
+<1>[  927.445357] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=74; cap:old=424220, new:425184; delta_cap=964
+<1>[  927.445362] rk817-bat: smooth: smooth_soc = 33004, dsoc = 33004
+<1>[  927.445365] rk817-bat: smooth: delta_cap = 964, dsoc = 33004
+<1>[  927.446054] rk817-bat: changed: dsoc=33004, rsoc=32985, v=3902, ov=3704 c=569, cap=425184, f=1289
+<1>[  927.446061] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[  927.446061] init=0, sw=0, calib=0, below0=0, force=0
+<1>[  927.447717] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  927.449124] rk817-bat: +++aa++thzy+++++ adc value: 0x29b4
+<1>[  927.449133] rk817-bat: xxxxxxxxxxxxxtemperature:400  K : 18  b: 0x13
+<1>[  927.449135] rk817-bat: ++++++++++++ bat_ts_vol: 209
+<1>[  927.449138] rk817-bat: xxxxxxxxxxxxx+res: 5971
+<1>[  927.449517] rk817-bat: YYYYYYYY: ntc_data[0] : 5942, ntc_data[1]: 5942, ntc_data[2]: 5942
+<1>[  927.449524] rk817-bat: i: 1, ntc_data[0]: 5971, ntc_data[1]: 5942, ntc_data[2]: 5942, ntc_res: 5971 ,temp: 5951
+<1>[  927.449527] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5951
+<1>[  927.449530] rk817-bat: 0000000000000000000000000 the use tempture res: 5951
+<1>[  927.449784] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 350
+<1>[  927.449787] rk817-bat: ****************change tscur********************
+<1>[  927.449918] rk817-bat: thzy [battery] res=5951 i=80 temp=400 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[  927.452193] rk817-bat: 
+<1>[  927.452193]  work REGE9 ====== 0xaa
+<1>[  927.452322] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  927.452449] rk817-bat: CHRG_CUR_SEL: 0x6
+<1>[  927.452576] rk817-bat: REG0xF1 ====== 0x82
+<1>[  927.452704] rk817-bat: REG0xEB====== 0xb7
+<1>[  927.452706] rk817-bat: battery->stop_smooth: 0
+<6>[  930.824074] mpp_service mpp-srv: remove device
+<6>[  930.824478] mpp_jpgdec ff450000.jpegd: remove device
+<6>[  930.825159] mpp_rkvdec2 ff340100.rkvdec: remove device
+<4>[  931.860420] rk_vcodec: Unknown symbol __list_add_valid (err -2)
+<4>[  931.860523] rk_vcodec: Unknown symbol __list_del_entry_valid (err -2)
+<4>[  931.884504] rk_vcodec: Unknown symbol __list_add_valid (err -2)
+<4>[  931.884609] rk_vcodec: Unknown symbol __list_del_entry_valid (err -2)
+<3>[  955.896132] [HYN]hyn_suspend: Enter
+<3>[  955.896143] [HYN]hyn_esd_suspend: Enter
+<3>[  955.896145] [HYN]hyn_esd_switch: Enter
+<3>[  955.896148] [HYN]  Esd protector stopped!
+<3>[  955.896157] [HYN]hyn_esd_switch: Exit(191)
+<3>[  955.896159] [HYN]hyn_esd_suspend: Exit(154)
+<3>[  955.896170] [HYN][Error]hyn_enter_deep_sleep
+<3>[  955.896172] [HYN][Error]Set TP to sleep mode mutcap
+<3>[  955.896323] [HYN]hyn_suspend: Exit(1692)
+<6>[  956.161886] rockchip-vop2 ff400000.vop: [drm:vop2_crtc_atomic_disable] Crtc atomic disable vp0
+<6>[  956.246153] RKNPU ff300000.npu: RKNPU: set rknpu freq: 300000000, volt: 825000
+<1>[  958.160991] rk817-bat: CC or CV charge...
+<1>[  958.166535] rk817-bat: thzy =1=res:25==test===###voltage:3868
+<1>[  958.166887] rk817-bat: 
+<1>[  958.166887] 
+<1>[  958.166887] ==22222222222REGE9 ====== 0xaa
+<1>[  958.166908] rk817-bat: thzy #####410######150#########450########
+<1>[  958.166908] 
+<1>[  958.166923] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[  983.752659] rk817-bat: RELAX_STS: 0
+<1>[  983.752685] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[  983.752695] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[  983.755023] rk817-bat: value = 0x163bf52
+<1>[  983.755665] rk817-bat: xxxxxxxxxxxxxxvalue = 0x163bf52
+<1>[  983.755679] rk817-bat: capacity = 445548
+<1>[  983.758939] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[  983.758989] rk817-bat: valtage usb: 4793
+<1>[  983.759331] rk817-bat: UPDATE: voltage_avg = 4042
+<1>[  983.759331] voltage_sys = 4102
+<1>[  983.759331] curren_avg = 1368
+<1>[  983.759331] rsoc = 34565
+<1>[  983.759331] chrg_status = 3
+<1>[  983.759331] PWRON_CUR = -99
+<1>[  983.759331] remain_cap = 445548
+<1>[  983.763374] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3837, ocv_soc: 42
+<1>[  983.763411] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 34, battery->rsoc / 1000: 34
+<1>[  983.765197] rk817-bat: info start:
+<1>[  983.765230] rk817-bat: info: voltage_k = 70
+<1>[  983.765241] rk817-bat: info: voltage_b = 15
+<1>[  983.765251] rk817-bat: info: voltage = 4042
+<1>[  983.765261] rk817-bat: info: voltage_sys = 4102
+<1>[  983.765272] rk817-bat: info: current = 1368
+<1>[  983.765280] rk817-bat: info: FCC = 1289
+<1>[  983.765290] rk817-bat: info: remain_cap = 445548
+<1>[  983.765299] rk817-bat: info: sm_remain_cap = 445548
+<1>[  983.765308] rk817-bat: info: sm_link = 1000
+<1>[  983.765317] rk817-bat: info: smooth_soc = 34627
+<1>[  983.765328] rk817-bat: info: zero_remain_cap = 0
+<1>[  983.765338] rk817-bat: info: zero_link = 0
+<1>[  983.765346] rk817-bat: info: zero_dsoc = 0
+<1>[  983.765356] rk817-bat: info: remain_cap = 445548
+<1>[  983.765367] rk817-bat: info: dsoc = 34137, dsoc/1000 = 34
+<1>[  983.765375] rk817-bat: info: rsoc = 34565
+<1>[  983.765386] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[  983.765396] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[  983.765414] rk817-bat: dsoc/1000 = 34, dsoc = 34137, rsoc = 34565, info: zero_link = 0, voltage = 4042, sm_link = 1000, remain_cap = 445548
+<1>[  983.765422] rk817-bat: info END.
+<1>[  983.765430] rk817-bat: info END.
+<1>[  983.770837] rk817-bat: Caloffset: 0x7fed
+<1>[  983.770865] rk817-bat: IOFFSET: 0x7fed
+<1>[  983.771573] rk817-bat: Caloffset: 0x7fed
+<1>[  988.874072] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=34137, current=1368, fake_offline=0
+<1>[  988.874096] rk817-bat: step3: smooth algorithm...
+<1>[  988.875758] rk817-bat: smooth: smooth_soc = 34627, dsoc = 34137, battery->sm_linek = 1000
+<1>[  988.875780] rk817-bat: smooth: sm_remain_cap = 445548, remain_cap = 447406
+<1>[  988.875791] rk817-bat: smooth: delta_cap = 1858, dsoc = 34137
+<1>[  988.875803] rk817-bat: smooth: ydsoc = 144, fcc = 1289
+<1>[  988.876292] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=144; cap:old=445548, new:447406; delta_cap=1858
+<1>[  988.876312] rk817-bat: smooth: smooth_soc = 34771, dsoc = 34137
+<1>[  988.876323] rk817-bat: smooth: delta_cap = 1858, dsoc = 34137
+<1>[  988.879857] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  988.881712] rk817-bat: +++aa++thzy+++++ adc value: 0x280c
+<1>[  988.881744] rk817-bat: xxxxxxxxxxxxxtemperature:420  K : 18  b: 0x13
+<1>[  988.881754] rk817-bat: ++++++++++++ bat_ts_vol: 201
+<1>[  988.881766] rk817-bat: xxxxxxxxxxxxx+res: 5417
+<1>[  988.881944] rk817-bat: YYYYYYYY: ntc_data[0] : 5501, ntc_data[1]: 5444, ntc_data[2]: 5444
+<1>[  988.881962] rk817-bat: i: 1, ntc_data[0]: 5417, ntc_data[1]: 5444, ntc_data[2]: 5444, ntc602762] rk817-bat:
+
+
+
+
+<1>[  988.881973] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5435
+<1>[  988.881983] rk817-bat: 0000000000000000000000000 the use tempture res: 5435
+<1>[  988.882306] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 371
+<1>[  988.882317] rk817-bat: ****************change tscur********************
+<1>[  988.882497] rk817-bat: thzy [battery] res=5435 i=83 temp=430 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[  988.887195] rk817-bat: 
+<1>[  988.887195]  work REGE9 ====== 0xaa
+<1>[  988.887380] rk817-bat: REG0xE5 ====== 0xcb
+<1>[  988.887545] rk817-bat: CHRG_CUR_SEL: 0x6
+<1>[  988.887709] rk817-bat: REG0xF1 ====== 0x82
+<1>[  988.887871] rk817-bat: REG0xEB====== 0xb3
+<1>[  988.887882] rk817-bat: battery->stop_smooth: 0
+<1>[  999.113995] rk817-bat: changed: dsoc=35069, rsoc=35008, v=4046, ov=3704 c=1368, cap=451259, f=1289
+<1>[  999.114033] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[  999.114033] init=0, sw=0, calib=0, below0=0, force=0
+<1>[ 1019.590850] rk817-bat: CC or CV charge...
+<1>[ 1019.597694] rk817-bat: thzy =1=res:25==test===###voltage:3884
+<1>[ 1019.598242] rk817-bat: 
+<1>[ 1019.598242] 
+<1>[ 1019.598242] ==22222222222REGE9 ====== 0xaa
+<1>[ 1019.598260] rk817-bat: thzy #####430######150#########450########
+<1>[ 1019.598260] 
+<1>[ 1019.598270] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[ 1045.187444] rk817-bat: RELAX_STS: 0
+<1>[ 1045.187473] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[ 1045.187484] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[ 1045.188318] rk817-bat: value = 0x17643a9
+<1>[ 1045.188977] rk817-bat: xxxxxxxxxxxxxxvalue = 0x17643a9
+<1>[ 1045.188996] rk817-bat: capacity = 468734
+<1>[ 1045.191212] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[ 1045.191263] rk817-bat: valtage usb: 4810
+<1>[ 1045.191617] rk817-bat: UPDATE: voltage_avg = 4054
+<1>[ 1045.191617] voltage_sys = 4113
+<1>[ 1045.191617] curren_avg = 1368
+<1>[ 1045.191617] rsoc = 36364
+<1>[ 1045.191617] chrg_status = 3
+<1>[ 1045.191617] PWRON_CUR = -99
+<1>[ 1045.191617] remain_cap = 468734
+<1>[ 1045.193845] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3849, ocv_soc: 45
+<1>[ 1045.193877] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 36, battery->rsoc / 1000: 36
+<1>[ 1045.195151] rk817-bat: info start:
+<1>[ 1045.195181] rk817-bat: info: voltage_k = 70
+<1>[ 1045.195197] rk817-bat: info: voltage_b = 15
+<1>[ 1045.195207] rk817-bat: info: voltage = 4054
+<1>[ 1045.195216] rk817-bat: info: voltage_sys = 4113
+<1>[ 1045.195225] rk817-bat: info: current = 1368
+<1>[ 1045.195238] rk817-bat: info: FCC = 1289
+<1>[ 1045.195247] rk817-bat: info: remain_cap = 468734
+<1>[ 1045.195260] rk817-bat: info: sm_remain_cap = 468734
+<1>[ 1045.195273] rk817-bat: info: sm_link = 1000
+<1>[ 1045.195283] rk817-bat: info: smooth_soc = 36470
+<1>[ 1045.195295] rk817-bat: info: zero_remain_cap = 0
+<1>[ 1045.195305] rk817-bat: info: zero_link = 0
+<1>[ 1045.195314] rk817-bat: info: zero_dsoc = 0
+<1>[ 1045.195324] rk817-bat: info: remain_cap = 468734
+<1>[ 1045.195335] rk817-bat: info: dsoc = 36028, dsoc/1000 = 36
+<1>[ 1045.195346] rk817-bat: info: rsoc = 36364
+<1>[ 1045.195357] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[ 1045.195369] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[ 1045.195388] rk817-bat: dsoc/1000 = 36, dsoc = 36028, rsoc = 36364, info: zero_link = 0, voltage = 4054, sm_link = 1000, remain_cap = 468734
+<1>[ 1045.195396] rk817-bat: info END.
+<1>[ 1045.195405] rk817-bat: info END.
+<1>[ 1045.198747] rk817-bat: Caloffset: 0x7fed
+<1>[ 1045.198768] rk817-bat: IOFFSET: 0x7fed
+<1>[ 1045.199431] rk817-bat: Caloffset: 0x7fed
+<1>[ 1050.317543] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=36028, current=1368, fake_offline=0
+<1>[ 1050.317570] rk817-bat: step3: smooth algorithm...
+<1>[ 1050.319797] rk817-bat: smooth: smooth_soc = 36470, dsoc = 36028, battery->sm_linek = 1000
+<1>[ 1050.319824] rk817-bat: smooth: sm_remain_cap = 468734, remain_cap = 470592
+<1>[ 1050.319836] rk817-bat: smooth: delta_cap = 1858, dsoc = 36028
+<1>[ 1050.319847] rk817-bat: smooth: ydsoc = 144, fcc = 1289
+<1>[ 1050.320347] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=144; cap:old=468734, new:470592; delta_cap=1858
+<1>[ 1050.320365] rk817-bat: smooth: smooth_soc = 36614, dsoc = 36028
+<1>[ 1050.320375] rk817-bat: smooth: delta_cap = 1858, dsoc = 36028
+<1>[ 1050.322340] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1050.323281] rk817-bat: +++aa++thzy+++++ adc value: 0x27c4
+<1>[ 1050.323304] rk817-bat: xxxxxxxxxxxxxtemperature:430  K : 18  b: 0x13
+<1>[ 1050.323315] rk817-bat: ++++++++++++ bat_ts_vol: 200
+<1>[ 1050.323327] rk817-bat: xxxxxxxxxxxxx+res: 5361
+<1>[ 1050.323500] rk817-bat: YYYYYYYY: ntc_data[0] : 5361, ntc_data[1]: 5361, ntc_data[2]: 5361
+<1>[ 1050.323519] rk817-bat: i: 1, ntc_data[0]: 5361, ntc_data[1]: 5361, ntc_data[2]: 5361, ntc_res: 5361 ,temp: 5361
+<1>[ 1050.323529] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5361
+<1>[ 1050.323539] rk817-bat: 0000000000000000000000000 the use tempture res: 5361
+<1>[ 1050.323858] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 373
+<1>[ 1050.323867] rk817-bat: ****************change tscur********************
+<1>[ 1050.324047] rk817-bat: thzy [battery] res=5361 i=83 temp=430 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[ 1050.327726] rk817-bat: 
+<1>[ 1050.327726]  work REGE9 ====== 0xaa
+<1>[ 1050.327973] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1050.328144] rk817-bat: CHRG_CUR_SEL: 0x6
+<1>[ 1050.328318] rk817-bat: REG0xF1 ====== 0x82
+<1>[ 1050.328487] rk817-bat: REG0xEB====== 0xb3
+<1>[ 1050.328500] rk817-bat: battery->stop_smooth: 0
+<1>[ 1065.673826] rk817-bat: changed: dsoc=37088, rsoc=36983, v=4057, ov=3704 c=1368, cap=476715, f=1289
+<1>[ 1065.673867] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[ 1065.673867] init=0, sw=0, calib=0, below0=0, force=0
+<1>[ 1081.031393] rk817-bat: CC or CV charge...
+<1>[ 1081.036810] rk817-bat: thzy =1=res:25==test===###voltage:3895
+<1>[ 1081.037123] rk817-bat: 
+<1>[ 1081.037123] 
+<1>[ 1081.037123] ==22222222222REGE9 ====== 0xaa
+<1>[ 1081.037140] rk817-bat: thzy #####430######150#########450########
+<1>[ 1081.037140] 
+<1>[ 1081.037151] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[ 1106.628100] rk817-bat: RELAX_STS: 0
+<1>[ 1106.628124] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[ 1106.628133] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[ 1106.628887] rk817-bat: value = 0x1891442
+<1>[ 1106.629498] rk817-bat: xxxxxxxxxxxxxxvalue = 0x1891442
+<1>[ 1106.629512] rk817-bat: capacity = 492264
+<1>[ 1106.631644] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[ 1106.631661] rk817-bat: valtage usb: 4814
+<1>[ 1106.631993] rk817-bat: UPDATE: voltage_avg = 4064
+<1>[ 1106.631993] voltage_sys = 4124
+<1>[ 1106.631993] curren_avg = 1367
+<1>[ 1106.631993] rsoc = 38189
+<1>[ 1106.631993] chrg_status = 3
+<1>[ 1106.631993] PWRON_CUR = -99
+<1>[ 1106.631993] remain_cap = 492264
+<1>[ 1106.634142] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3859, ocv_soc: 47
+<1>[ 1106.634169] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 38, battery->rsoc / 1000: 38
+<1>[ 1106.635381] rk817-bat: info start:
+<1>[ 1106.635403] rk817-bat: info: voltage_k = 70
+<1>[ 1106.635413] rk817-bat: info: voltage_b = 15
+<1>[ 1106.635422] rk817-bat: info: voltage = 4064
+<1>[ 1106.635431] rk817-bat: info: voltage_sys = 4124
+<1>[ 1106.635441] rk817-bat: info: current = 1367
+<1>[ 1106.635449] rk817-bat: info: FCC = 1289
+<1>[ 1106.635459] rk817-bat: info: remain_cap = 492264
+<1>[ 1106.635470] rk817-bat: info: sm_remain_cap = 492264
+<1>[ 1106.635478] rk817-bat: info: sm_link = 1000
+<1>[ 1106.635488] rk817-bat: info: smooth_soc = 38340
+<1>[ 1106.635496] rk817-bat: info: zero_remain_cap = 0
+<1>[ 1106.635505] rk817-bat: info: zero_link = 0
+<1>[ 1106.635514] rk817-bat: info: zero_dsoc = 0
+<1>[ 1106.635523] rk817-bat: info: remain_cap = 492264
+<1>[ 1106.635534] rk817-bat: info: dsoc = 38148, dsoc/1000 = 38
+<1>[ 1106.635543] rk817-bat: info: rsoc = 38189
+<1>[ 1106.635553] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[ 1106.635563] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[ 1106.635581] rk817-bat: dsoc/1000 = 38, dsoc = 38148, rsoc = 38189, info: zero_link = 0, voltage = 4064, sm_link = 1000, remain_cap = 492264
+<1>[ 1106.635589] rk817-bat: info END.
+<1>[ 1106.635598] rk817-bat: info END.
+<1>[ 1106.638854] rk817-bat: Caloffset: 0x7fed
+<1>[ 1106.638871] rk817-bat: IOFFSET: 0x7fed
+<1>[ 1106.639488] rk817-bat: Caloffset: 0x7fed
+<1>[ 1111.754225] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=38148, current=1368, fake_offline=0
+<1>[ 1111.754249] rk817-bat: step3: smooth algorithm...
+<1>[ 1111.756608] rk817-bat: smooth: smooth_soc = 38340, dsoc = 38148, battery->sm_linek = 1000
+<1>[ 1111.756630] rk817-bat: smooth: sm_remain_cap = 492264, remain_cap = 494190
+<1>[ 1111.756642] rk817-bat: smooth: delta_cap = 1926, dsoc = 38148
+<1>[ 1111.756653] rk817-bat: smooth: ydsoc = 149, fcc = 1289
+<1>[ 1111.757125] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=149; cap:old=492264, new:494190; delta_cap=1926
+<1>[ 1111.757142] rk817-bat: smooth: smooth_soc = 38489, dsoc = 38148
+<1>[ 1111.757153] rk817-bat: smooth: delta_cap = 1926, dsoc = 38148
+<1>[ 1111.759665] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1111.760564] rk817-bat: +++aa++thzy+++++ adc value: 0x27fb
+<1>[ 1111.760581] rk817-bat: xxxxxxxxxxxxxtemperature:430  K : 18  b: 0x13
+<1>[ 1111.760591] rk817-bat: ++++++++++++ bat_ts_vol: 201
+<1>[ 1111.760601] rk817-bat: xxxxxxxxxxxxx+res: 5388
+<1>[ 1111.760766] rk817-bat: YYYYYYYY: ntc_data[0] : 5361, ntc_data[1]: 5388, ntc_data[2]: 5388
+<1>[ 1111.760785] rk817-bat: i: 1, ntc_data[0]: 5388, ntc_data[1]: 5388, ntc_data[2]: 5388, ntc_res: 5388 ,temp: 5388
+<1>[ 1111.760795] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5388
+<1>[ 1111.760805] rk817-bat: 0000000000000000000000000 the use tempture res: 5388
+<1>[ 1111.762393] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 373
+<1>[ 1111.762407] rk817-bat: ****************change tscur********************
+<1>[ 1111.762594] rk817-bat: thzy [battery] res=5388 i=83 temp=430 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[ 1111.765695] rk817-bat: 
+<1>[ 1111.765695]  work REGE9 ====== 0xaa
+<1>[ 1111.765861] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1111.766021] rk817-bat: CHRG_CUR_SEL: 0x6
+<1>[ 1111.766178] rk817-bat: REG0xF1 ====== 0x82
+<1>[ 1111.766336] rk817-bat: REG0xEB====== 0xb3
+<1>[ 1111.766346] rk817-bat: battery->stop_smooth: 0
+<1>[ 1132.235294] rk817-bat: changed: dsoc=39075, rsoc=38926, v=4067, ov=3704 c=1368, cap=501758, f=1289
+<1>[ 1132.235343] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[ 1132.235343] init=0, sw=0, calib=0, below0=0, force=0
+<1>[ 1142.471258] rk817-bat: CC or CV charge...
+<1>[ 1142.477523] rk817-bat: thzy =1=res:25==test===###voltage:3904
+<1>[ 1142.478745] rk817-bat: 
+<1>[ 1142.478745] 
+<1>[ 1142.478745] ==22222222222REGE9 ====== 0xaa
+<1>[ 1142.478774] rk817-bat: thzy #####430######150#########450########
+<1>[ 1142.478774] 
+<1>[ 1142.478784] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[ 1168.067393] rk817-bat: RELAX_STS: 0
+<1>[ 1168.067418] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[ 1168.067427] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[ 1168.069671] rk817-bat: value = 0x19b9730
+<1>[ 1168.070310] rk817-bat: xxxxxxxxxxxxxxvalue = 0x19b9730
+<1>[ 1168.070327] rk817-bat: capacity = 515449
+<1>[ 1168.073472] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[ 1168.073504] rk817-bat: valtage usb: 4809
+<1>[ 1168.073843] rk817-bat: UPDATE: voltage_avg = 4073
+<1>[ 1168.073843] voltage_sys = 4133
+<1>[ 1168.073843] curren_avg = 1368
+<1>[ 1168.073843] rsoc = 39988
+<1>[ 1168.073843] chrg_status = 3
+<1>[ 1168.073843] PWRON_CUR = -99
+<1>[ 1168.073843] remain_cap = 515449
+<1>[ 1168.077838] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3868, ocv_soc: 48
+<1>[ 1168.077876] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 39, battery->rsoc / 1000: 39
+<1>[ 1168.082394] rk817-bat: info start:
+<1>[ 1168.082435] rk817-bat: info: voltage_k = 70
+<1>[ 1168.082451] rk817-bat: info: voltage_b = 15
+<1>[ 1168.082462] rk817-bat: info: voltage = 4073
+<1>[ 1168.082471] rk817-bat: info: voltage_sys = 4133
+<1>[ 1168.082480] rk817-bat: info: current = 1368
+<1>[ 1168.082489] rk817-bat: info: FCC = 1289
+<1>[ 1168.082499] rk817-bat: info: remain_cap = 515449
+<1>[ 1168.082509] rk817-bat: info: sm_remain_cap = 515449
+<1>[ 1168.082517] rk817-bat: info: sm_link = 1000
+<1>[ 1168.082528] rk817-bat: info: smooth_soc = 40135
+<1>[ 1168.082538] rk817-bat: info: zero_remain_cap = 0
+<1>[ 1168.082547] rk817-bat: info: zero_link = 0
+<1>[ 1168.082555] rk817-bat: info: zero_dsoc = 0
+<1>[ 1168.082564] rk817-bat: info: remain_cap = 515449
+<1>[ 1168.082575] rk817-bat: info: dsoc = 40135, dsoc/1000 = 40
+<1>[ 1168.082584] rk817-bat: info: rsoc = 39988
+<1>[ 1168.082595] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[ 1168.082607] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[ 1168.082626] rk817-bat: dsoc/1000 = 40, dsoc = 40135, rsoc = 39988, info: zero_link = 0, voltage = 4073, sm_link = 1000, remain_cap = 515449
+<1>[ 1168.082633] rk817-bat: info END.
+<1>[ 1168.082640] rk817-bat: info END.
+<1>[ 1168.093313] rk817-bat: Caloffset: 0x7fed
+<1>[ 1168.093339] rk817-bat: IOFFSET: 0x7fed
+<1>[ 1168.094016] rk817-bat: Caloffset: 0x7fed
+<1>[ 1173.190877] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=40135, current=1368, fake_offline=0
+<1>[ 1173.190908] rk817-bat: step3: smooth algorithm...
+<1>[ 1173.194964] rk817-bat: smooth: smooth_soc = 40135, dsoc = 40135, battery->sm_linek = 1000
+<1>[ 1173.194991] rk817-bat: smooth: sm_remain_cap = 515449, remain_cap = 517376
+<1>[ 1173.195002] rk817-bat: smooth: delta_cap = 1927, dsoc = 40135
+<1>[ 1173.195014] rk817-bat: smooth: ydsoc = 149, fcc = 1289
+<1>[ 1173.195506] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=149; cap:old=515449, new:517376; delta_cap=1927
+<1>[ 1173.195523] rk817-bat: smooth: smooth_soc = 40284, dsoc = 40135
+<1>[ 1173.195533] rk817-bat: smooth: delta_cap = 1927, dsoc = 40135
+<1>[ 1173.196923] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1173.198077] rk817-bat: +++aa++thzy+++++ adc value: 0x2839
+<1>[ 1173.198102] rk817-bat: xxxxxxxxxxxxxtemperature:430  K : 18  b: 0x13
+<1>[ 1173.198112] rk817-bat: ++++++++++++ bat_ts_vol: 202
+<1>[ 1173.198123] rk817-bat: xxxxxxxxxxxxx+res: 5415
+<1>[ 1173.198304] rk817-bat: YYYYYYYY: ntc_data[0] : 5415, ntc_data[1]: 5415, ntc_data[2]: 5415
+<1>[ 1173.198324] rk817-bat: i: 1, ntc_data[0]: 5415, ntc_data[1]: 5415, ntc_data[2]: 5415, ntc_res: 5415 ,temp: 5415
+<1>[ 1173.198335] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5415
+<1>[ 1173.198346] rk817-bat: 0000000000000000000000000 the use tempture res: 5415
+<1>[ 1173.198679] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 373
+<1>[ 1173.198694] rk817-bat: ****************change tscur********************
+<1>[ 1173.198879] rk817-bat: thzy [battery] res=5415 i=83 temp=430 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[ 1173.201642] rk817-bat: 
+<1>[ 1173.201642]  work REGE9 ====== 0xaa
+<1>[ 1173.201832] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1173.201997] rk817-bat: CHRG_CUR_SEL: 0x6
+<1>[ 1173.202166] rk817-bat: REG0xF1 ====== 0x82
+<1>[ 1173.202333] rk817-bat: REG0xEB====== 0xb3
+<1>[ 1173.202344] rk817-bat: battery->stop_smooth: 0
+<1>[ 1198.793991] rk817-bat: changed: dsoc=41051, rsoc=40906, v=4078, ov=3704 c=1368, cap=527283, f=1289
+<1>[ 1198.794034] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[ 1198.794034] init=0, sw=0, calib=0, below0=0, force=0
+<1>[ 1203.910759] rk817-bat: CC or CV charge...
+<1>[ 1203.916245] rk817-bat: thzy =1=res:25==test===###voltage:3914
+<1>[ 1203.916568] rk817-bat: 
+<1>[ 1203.916568] 
+<1>[ 1203.916568] ==22222222222REGE9 ====== 0xaa
+<1>[ 1203.916583] rk817-bat: thzy #####430######150#########450########
+<1>[ 1203.916583] 
+<1>[ 1203.916594] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<4>[ 1227.301717] scsi_mod: Unknown symbol scsi_req_init (err -2)
+<4>[ 1227.301892] scsi_mod: Unknown symbol sg_scsi_ioctl (err -2)
+<4>[ 1227.364907] scsi_mod: Unknown symbol scsi_req_init (err -2)
+<4>[ 1227.365075] scsi_mod: Unknown symbol sg_scsi_ioctl (err -2)
+<4>[ 1227.496346] sd_mod: Unknown symbol scsi_print_sense_hdr (err -2)
+<4>[ 1227.496451] sd_mod: Unknown symbol scsi_mode_sense (err -2)
+<4>[ 1227.496529] sd_mod: Unknown symbol scsi_autopm_put_device (err -2)
+<4>[ 1227.496590] sd_mod: Unknown symbol scsi_device_get (err -2)
+<4>[ 1227.496732] sd_mod: Unknown symbol scsi_get_sense_info_fld (err -2)
+<4>[ 1227.496792] sd_mod: Unknown symbol scsi_get_vpd_page (err -2)
+<4>[ 1227.496906] sd_mod: Unknown symbol scsicam_bios_param (err -2)
+<4>[ 1227.496991] sd_mod: Unknown symbol scsi_command_normalize_sense (err -2)
+<4>[ 1227.497058] sd_mod: Unknown symbol scsi_device_set_state (err -2)
+<4>[ 1227.497124] sd_mod: Unknown symbol scsi_test_unit_ready (err -2)
+<4>[ 1227.497184] sd_mod: Unknown symbol scsi_block_when_processing_errors (err -2)
+<4>[ 1227.497257] sd_mod: Unknown symbol scsi_register_driver (err -2)
+<4>[ 1227.497324] sd_mod: Unknown symbol scsi_ioctl (err -2)
+<4>[ 1227.497384] sd_mod: Unknown symbol scsi_verify_blk_ioctl (err -2)
+<4>[ 1227.497492] sd_mod: Unknown symbol scsi_device_put (err -2)
+<4>[ 1227.497559] sd_mod: Unknown symbol scsi_compat_ioctl (err -2)
+<4>[ 1227.497619] sd_mod: Unknown symbol scsi_sd_pm_domain (err -2)
+<4>[ 1227.497870] sd_mod: Unknown symbol sdev_prefix_printk (err -2)
+<4>[ 1227.497947] sd_mod: Unknown symbol scsi_report_opcode (err -2)
+<4>[ 1227.498074] sd_mod: Unknown symbol __scsi_execute (err -2)
+<4>[ 1227.498224] sd_mod: Unknown symbol scsi_alloc_sgtables (err -2)
+<4>[ 1227.498285] sd_mod: Unknown symbol scsi_autopm_get_device (err -2)
+<4>[ 1227.498345] sd_mod: Unknown symbol scsi_cmd_blk_ioctl (err -2)
+<4>[ 1227.498411] sd_mod: Unknown symbol scsi_print_command (err -2)
+<4>[ 1227.498508] sd_mod: Unknown symbol scmd_printk (err -2)
+<4>[ 1227.498568] sd_mod: Unknown symbol scsi_free_sgtables (err -2)
+<4>[ 1227.498628] sd_mod: Unknown symbol scsi_mode_select (err -2)
+<4>[ 1227.498709] sd_mod: Unknown symbol scsi_ioctl_block_when_processing_errors (err -2)
+<4>[ 1227.498806] sd_mod: Unknown symbol scsi_set_medium_removal (err -2)
+<4>[ 1227.519720] sd_mod: Unknown symbol scsi_print_sense_hdr (err -2)
+<4>[ 1227.519825] sd_mod: Unknown symbol scsi_mode_sense (err -2)
+<4>[ 1227.519904] sd_mod: Unknown symbol scsi_autopm_put_device (err -2)
+<4>[ 1227.519965] sd_mod: Unknown symbol scsi_device_get (err -2)
+<4>[ 1227.520107] sd_mod: Unknown symbol scsi_get_sense_info_fld (err -2)
+<4>[ 1227.520167] sd_mod: Unknown symbol scsi_get_vpd_page (err -2)
+<4>[ 1227.520283] sd_mod: Unknown symbol scsicam_bios_param (err -2)
+<4>[ 1227.520368] sd_mod: Unknown symbol scsi_command_normalize_sense (err -2)
+<4>[ 1227.520434] sd_mod: Unknown symbol scsi_device_set_state (err -2)
+<4>[ 1227.520500] sd_mod: Unknown symbol scsi_test_unit_ready (err -2)
+<4>[ 1227.520561] sd_mod: Unknown symbol scsi_block_when_processing_errors (err -2)
+<4>[ 1227.520632] sd_mod: Unknown symbol scsi_register_driver (err -2)
+<4>[ 1227.520699] sd_mod: Unknown symbol scsi_ioctl (err -2)
+<4>[ 1227.520759] sd_mod: Unknown symbol scsi_verify_blk_ioctl (err -2)
+<4>[ 1227.520869] sd_mod: Unknown symbol scsi_device_put (err -2)
+<4>[ 1227.520934] sd_mod: Unknown symbol scsi_compat_ioctl (err -2)
+<4>[ 1227.521114] sd_mod: Unknown symbol scsi_sd_pm_domain (err -2)
+<4>[ 1227.521257] sd_mod: Unknown symbol sdev_prefix_printk (err -2)
+<4>[ 1227.521350] sd_mod: Unknown symbol scsi_report_opcode (err -2)
+<4>[ 1227.521474] sd_mod: Unknown symbol __scsi_execute (err -2)
+<4>[ 1227.521626] sd_mod: Unknown symbol scsi_alloc_sgtables (err -2)
+<4>[ 1227.521688] sd_mod: Unknown symbol scsi_autopm_get_device (err -2)
+<4>[ 1227.521748] sd_mod: Unknown symbol scsi_cmd_blk_ioctl (err -2)
+<4>[ 1227.521813] sd_mod: Unknown symbol scsi_print_command (err -2)
+<4>[ 1227.521910] sd_mod: Unknown symbol scmd_printk (err -2)
+<4>[ 1227.521971] sd_mod: Unknown symbol scsi_free_sgtables (err -2)
+<4>[ 1227.522031] sd_mod: Unknown symbol scsi_mode_select (err -2)
+<4>[ 1227.522111] sd_mod: Unknown symbol scsi_ioctl_block_when_processing_errors (err -2)
+<4>[ 1227.522208] sd_mod: Unknown symbol scsi_set_medium_removal (err -2)
+<4>[ 1227.741606] usb_storage: Unknown symbol scsi_report_device_reset (err -2)
+<4>[ 1227.741893] usb_storage: Unknown symbol scsi_remove_host (err -2)
+<4>[ 1227.742031] usb_storage: Unknown symbol scsi_report_bus_reset (err -2)
+<4>[ 1227.742275] usb_storage: Unknown symbol scsi_eh_prep_cmnd (err -2)
+<4>[ 1227.742670] usb_storage: Unknown symbol scsi_host_put (err -2)
+<4>[ 1227.742804] usb_storage: Unknown symbol scsi_scan_host (err -2)
+<4>[ 1227.743066] usb_storage: Unknown symbol scsi_is_host_device (err -2)
+<4>[ 1227.743132] usb_storage: Unknown symbol scsi_eh_restore_cmnd (err -2)
+<4>[ 1227.743414] usb_storage: Unknown symbol scsi_add_host_with_dma (err -2)
+<4>[ 1227.743541] usb_storage: Unknown symbol scsi_host_alloc (err -2)
+<4>[ 1227.782427] usb_storage: Unknown symbol scsi_report_device_reset (err -2)
+<4>[ 1227.782707] usb_storage: Unknown symbol scsi_remove_host (err -2)
+<4>[ 1227.782842] usb_storage: Unknown symbol scsi_report_bus_reset (err -2)
+<4>[ 1227.783086] usb_storage: Unknown symbol scsi_eh_prep_cmnd (err -2)
+<4>[ 1227.783468] usb_storage: Unknown symbol scsi_host_put (err -2)
+<4>[ 1227.783602] usb_storage: Unknown symbol scsi_scan_host (err -2)
+<4>[ 1227.783857] usb_storage: Unknown symbol scsi_is_host_device (err -2)
+<4>[ 1227.783924] usb_storage: Unknown symbol scsi_eh_restore_cmnd (err -2)
+<4>[ 1227.784205] usb_storage: Unknown symbol scsi_add_host_with_dma (err -2)
+<4>[ 1227.784437] usb_storage: Unknown symbol scsi_host_alloc (err -2)
+<4>[ 1228.082177] --YYS-- pwrkey_fall_irq 
+<4>[ 1228.241678] --YYS-- pwrkey_rise_irq 
+<6>[ 1228.270759] RKNPU ff300000.npu: RKNPU: set rknpu freq: 800000000, volt: 925000
+<6>[ 1228.288417] rockchip-vop2 ff400000.vop: [drm:vop2_crtc_atomic_enable] Update mode to 480x960p60, type: 16(if:20) for vp0 dclk: 31264000
+<6>[ 1228.494488] dw-mipi-dsi-rockchip ffb10000.dsi: [drm:dw_mipi_dsi_bridge_enable] final DSI-Link bandwidth: 420 x 2 Mbps
+<3>[ 1228.510984] [HYN]hyn_resume: Enter
+<3>[ 1228.571067] [HYN]hyn_release_all_finger: Enter
+<3>[ 1228.571085] [HYN]hyn_release_all_finger: Exit(197)
+<3>[ 1228.571088] [HYN]hynitron_touch_setmode: Enter
+<3>[ 1228.571332] [HYN]hynitron_touch_setmode: Exit(519)
+<3>[ 1228.571338] [HYN]hyn_esd_resume: Enter
+<3>[ 1228.571341] [HYN]hyn_esd_switch: Enter
+<3>[ 1228.571343] [HYN] Esd protector started!
+<3>[ 1228.571349] [HYN]hyn_esd_switch: Exit(191)
+<3>[ 1228.571351] [HYN]hyn_esd_resume: Exit(162)
+<3>[ 1228.571359] [HYN]hyn_resume: Exit(1751)
+<1>[ 1229.506336] rk817-bat: RELAX_STS: 0
+<1>[ 1229.506343] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[ 1229.506346] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[ 1229.506964] rk817-bat: value = 0x1ae604c
+<1>[ 1229.507458] rk817-bat: xxxxxxxxxxxxxxvalue = 0x1ae604c
+<1>[ 1229.507462] rk817-bat: capacity = 538979
+<1>[ 1229.510018] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[ 1229.510033] rk817-bat: valtage usb: 4776
+<1>[ 1229.510296] rk817-bat: UPDATE: voltage_avg = 4060
+<1>[ 1229.510296] voltage_sys = 4123
+<1>[ 1229.510296] curren_avg = 1222
+<1>[ 1229.510296] rsoc = 41813
+<1>[ 1229.510296] chrg_status = 3
+<1>[ 1229.510296] PWRON_CUR = -99
+<1>[ 1229.510296] remain_cap = 538979
+<1>[ 1229.512675] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3877, ocv_soc: 50
+<1>[ 1229.512687] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 41, battery->rsoc / 1000: 41
+<1>[ 1229.513691] rk817-bat: info start:
+<1>[ 1229.513702] rk817-bat: info: voltage_k = 70
+<1>[ 1229.513705] rk817-bat: info: voltage_b = 15
+<1>[ 1229.513708] rk817-bat: info: voltage = 4060
+<1>[ 1229.513711] rk817-bat: info: voltage_sys = 4123
+<1>[ 1229.513713] rk817-bat: info: current = 1222
+<1>[ 1229.513716] rk817-bat: info: FCC = 1289
+<1>[ 1229.513719] rk817-bat: info: remain_cap = 538979
+<1>[ 1229.513722] rk817-bat: info: sm_remain_cap = 538979
+<1>[ 1229.513724] rk817-bat: info: sm_link = 1000
+<1>[ 1229.513727] rk817-bat: info: smooth_soc = 41957
+<1>[ 1229.513730] rk817-bat: info: zero_remain_cap = 0
+<1>[ 1229.513733] rk817-bat: info: zero_link = 0
+<1>[ 1229.513735] rk817-bat: info: zero_dsoc = 0
+<1>[ 1229.513737] rk817-bat: info: remain_cap = 538979
+<1>[ 1229.513740] rk817-bat: info: dsoc = 41051, dsoc/1000 = 41
+<1>[ 1229.513743] rk817-bat: info: rsoc = 41813
+<1>[ 1229.513746] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[ 1229.513749] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[ 1229.513754] rk817-bat: dsoc/1000 = 41, dsoc = 41051, rsoc = 41813, info: zero_link = 0, voltage = 4060, sm_link = 1000, remain_cap = 538979
+<1>[ 1229.513756] rk817-bat: info END.
+<1>[ 1229.513758] rk817-bat: info END.
+<1>[ 1229.517241] rk817-bat: Caloffset: 0x7fed
+<1>[ 1229.517249] rk817-bat: IOFFSET: 0x7fed
+<1>[ 1229.517763] rk817-bat: Caloffset: 0x7fed
+<1>[ 1234.631029] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=41051, current=568, fake_offline=0
+<1>[ 1234.631037] rk817-bat: step3: smooth algorithm...
+<1>[ 1234.632417] rk817-bat: smooth: smooth_soc = 41957, dsoc = 41051, battery->sm_linek = 1000
+<1>[ 1234.632423] rk817-bat: smooth: sm_remain_cap = 538979, remain_cap = 539804
+<1>[ 1234.632426] rk817-bat: smooth: delta_cap = 825, dsoc = 41051
+<1>[ 1234.632429] rk817-bat: smooth: ydsoc = 64, fcc = 1289
+<1>[ 1234.632814] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=64; cap:old=538979, new:539804; delta_cap=825
+<1>[ 1234.632819] rk817-bat: smooth: smooth_soc = 42021, dsoc = 42021
+<1>[ 1234.632822] rk817-bat: smooth: delta_cap = 825, dsoc = 42021
+<1>[ 1234.635869] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1234.636974] rk817-bat: +++aa++thzy+++++ adc value: 0x2678
+<1>[ 1234.636983] rk817-bat: xxxxxxxxxxxxxtemperature:430  K : 18  b: 0x13
+<1>[ 1234.636986] rk817-bat: ++++++++++++ bat_ts_vol: 194
+<1>[ 1234.636989] rk817-bat: xxxxxxxxxxxxx+res: 5271
+<1>[ 1234.637359] rk817-bat: YYYYYYYY: ntc_data[0] : 5442, ntc_data[1]: 5415, ntc_data[2]: 5361
+<1>[ 1234.637366] rk817-bat: i: 1, ntc_data[0]: 5271, ntc_data[1]: 5415, ntc_data[2]: 5361, ntc_res: 5271 ,temp: 5349
+<1>[ 1234.637369] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5349
+<1>[ 1234.637372] rk817-bat: 0000000000000000000000000 the use tempture res: 5349
+<1>[ 1234.637632] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 356
+<1>[ 1234.637636] rk817-bat: ****************change tscur********************
+<1>[ 1234.637932] rk817-bat: thzy [battery] res=5349 i=83 temp=430 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[ 1234.640086] rk817-bat: 
+<1>[ 1234.640086]  work REGE9 ====== 0xaa
+<1>[ 1234.640219] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1234.640347] rk817-bat: CHRG_CUR_SEL: 0x1
+<1>[ 1234.640475] rk817-bat: REG0xF1 ====== 0x82
+<1>[ 1234.640603] rk817-bat: REG0xEB====== 0xb3
+<1>[ 1234.640606] rk817-bat: battery->stop_smooth: 0
+<4>[ 1254.006987] --YYS-- pwrkey_fall_irq 
+<4>[ 1254.193336] --YYS-- pwrkey_rise_irq 
+<3>[ 1254.198181] [HYN]hyn_suspend: Enter
+<3>[ 1254.198188] [HYN]hyn_esd_suspend: Enter
+<3>[ 1254.198191] [HYN]hyn_esd_switch: Enter
+<3>[ 1254.198193] [HYN]  Esd protector stopped!
+<3>[ 1254.198198] [HYN]hyn_esd_switch: Exit(191)
+<3>[ 1254.198201] [HYN]hyn_esd_suspend: Exit(154)
+<3>[ 1254.198210] [HYN][Error]hyn_enter_deep_sleep
+<3>[ 1254.198212] [HYN][Error]Set TP to sleep mode mutcap
+<3>[ 1254.198443] [HYN]hyn_suspend: Exit(1692)
+<6>[ 1254.467775] rockchip-vop2 ff400000.vop: [drm:vop2_crtc_atomic_disable] Crtc atomic disable vp0
+<6>[ 1254.534533] RKNPU ff300000.npu: RKNPU: set rknpu freq: 300000000, volt: 825000
+<1>[ 1265.353631] rk817-bat: CC or CV charge...
+<1>[ 1265.359045] rk817-bat: thzy =1=res:25==test===###voltage:3914
+<1>[ 1265.359520] rk817-bat: 
+<1>[ 1265.359520] 
+<1>[ 1265.359520] ==22222222222REGE9 ====== 0xaa
+<1>[ 1265.359530] rk817-bat: thzy #####400######150#########450########
+<1>[ 1265.359530] 
+<1>[ 1265.359536] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<4>[ 1272.804633] --YYS-- pwrkey_fall_irq 
+<6>[ 1272.889508] RKNPU ff300000.npu: RKNPU: set rknpu freq: 800000000, volt: 925000
+<6>[ 1272.903179] rockchip-vop2 ff400000.vop: [drm:vop2_crtc_atomic_enable] Update mode to 480x960p60, type: 16(if:20) for vp0 dclk: 31264000
+<4>[ 1272.977087] --YYS-- pwrkey_rise_irq 
+<6>[ 1273.114404] dw-mipi-dsi-rockchip ffb10000.dsi: [drm:dw_mipi_dsi_bridge_enable] final DSI-Link bandwidth: 420 x 2 Mbps
+<3>[ 1273.125659] [HYN]hyn_resume: Enter
+<3>[ 1273.185688] [HYN]hyn_release_all_finger: Enter
+<3>[ 1273.185697] [HYN]hyn_release_all_finger: Exit(197)
+<3>[ 1273.185700] [HYN]hynitron_touch_setmode: Enter
+<3>[ 1273.185923] [HYN]hynitron_touch_setmode: Exit(519)
+<3>[ 1273.185926] [HYN]hyn_esd_resume: Enter
+<3>[ 1273.185929] [HYN]hyn_esd_switch: Enter
+<3>[ 1273.185932] [HYN] Esd protector started!
+<3>[ 1273.185935] [HYN]hyn_esd_switch: Exit(191)
+<3>[ 1273.185938] [HYN]hyn_esd_resume: Exit(162)
+<3>[ 1273.185945] [HYN]hyn_resume: Exit(1751)
+<12>[ 1283.030660] before miniapp
+<12>[ 1283.136718] [test_start_up_time] show logo start
+<12>[ 1283.469165] [test_start_up_time] primaryStartup->initial
+<12>[ 1283.478175] [test_start_up_time] primaryStartup->startup
+<12>[ 1283.480739] [test_start_up_time] startup==preload==start
+<6>[ 1284.554178] RKNPU: allocate iova start: 0x00000000e9920000, size: 245760
+<6>[ 1284.554367] RKNPU: allocate size: 122880 with cache size: 122880
+<12>[ 1284.771479] [test_start_up_time] startup==preload==finish
+<12>[ 1284.774655] [test_start_up_time] startup==home==start
+<12>[ 1284.906756] [test_start_up_time] startup==home==finish
+<12>[ 1284.910290] [test_start_up_time] bootComplete
+<4>[ 1285.061574] watchdog drivers/watchdog/watchdog_dev.c: control_store: 603: stop
+<6>[ 1287.947577] bes2600_update_pwr_table pwr_tbl_idx=2
+<6>[ 1287.947577] 
+<1>[ 1290.946337] rk817-bat: RELAX_STS: 0
+<1>[ 1290.946345] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[ 1290.946348] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[ 1290.946975] rk817-bat: value = 0x1b9b4de
+<1>[ 1290.947476] rk817-bat: xxxxxxxxxxxxxxvalue = 0x1b9b4de
+<1>[ 1290.947479] rk817-bat: capacity = 553220
+<1>[ 1290.949285] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[ 1290.949293] rk817-bat: valtage usb: 4946
+<1>[ 1290.949550] rk817-bat: UPDATE: voltage_avg = 3959
+<1>[ 1290.949550] voltage_sys = 3976
+<1>[ 1290.949550] curren_avg = 568
+<1>[ 1290.949550] rsoc = 42918
+<1>[ 1290.949550] chrg_status = 3
+<1>[ 1290.949550] PWRON_CUR = -99
+<1>[ 1290.949550] remain_cap = 553220
+<1>[ 1290.951321] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3874, ocv_soc: 49
+<1>[ 1290.951328] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 42, battery->rsoc / 1000: 42
+<1>[ 1290.951849] rk817-bat: changed: dsoc=43044, rsoc=42918, v=3959, ov=3704 c=568, cap=553220, f=1289
+<1>[ 1290.951857] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[ 1290.951857] init=0, sw=0, calib=0, below0=0, force=0
+<1>[ 1290.953591] rk817-bat: info start:
+<1>[ 1290.953607] rk817-bat: info: voltage_k = 70
+<1>[ 1290.953610] rk817-bat: info: voltage_b = 15
+<1>[ 1290.953613] rk817-bat: info: voltage = 3959
+<1>[ 1290.953616] rk817-bat: info: voltage_sys = 3976
+<1>[ 1290.953619] rk817-bat: info: current = 568
+<1>[ 1290.953621] rk817-bat: info: FCC = 1289
+<1>[ 1290.953624] rk817-bat: info: remain_cap = 553220
+<1>[ 1290.953627] rk817-bat: info: sm_remain_cap = 553220
+<1>[ 1290.953629] rk817-bat: info: sm_link = 1000
+<1>[ 1290.953632] rk817-bat: info: smooth_soc = 43044
+<1>[ 1290.953634] rk817-bat: info: zero_remain_cap = 0
+<1>[ 1290.953637] rk817-bat: info: zero_link = 0
+<1>[ 1290.953639] rk817-bat: info: zero_dsoc = 0
+<1>[ 1290.953642] rk817-bat: info: remain_cap = 553220
+<1>[ 1290.953645] rk817-bat: info: dsoc = 43044, dsoc/1000 = 43
+<1>[ 1290.953647] rk817-bat: info: rsoc = 42918
+<1>[ 1290.953650] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[ 1290.953653] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[ 1290.953659] rk817-bat: dsoc/1000 = 43, dsoc = 43044, rsoc = 42918, info: zero_link = 0, voltage = 3959, sm_link = 1000, remain_cap = 553220
+<1>[ 1290.953661] rk817-bat: info END.
+<1>[ 1290.953663] rk817-bat: info END.
+<1>[ 1290.957524] rk817-bat: Caloffset: 0x7fed
+<1>[ 1290.957532] rk817-bat: IOFFSET: 0x7fed
+<1>[ 1290.958085] rk817-bat: Caloffset: 0x7fed
+<1>[ 1296.068963] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=43044, current=569, fake_offline=0
+<1>[ 1296.068970] rk817-bat: step3: smooth algorithm...
+<1>[ 1296.070356] rk817-bat: smooth: smooth_soc = 43044, dsoc = 43044, battery->sm_linek = 1000
+<1>[ 1296.070362] rk817-bat: smooth: sm_remain_cap = 553220, remain_cap = 553977
+<1>[ 1296.070365] rk817-bat: smooth: delta_cap = 757, dsoc = 43044
+<1>[ 1296.070368] rk817-bat: smooth: ydsoc = 58, fcc = 1289
+<1>[ 1296.070750] rk817-bat: <rk817_bat_smooth_algorithm>. k=750, ydsoc=58; cap:old=553220, new:553977; delta_cap=757
+<1>[ 1296.070755] rk817-bat: smooth: smooth_soc = 43102, dsoc = 43044
+<1>[ 1296.070757] rk817-bat: smooth: delta_cap = 757, dsoc = 43044
+<1>[ 1296.071427] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1296.072182] rk817-bat: +++aa++thzy+++++ adc value: 0x28c1
+<1>[ 1296.072188] rk817-bat: xxxxxxxxxxxxxtemperature:420  K : 18  b: 0x13
+<1>[ 1296.072190] rk817-bat: ++++++++++++ bat_ts_vol: 204
+<1>[ 1296.072193] rk817-bat: xxxxxxxxxxxxx+res: 5762
+<1>[ 1296.072325] rk817-bat: YYYYYYYY: ntc_data[0] : 5409, ntc_data[1]: 5681, ntc_data[2]: 5734
+<1>[ 1296.072330] rk817-bat: i: 1, ntc_data[0]: 5762, ntc_data[1]: 5681, ntc_data[2]: 5734, ntc_res: 5762 ,temp: 5725
+<1>[ 1296.072333] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5725
+<1>[ 1296.072336] rk817-bat: 0000000000000000000000000 the use tempture res: 5725
+<1>[ 1296.072591] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 354
+<1>[ 1296.072594] rk817-bat: ****************change tscur********************
+<1>[ 1296.072725] rk817-bat: thzy [battery] res=5725 i=81 temp=410 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[ 1296.074929] rk817-bat: 
+<1>[ 1296.074929]  work REGE9 ====== 0xaa
+<1>[ 1296.075064] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1296.075192] rk817-bat: CHRG_CUR_SEL: 0x1
+<1>[ 1296.075320] rk817-bat: REG0xF1 ====== 0x82
+<1>[ 1296.075448] rk817-bat: REG0xEB====== 0xb3
+<1>[ 1296.075451] rk817-bat: battery->stop_smooth: 0
+<6>[ 1296.097678] bes2600_update_pwr_table pwr_tbl_idx=1
+<6>[ 1296.097678] 
+<12>[ 1318.278863] before miniapp
+<12>[ 1318.393542] [test_start_up_time] show logo start
+<12>[ 1318.752926] [test_start_up_time] primaryStartup->initial
+<12>[ 1318.807351] [test_start_up_time] primaryStartup->startup
+<12>[ 1318.810339] [test_start_up_time] startup==preload==start
+<6>[ 1320.111856] RKNPU: allocate iova start: 0x00000000e9920000, size: 245760
+<6>[ 1320.112021] RKNPU: allocate size: 122880 with cache size: 122880
+<12>[ 1320.339068] [test_start_up_time] startup==preload==finish
+<12>[ 1320.342382] [test_start_up_time] startup==home==start
+<12>[ 1320.456389] [test_start_up_time] startup==home==finish
+<12>[ 1320.460007] [test_start_up_time] bootComplete
+<4>[ 1320.621412] watchdog drivers/watchdog/watchdog_dev.c: control_store: 603: stop
+<4>[ 1321.356257] --YYS-- pwrkey_fall_irq 
+<4>[ 1321.543561] --YYS-- pwrkey_rise_irq 
+<3>[ 1321.548817] [HYN]hyn_suspend: Enter
+<3>[ 1321.548825] [HYN]hyn_esd_suspend: Enter
+<3>[ 1321.548827] [HYN]hyn_esd_switch: Enter
+<3>[ 1321.548830] [HYN]  Esd protector stopped!
+<3>[ 1321.548835] [HYN]hyn_esd_switch: Exit(191)
+<3>[ 1321.548837] [HYN]hyn_esd_suspend: Exit(154)
+<3>[ 1321.548846] [HYN][Error]hyn_enter_deep_sleep
+<3>[ 1321.548849] [HYN][Error]Set TP to sleep mode mutcap
+<3>[ 1321.549080] [HYN]hyn_suspend: Exit(1692)
+<6>[ 1321.821102] rockchip-vop2 ff400000.vop: [drm:vop2_crtc_atomic_disable] Crtc atomic disable vp0
+<6>[ 1321.922231] RKNPU ff300000.npu: RKNPU: set rknpu freq: 300000000, volt: 825000
+<1>[ 1326.793509] rk817-bat: CC or CV charge...
+<1>[ 1326.797207] rk817-bat: thzy =1=res:25==test===###voltage:3888
+<1>[ 1326.797465] rk817-bat: 
+<1>[ 1326.797465] 
+<1>[ 1326.797465] ==22222222222REGE9 ====== 0xaa
+<1>[ 1326.797469] rk817-bat: thzy #####400######150#########450########
+<1>[ 1326.797469] 
+<1>[ 1326.797472] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[ 1352.386941] rk817-bat: RELAX_STS: 0
+<1>[ 1352.386948] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[ 1352.386951] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[ 1352.387796] rk817-bat: value = 0x1c5c0fa
+<1>[ 1352.388331] rk817-bat: xxxxxxxxxxxxxxvalue = 0x1c5c0fa
+<1>[ 1352.388335] rk817-bat: capacity = 568288
+<1>[ 1352.390148] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[ 1352.390152] rk817-bat: valtage usb: 4777
+<1>[ 1352.390404] rk817-bat: UPDATE: voltage_avg = 4081
+<1>[ 1352.390404] voltage_sys = 4141
+<1>[ 1352.390404] curren_avg = 1347
+<1>[ 1352.390404] rsoc = 44087
+<1>[ 1352.390404] chrg_status = 3
+<1>[ 1352.390404] PWRON_CUR = -99
+<1>[ 1352.390404] remain_cap = 568288
+<1>[ 1352.392216] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3879, ocv_soc: 50
+<1>[ 1352.392221] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 44, battery->rsoc / 1000: 44
+<1>[ 1352.393182] rk817-bat: info start:
+<1>[ 1352.393186] rk817-bat: info: voltage_k = 70
+<1>[ 1352.393189] rk817-bat: info: voltage_b = 15
+<1>[ 1352.393191] rk817-bat: info: voltage = 4081
+<1>[ 1352.393194] rk817-bat: info: voltage_sys = 4141
+<1>[ 1352.393196] rk817-bat: info: current = 1347
+<1>[ 1352.393199] rk817-bat: info: FCC = 1289
+<1>[ 1352.393201] rk817-bat: info: remain_cap = 568288
+<1>[ 1352.393203] rk817-bat: info: sm_remain_cap = 568288
+<1>[ 1352.393206] rk817-bat: info: sm_link = 1000
+<1>[ 1352.393208] rk817-bat: info: smooth_soc = 44194
+<1>[ 1352.393211] rk817-bat: info: zero_remain_cap = 0
+<1>[ 1352.393214] rk817-bat: info: zero_link = 0
+<1>[ 1352.393216] rk817-bat: info: zero_dsoc = 0
+<1>[ 1352.393218] rk817-bat: info: remain_cap = 568288
+<1>[ 1352.393221] rk817-bat: info: dsoc = 44018, dsoc/1000 = 44
+<1>[ 1352.393223] rk817-bat: info: rsoc = 44087
+<1>[ 1352.393226] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[ 1352.393228] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[ 1352.393233] rk817-bat: dsoc/1000 = 44, dsoc = 44018, rsoc = 44087, info: zero_link = 0, voltage = 4081, sm_link = 1000, remain_cap = 568288
+<1>[ 1352.393236] rk817-bat: info END.
+<1>[ 1352.393237] rk817-bat: info END.
+<1>[ 1352.395827] rk817-bat: Caloffset: 0x7fed
+<1>[ 1352.395831] rk817-bat: IOFFSET: 0x7fed
+<1>[ 1352.396322] rk817-bat: Caloffset: 0x7fed
+<1>[ 1357.509536] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=44018, current=1259, fake_offline=0
+<1>[ 1357.509545] rk817-bat: step3: smooth algorithm...
+<1>[ 1357.510943] rk817-bat: smooth: smooth_soc = 44194, dsoc = 44018, battery->sm_linek = 1000
+<1>[ 1357.510950] rk817-bat: smooth: sm_remain_cap = 568288, remain_cap = 570008
+<1>[ 1357.510954] rk817-bat: smooth: delta_cap = 1720, dsoc = 44018
+<1>[ 1357.510957] rk817-bat: smooth: ydsoc = 133, fcc = 1289
+<1>[ 1357.512209] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=133; cap:old=568288, new:570008; delta_cap=1720
+<1>[ 1357.512218] rk817-bat: smooth: smooth_soc = 44327, dsoc = 44018
+<1>[ 1357.512221] rk817-bat: smooth: delta_cap = 1720, dsoc = 44018
+<1>[ 1357.513360] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1357.514131] rk817-bat: +++aa++thzy+++++ adc value: 0x2913
+<1>[ 1357.514137] rk817-bat: xxxxxxxxxxxxxtemperature:410  K : 18  b: 0x13
+<1>[ 1357.514141] rk817-bat: ++++++++++++ bat_ts_vol: 206
+<1>[ 1357.514143] rk817-bat: xxxxxxxxxxxxx+res: 5597
+<1>[ 1357.514277] rk817-bat: YYYYYYYY: ntc_data[0] : 5808, ntc_data[1]: 5737, ntc_data[2]: 5683
+<1>[ 1357.514283] rk817-bat: i: 1, ntc_data[0]: 5597, ntc_data[1]: 5737, ntc_data[2]: 5683, ntc_res: 5597 ,temp: 5672
+<1>[ 1357.514286] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5672
+<1>[ 1357.514288] rk817-bat: 0000000000000000000000000 the use tempture res: 5672
+<1>[ 1357.514571] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 365
+<1>[ 1357.514578] rk817-bat: ****************change tscur********************
+<1>[ 1357.514722] rk817-bat: thzy [battery] res=5672 i=81 temp=410 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[ 1357.516940] rk817-bat: 
+<1>[ 1357.516940]  work REGE9 ====== 0xaa
+<1>[ 1357.517075] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1357.517208] rk817-bat: CHRG_CUR_SEL: 0x6
+<1>[ 1357.517340] rk817-bat: REG0xF1 ====== 0x82
+<1>[ 1357.518211] rk817-bat: REG0xEB====== 0xb7
+<1>[ 1357.518218] rk817-bat: battery->stop_smooth: 0
+<3>[ 1374.580754] [HYN]hyn_suspend: Enter
+<1>[ 1383.116682] rk817-bat: changed: dsoc=45046, rsoc=44941, v=4094, ov=3704 c=1368, cap=579296, f=1289
+<1>[ 1383.116720] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[ 1383.116720] init=0, sw=0, calib=0, below0=0, force=0
+<1>[ 1388.232994] rk817-bat: CC or CV charge...
+<1>[ 1388.238776] rk817-bat: thzy =1=res:25==test===###voltage:3932
+<1>[ 1388.239094] rk817-bat: 
+<1>[ 1388.239094] 
+<1>[ 1388.239094] ==22222222222REGE9 ====== 0xaa
+<1>[ 1388.239109] rk817-bat: thzy #####420######150#########450########
+<1>[ 1388.239109] 
+<1>[ 1388.239118] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<4>[ 1405.420280] --YYS-- pwrkey_fall_irq 
+<4>[ 1405.590343] --YYS-- pwrkey_rise_irq 
+<6>[ 1405.614440] RKNPU ff300000.npu: RKNPU: set rknpu freq: 800000000, volt: 925000
+<6>[ 1405.632173] rockchip-vop2 ff400000.vop: [drm:vop2_crtc_atomic_enable] Update mode to 480x960p60, type: 16(if:20) for vp0 dclk: 31264000
+<6>[ 1405.837780] dw-mipi-dsi-rockchip ffb10000.dsi: [drm:dw_mipi_dsi_bridge_enable] final DSI-Link bandwidth: 420 x 2 Mbps
+<3>[ 1405.854804] [HYN]hyn_resume: Enter
+<3>[ 1405.914846] [HYN]hyn_release_all_finger: Enter
+<3>[ 1405.914862] [HYN]hyn_release_all_finger: Exit(197)
+<3>[ 1405.914866] [HYN]hynitron_touch_setmode: Enter
+<3>[ 1405.915123] [HYN]hynitron_touch_setmode: Exit(519)
+<3>[ 1405.915127] [HYN]hyn_esd_resume: Enter
+<3>[ 1405.915130] [HYN]hyn_esd_switch: Enter
+<3>[ 1405.915133] [HYN] Esd protector started!
+<3>[ 1405.915139] [HYN]hyn_esd_switch: Exit(191)
+<3>[ 1405.915141] [HYN]hyn_esd_resume: Exit(162)
+<3>[ 1405.915149] [HYN]hyn_resume: Exit(1751)
+<1>[ 1413.826074] rk817-bat: RELAX_STS: 0
+<1>[ 1413.826082] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[ 1413.826084] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[ 1413.826727] rk817-bat: value = 0x1d710f1
+<1>[ 1413.827241] rk817-bat: xxxxxxxxxxxxxxvalue = 0x1d710f1
+<1>[ 1413.827247] rk817-bat: capacity = 589960
+<1>[ 1413.829264] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[ 1413.829272] rk817-bat: valtage usb: 4933
+<1>[ 1413.829536] rk817-bat: UPDATE: voltage_avg = 3982
+<1>[ 1413.829536] voltage_sys = 4000
+<1>[ 1413.829536] curren_avg = 569
+<1>[ 1413.829536] rsoc = 45768
+<1>[ 1413.829536] chrg_status = 3
+<1>[ 1413.829536] PWRON_CUR = -99
+<1>[ 1413.829536] remain_cap = 589960
+<1>[ 1413.831478] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3897, ocv_soc: 53
+<1>[ 1413.831488] rk817-bat: lower_power_check: 0, linek: 1000 battery->dsoc / 1000: 45, battery->rsoc / 1000: 45
+<1>[ 1413.832008] rk817-bat: info start:
+<1>[ 1413.832015] rk817-bat: info: voltage_k = 70
+<1>[ 1413.832017] rk817-bat: info: voltage_b = 16
+<1>[ 1413.832020] rk817-bat: info: voltage = 3982
+<1>[ 1413.832023] rk817-bat: info: voltage_sys = 4000
+<1>[ 1413.832025] rk817-bat: info: current = 569
+<1>[ 1413.832027] rk817-bat: info: FCC = 1289
+<1>[ 1413.832030] rk817-bat: info: remain_cap = 589960
+<1>[ 1413.832033] rk817-bat: info: sm_remain_cap = 589960
+<1>[ 1413.832035] rk817-bat: info: sm_link = 1000
+<1>[ 1413.832038] rk817-bat: info: smooth_soc = 45871
+<1>[ 1413.832041] rk817-bat: info: zero_remain_cap = 0
+<1>[ 1413.832043] rk817-bat: info: zero_link = 0
+<1>[ 1413.832045] rk817-bat: info: zero_dsoc = 0
+<1>[ 1413.832048] rk817-bat: info: remain_cap = 589960
+<1>[ 1413.832051] rk817-bat: info: dsoc = 45046, dsoc/1000 = 45
+<1>[ 1413.832055] rk817-bat: info: rsoc = 45768
+<1>[ 1413.832057] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[ 1413.832059] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[ 1413.832064] rk817-bat: dsoc/1000 = 45, dsoc = 45046, rsoc = 45768, info: zero_link = 0, voltage = 3982, sm_link = 1000, remain_cap = 589960
+<1>[ 1413.832066] rk817-bat: info END.
+<1>[ 1413.832069] rk817-bat: info END.
+<1>[ 1413.835263] rk817-bat: Caloffset: 0x7fec
+<1>[ 1413.835272] rk817-bat: IOFFSET: 0x7fec
+<1>[ 1413.835788] rk817-bat: Caloffset: 0x7fec
+<4>[ 1416.623371] sd_mod: Unknown symbol scsi_verify_blk_ioctl (err -2)
+<4>[ 1416.623497] sd_mod: Unknown symbol scsi_cmd_blk_ioctl (err -2)
+<4>[ 1416.643674] sd_mod: Unknown symbol scsi_verify_blk_ioctl (err -2)
+<4>[ 1416.643798] sd_mod: Unknown symbol scsi_cmd_blk_ioctl (err -2)
+<1>[ 1418.951215] rk817-bat: <rk817_bat_lowpwr_check>. t=0, dsoc=45046, current=569, fake_offline=0
+<1>[ 1418.951222] rk817-bat: step3: smooth algorithm...
+<1>[ 1418.952697] rk817-bat: smooth: smooth_soc = 45871, dsoc = 45046, battery->sm_linek = 1000
+<1>[ 1418.952705] rk817-bat: smooth: sm_remain_cap = 589960, remain_cap = 590716
+<1>[ 1418.952708] rk817-bat: smooth: delta_cap = 756, dsoc = 45046
+<1>[ 1418.952711] rk817-bat: smooth: ydsoc = 58, fcc = 1289
+<1>[ 1418.953106] rk817-bat: <rk817_bat_smooth_algorithm>. k=1000, ydsoc=58; cap:old=589960, new:590716; delta_cap=756
+<1>[ 1418.953111] rk817-bat: smooth: smooth_soc = 45929, dsoc = 45046
+<1>[ 1418.953114] rk817-bat: smooth: delta_cap = 756, dsoc = 45046
+<1>[ 1418.954216] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1418.955214] rk817-bat: +++aa++thzy+++++ adc value: 0x2734
+<1>[ 1418.955220] rk817-bat: xxxxxxxxxxxxxtemperature:430  K : 18  b: 0x14
+<1>[ 1418.955223] rk817-bat: ++++++++++++ bat_ts_vol: 198
+<1>[ 1418.955226] rk817-bat: xxxxxxxxxxxxx+res: 5593
+<1>[ 1418.955356] rk817-bat: YYYYYYYY: ntc_data[0] : 5498, ntc_data[1]: 5390, ntc_data[2]: 5300
+<1>[ 1418.955360] rk817-bat: i: 1, ntc_data[0]: 5593, ntc_data[1]: 5390, ntc_data[2]: 5300, ntc_res: 5593 ,temp: 5427
+<1>[ 1418.955363] rk817-bat: ++++++++++++++++++++++++++++ntc_res++++++5427
+<1>[ 1418.955366] rk817-bat: 0000000000000000000000000 the use tempture res: 5427
+<1>[ 1418.955619] rk817-bat: aaaaaaaaaa..xxxxxxxx...set ntc factor...........: 356
+<1>[ 1418.955622] rk817-bat: ****************change tscur********************
+<1>[ 1418.955752] rk817-bat: thzy [battery] res=5427 i=83 temp=430 chrg_status:3  bat_charge_en:1 res:25 stop_smooth:0
+<1>[ 1418.957919] rk817-bat: 
+<1>[ 1418.957919]  work REGE9 ====== 0xaa
+<1>[ 1418.958050] rk817-bat: REG0xE5 ====== 0xcb
+<1>[ 1418.958177] rk817-bat: CHRG_CUR_SEL: 0x1
+<1>[ 1418.958304] rk817-bat: REG0xF1 ====== 0x82
+<1>[ 1418.958431] rk817-bat: REG0xEB====== 0xb3
+<1>[ 1418.958434] rk817-bat: battery->stop_smooth: 0
+<6>[ 1439.254869] mpp_service mpp-srv: unknown mpp version for missing VCS info
+<6>[ 1439.254877] mpp_service mpp-srv: probe start
+<6>[ 1439.256439] mpp_jpgdec ff450000.jpegd: probe device
+<6>[ 1439.256852] mpp_jpgdec ff450000.jpegd: probing finish
+<6>[ 1439.257562] mpp_rkvdec2 ff340100.rkvdec: rkvdec, probing start
+<3>[ 1439.257906] rkvdec2_init:999: failed on clk_get clk_core
+<3>[ 1439.257913] rkvdec2_init:1002: failed on clk_get clk_cabac
+<3>[ 1439.257947] mpp_rkvdec2 ff340100.rkvdec: shared_niu_a is not found!
+<3>[ 1439.257950] rkvdec2_init:1025: No niu aclk reset resource define
+<3>[ 1439.257955] mpp_rkvdec2 ff340100.rkvdec: shared_niu_h is not found!
+<3>[ 1439.257959] rkvdec2_init:1028: No niu hclk reset resource define
+<3>[ 1439.257964] mpp_rkvdec2 ff340100.rkvdec: shared_video_core is not found!
+<3>[ 1439.257967] rkvdec2_init:1031: No core reset resource define
+<3>[ 1439.257973] mpp_rkvdec2 ff340100.rkvdec: shared_video_cabac is not found!
+<3>[ 1439.257976] rkvdec2_init:1034: No cabac reset resource define
+<3>[ 1439.258017] mpp_rkvdec2 ff340100.rkvdec: could not find property rcb-iova
+<6>[ 1439.258071] mpp_rkvdec2 ff340100.rkvdec: link mode probe finish
+<6>[ 1439.258122] mpp_rkvdec2 ff340100.rkvdec: probing finish
+<6>[ 1439.260167] mpp_service mpp-srv: probe success
+<4>[ 1442.835306] --YYS-- pwrkey_fall_irq 
+<4>[ 1442.958581] --YYS-- pwrkey_rise_irq 
+<3>[ 1442.963573] [HYN]hyn_suspend: Enter
+<3>[ 1442.963581] [HYN]hyn_esd_suspend: Enter
+<3>[ 1442.963584] [HYN]hyn_esd_switch: Enter
+<3>[ 1442.963587] [HYN]  Esd protector stopped!
+<3>[ 1442.963592] [HYN]hyn_esd_switch: Exit(191)
+<3>[ 1442.963595] [HYN]hyn_esd_suspend: Exit(154)
+<3>[ 1442.963604] [HYN][Error]hyn_enter_deep_sleep
+<3>[ 1442.963606] [HYN][Error]Set TP to sleep mode mutcap
+<3>[ 1442.963749] [HYN]hyn_suspend: Exit(1692)
+<6>[ 1443.234394] rockchip-vop2 ff400000.vop: [drm:vop2_crtc_atomic_disable] Crtc atomic disable vp0
+<6>[ 1443.315041] RKNPU ff300000.npu: RKNPU: set rknpu freq: 300000000, volt: 825000
+<6>[ 1447.761716] bes2600_update_pwr_table pwr_tbl_idx=2
+<6>[ 1447.761716] 
+<1>[ 1449.669080] rk817-bat: CC or CV charge...
+<1>[ 1449.674108] rk817-bat: thzy =1=res:25==test===###voltage:3926
+<1>[ 1449.674382] rk817-bat: 
+<1>[ 1449.674382] 
+<1>[ 1449.674382] ==22222222222REGE9 ====== 0xaa
+<1>[ 1449.674391] rk817-bat: thzy #####400######150#########450########
+<1>[ 1449.674391] 
+<1>[ 1449.674396] rk817-bat: --- thzy ntc set CHRG_CUR_1500MA
+<1>[ 1475.256696] rk817-bat: RELAX_STS: 0
+<1>[ 1475.256712] rk817-bat: RELAX_VOL1_UPD: 0
+<1>[ 1475.256721] rk817-bat: RELAX_VOL2_UPD: 0
+<1>[ 1475.257473] rk817-bat: value = 0x1e40af9
+<1>[ 1475.258053] rk817-bat: xxxxxxxxxxxxxxvalue = 0x1e40af9
+<1>[ 1475.258061] rk817-bat: capacity = 606196
+<1>[ 1475.259954] rk817-bat: rk817_bat_get_charge_state: ac_online=1, usb_online=0
+<1>[ 1475.259962] rk817-bat: valtage usb: 4816
+<1>[ 1475.260247] rk817-bat: UPDATE: voltage_avg = 4108
+<1>[ 1475.260247] voltage_sys = 4170
+<1>[ 1475.260247] curren_avg = 1369
+<1>[ 1475.260247] rsoc = 47028
+<1>[ 1475.260247] chrg_status = 3
+<1>[ 1475.260247] PWRON_CUR = -99
+<1>[ 1475.260247] remain_cap = 606196
+<1>[ 1475.262592] rk817-bat: xxxxxxxxfirst_on_flag: 0,ocv_soc: 3903, ocv_soc: 54
+<1>[ 1475.262605] rk817-bat: lower_power_check: 0, linek: 1333 battery->dsoc / 1000: 46, battery->rsoc / 1000: 47
+<1>[ 1475.263175] rk817-bat: changed: dsoc=47126, rsoc=47028, v=4108, ov=3704 c=1369, cap=606196, f=1289
+<1>[ 1475.263190] rk817-bat: dl=24268, rl=24204, v=3663, halt=0, halt_n=0, max=0
+<1>[ 1475.263190] init=0, sw=0, calib=0, below0=0, force=0
+<1>[ 1475.265668] rk817-bat: info start:
+<1>[ 1475.265684] rk817-bat: info: voltage_k = 70
+<1>[ 1475.265691] rk817-bat: info: voltage_b = 16
+<1>[ 1475.265698] rk817-bat: info: voltage = 4108
+<1>[ 1475.265703] rk817-bat: info: voltage_sys = 4170
+<1>[ 1475.265709] rk817-bat: info: current = 1369
+<1>[ 1475.265715] rk817-bat: info: FCC = 1289
+<1>[ 1475.265721] rk817-bat: info: remain_cap = 606196
+<1>[ 1475.265728] rk817-bat: info: sm_remain_cap = 606196
+<1>[ 1475.265733] rk817-bat: info: sm_link = 1333
+<1>[ 1475.265740] rk817-bat: info: smooth_soc = 47126
+<1>[ 1475.265745] rk817-bat: info: zero_remain_cap = 0
+<1>[ 1475.265751] rk817-bat: info: zero_link = 0
+<1>[ 1475.265756] rk817-bat: info: zero_dsoc = 0
+<1>[ 1475.265762] rk817-bat: info: remain_cap = 606196
+<1>[ 1475.265769] rk817-bat: info: dsoc = 47126, dsoc/1000 = 47
+<1>[ 1475.265774] rk817-bat: info: rsoc = 47028
+<1>[ 1475.265781] rk817-bat: info: temperature_high_vol = 4200mv
+<1>[ 1475.265787] rk817-bat: info: max_chrg_voltage_sel = 4400mv
+<1>[ 1475.265798] rk817-bat: dsoc/1000 = 47, dsoc = 47126, rsoc = 47028, info: zero_link = 0, voltage = 4108, sm_link = 1333, remain_cap = 606196
+<1>[ 1475.265803] rk817-bat: info END.
+<1>[ 1475.265808] rk817-bat: info END.
+<1>[ 1475.270842] rk817-bat: Caloffset: 0x7fec
+<1>[ 1475.270852] rk817-bat: IOFFSET: 0x7fec
+<1>[ 1475.271481] rk817-bat: Caloffset: 0x7fec
+<6>[ 1478.193073] bes2600_update_pwr_table pwr_tbl_idx=1
+<6>[ 1478.193073] 
+<1>[ 1478.421073] Unable to handle kernel NULL pointer dereference at virtual address 0000000000000000
+<1>[ 1478.421080] Mem abort info:
+<1>[ 1478.421083]   ESR = 0x96000045
+<1>[ 1478.421087]   EC = 0x25: DABT (current EL), IL = 32 bits
+<1>[ 1478.421089]   SET = 0, FnV = 0
+<1>[ 1478.421092]   EA = 0, S1PTW = 0
+<1>[ 1478.421094] Data abort info:
+<1>[ 1478.421096]   ISV = 0, ISS = 0x00000045
+<1>[ 1478.421099]   CM = 0, WnR = 1
+<1>[ 1478.421103] user pgtable: 4k pages, 39-bit VAs, pgdp=0000000029823000
+<1>[ 1478.421106] [0000000000000000] pgd=0000000000000000, p4d=0000000000000000, pud=0000000000000000
+<0>[ 1478.421116] Internal error: Oops: 96000045 [#1] SMP
+<4>[ 1478.421119] Modules linked in: vfat(O) fat(O) rk_vcodec(O) usb_storage(O) exfat(O) nls_cp437(O) scsi_mod(O) scsi_common(O) sg_pool(O) fake_keys gs_da267 dio4480 hci_uart usb_device_notify xhci_plat_hcd xhci_hcd uvcvideo usbmon usbhid dwc3_of_simple dwc3 gspca_main usb_f_uvc usb_f_mtp snd_usb_audio snd_usbmidi_lib snd_seq_midi snd_seq_midi_event snd_rawmidi snd_hwdep tcpc_husb320_cc tcpci_core_cc roles typec_displayport usb_f_fs libcomposite udc_core usbcore rfcomm bluetooth typec bes2600 mac80211 libarc4 cfg80211 rfkill_rk rfkill dw9714 hynitron_touch gc05a2 [last unloaded: fat]
+<4>[ 1478.421234] CPU: 3 PID: 1445 Comm: filesrc0:src Tainted: P           O      5.10.160 #5
+<4>[ 1478.421237] Hardware name: Rockchip RK3562 ORANGE LP4 V10 Board (DT)
+<4>[ 1478.421242] pstate: 60000005 (nZCv daif -PAN -UAO -TCO BTYPE=--)
+<4>[ 1478.421262] pc : mpp_dev_open+0xf0/0x194 [rk_vcodec]
+<4>[ 1478.421276] lr : mpp_dev_open+0xd8/0x194 [rk_vcodec]
+<4>[ 1478.421278] sp : ffffffc00a3bbb10
+<4>[ 1478.421281] x29: ffffffc00a3bbb10 x28: 0000000000000000 
+<4>[ 1478.421287] x27: ffffff8001401300 x26: 0000000000000000 
+<4>[ 1478.421293] x25: ffffff80136644e0 x24: ffffffc008b5e818 
+<4>[ 1478.421299] x23: ffffffc000a28000 x22: ffffffc008b5e838 
+<4>[ 1478.421304] x21: ffffff80283b5200 x20: ffffff802e2e4590 
+<4>[ 1478.421310] x19: ffffff8013664400 x18: 0000000000000000 
+<4>[ 1478.421316] x17: 0000000000000000 x16: 0000000000000000 
+<4>[ 1478.421322] x15: 0000000000000000 x14: fefefefefefefeff 
+<4>[ 1478.421328] x13: 0000000000000000 x12: 0000000000000fe0 
+<4>[ 1478.421333] x11: ffffff80298c47c0 x10: ffffff8001ab6020 
+<4>[ 1478.421339] x9 : 0000000000000000 x8 : ffffff8013664600 
+<4>[ 1478.421345] x7 : 0000000000000000 x6 : 000000000000003f 
+<4>[ 1478.421350] x5 : 0000000000000040 x4 : 0000000000000000 
+<4>[ 1478.421356] x3 : 0000000000000000 x2 : ffffffc008b5e748 
+<4>[ 1478.421361] x1 : 0000000000000000 x0 : ffffffc008b5e818 
+<4>[ 1478.421367] Call trace:
+<4>[ 1478.421382]  mpp_dev_open+0xf0/0x194 [rk_vcodec]
+<4>[ 1478.421389]  chrdev_open+0x158/0x164
+<4>[ 1478.421394]  do_dentry_open+0x264/0x2ac
+<4>[ 1478.421398]  vfs_open+0x28/0x30
+<4>[ 1478.421403]  path_openat+0x790/0x8c0
+<4>[ 1478.421406]  do_filp_open+0x34/0x84
+<4>[ 1478.421410]  do_sys_openat2+0x74/0xc4
+<4>[ 1478.421414]  do_sys_open+0x30/0x38
+<4>[ 1478.421418]  __arm64_sys_openat+0x1c/0x24
+<4>[ 1478.421425]  el0_svc_common.constprop.0+0xc0/0x16c
+<4>[ 1478.421429]  do_el0_svc+0x18/0x20
+<4>[ 1478.421435]  el0_svc+0x10/0x18
+<4>[ 1478.421439]  el0_sync_handler+0xc8/0x14c
+<4>[ 1478.421444]  el0_sync+0x158/0x180
+<4>[ 1478.421447] 
+<4>[ 1478.421447] PC: 0xffffffc0009e48d0:
+<4>[ 1478.421449] 46d0  d53b4220 12190001 34000041 d65f03c0 d503201f d2800c01 d50342df d65f03c0
+<4>[ 1478.421467] 46f0  d2801401 17fffffd d503201f d503201f 52800000 d65f03c0 d503201f d503201f
+<4>[ 1478.421483] 4710  aa0003e1 52800000 f9403c22 a90e7c5f a90f7c5f f900805f d65f03c0 d503201f
+<4>[ 1478.421499] 4730  a9be7bfd aa0003e3 aa0103e0 910003fd f9000bf3 aa0203e1 aa0203f3 52800002
+<4>[ 1478.421515] 4750  f9406463 f9403863 95e43bbe 7100001f 93407c00 9a931000 f9400bf3 a8c27bfd
+<4>[ 1478.421531] 4770  d65f03c0 a9be7bfd 910003fd f9000bf3 aa0103f3 95e152ba aa0003e2 90000001
+<4>[ 1478.421548] 4790  aa1303e0 911ec021 95e07446 f9400bf3 a8c27bfd d65f03c0 d503201f d503201f
+<4>[ 1478.421564] 47b0  a9bf7bfd 900000e1 91072021 910003fd f9403802 b9400042 95e073fd 52800000
+<4>[ 1478.421580] 47d0  a8c17bfd d65f03c0 d503201f d503201f a9bb7bfd 910003fd a90153f3 aa0003f4
+<4>[ 1478.421597] 47f0  a90363f7 90000237 a9025bf5 aa0103f5 b94b82e0 f9411696 d10062d8 372808e0
+<4>[ 1478.421613] 4810  f003ef60 5281b801 f9478c00 95dfd1a5 aa0003f3 12800160 b4000773 f90023f9
+<4>[ 1478.421629] 4830  90000222 d5384100 b9451003 912e2042 b9005263 91008260 900000e1 9107c021
+<4>[ 1478.421645] 4850  91038279 95ddca9a f9007679 91010261 f9002261 f9007279 9103c263 f9007a63
+<4>[ 1478.421661] 4870  9104a262 b900567f b9005a7f f9009662 f9009a62 b94b82e2 f9002661 9104e261
+<4>[ 1478.421677] 4890  f9007e63 f9009e61 f900a261 b9014a7f 37b00602 f9000678 b4000198 911342d8
+<4>[ 1478.421693] 48b0  aa1803e0 95f140f8 f9427ec1 f9027ed9 911002c2 9113c2d6 a90e0676 aa1803e0
+<4>[ 1478.421709] 48d0* f9000039 95f14016 b94b82e3 90000002 b0000001 9138c042 91344021 d0000000
+<4>[ 1478.421725] 48f0  91020000 f90066b3 a9108662 f9008e60 37280223 aa1503e1 aa1403e0 95dfe078
+<4>[ 1478.421741] 4910  f94023f9 a94153f3 a9425bf5 a94363f7 a8c57bfd d65f03c0 900000c1 900000e0
+<4>[ 1478.421757] 4930  912a4021 5280da82 91074000 95f10936 17ffffb4 900000c1 900000e0 912a4021
+<4>[ 1478.421773] 4950  5280dcc2 9108a000 95f1092f 17ffffea aa1303e1 900000e0 91082000 95f1092a
+<4>[ 1478.421790] 4970  17ffffcd a9bd7bfd 910003fd a90153f3 f9405414 b40003f4 aa0003f3 f90013f5
+<4>[ 1478.421807] 4990  91042295 aa1503e0 95f140bf b980d261 91058283 d2800022 9100a021 f8217a9f
+<4>[ 1478.421823] 49b0  b9416e81 51000421 b9016e81 b940d260 53067c01 9ac02042 8b010c61 14000010
+<4>[ 1478.421839] 49d0  1400000f f822103f a94c0a63 f9000462 91030261 aa1503e0 f9000043 f900567f
+<4>[ 1478.421855] 49f0  f9006261 f9006661 95f13fcd f94013f5 a94153f3 a8c37bfd d65f03c0 f9800031
+<4>[ 1478.421872] 4a10  c85f7c20 8a220000 c8037c20 35ffffa3 17ffffee a9bd7bfd 910003fd a90153f3
+<4>[ 1478.421888] 4a30  f9401014 b4000834 f90013f5 aa0003f3 b9404000 37f800a0 b9405260 37000700
+<4>[ 1478.421904] 4a50  12800000 b9004260 a9400261 f9000420 f9000001 f9000273 f9000673 a905fe7f
+<4>[ 1478.421920] 4a70  97ffff18 aa0003f5 91052283 1400001b 1400001a 52800001 aa0303e0 52800022
+<4>[ 1478.421936] 4a90  2a0103e5 88e57c62 2a0503e0 350003c0 a9410263 f9000460 91004261 9104e285
+<4>[ 1478.421952] 4ab0  52800004 f9000003 f940a280 f900a281 a9010265 f9000001 91052280 089ffc04
+<4>[ 1478.421969] 
+<4>[ 1478.421969] LR: 0xffffffc0009e48b8:
+<4>[ 1478.421971] 46b8  d65f03c0 d2800015 17ffff9f a9085bf5 a90963f7 95f13706 d53b4220 12190001
+<4>[ 1478.421988] 46d8  34000041 d65f03c0 d503201f d2800c01 d50342df d65f03c0 d2801401 17fffffd
+<4>[ 1478.422004] 46f8  d503201f d503201f 52800000 d65f03c0 d503201f d503201f aa0003e1 52800000
+<4>[ 1478.422020] 4718  f9403c22 a90e7c5f a90f7c5f f900805f d65f03c0 d503201f a9be7bfd aa0003e3
+<4>[ 1478.422036] 4738  aa0103e0 910003fd f9000bf3 aa0203e1 aa0203f3 52800002 f9406463 f9403863
+<4>[ 1478.422052] 4758  95e43bbe 7100001f 93407c00 9a931000 f9400bf3 a8c27bfd d65f03c0 a9be7bfd
+<4>[ 1478.422068] 4778  910003fd f9000bf3 aa0103f3 95e152ba aa0003e2 90000001 aa1303e0 911ec021
+<4>[ 1478.422085] 4798  95e07446 f9400bf3 a8c27bfd d65f03c0 d503201f d503201f a9bf7bfd 900000e1
+<4>[ 1478.422101] 47b8  91072021 910003fd f9403802 b9400042 95e073fd 52800000 a8c17bfd d65f03c0
+<4>[ 1478.422117] 47d8  d503201f d503201f a9bb7bfd 910003fd a90153f3 aa0003f4 a90363f7 90000237
+<4>[ 1478.422133] 47f8  a9025bf5 aa0103f5 b94b82e0 f9411696 d10062d8 372808e0 f003ef60 5281b801
+<4>[ 1478.422149] 4818  f9478c00 95dfd1a5 aa0003f3 12800160 b4000773 f90023f9 90000222 d5384100
+<4>[ 1478.422165] 4838  b9451003 912e2042 b9005263 91008260 900000e1 9107c021 91038279 95ddca9a
+<4>[ 1478.422182] 4858  f9007679 91010261 f9002261 f9007279 9103c263 f9007a63 9104a262 b900567f
+<4>[ 1478.422198] 4878  b9005a7f f9009662 f9009a62 b94b82e2 f9002661 9104e261 f9007e63 f9009e61
+<4>[ 1478.422214] 4898  f900a261 b9014a7f 37b00602 f9000678 b4000198 911342d8 aa1803e0 95f140f8
+<4>[ 1478.422230] 48b8* f9427ec1 f9027ed9 911002c2 9113c2d6 a90e0676 aa1803e0 f9000039 95f14016
+<4>[ 1478.422246] 48d8  b94b82e3 90000002 b0000001 9138c042 91344021 d0000000 91020000 f90066b3
+<4>[ 1478.422262] 48f8  a9108662 f9008e60 37280223 aa1503e1 aa1403e0 95dfe078 f94023f9 a94153f3
+<4>[ 1478.422278] 4918  a9425bf5 a94363f7 a8c57bfd d65f03c0 900000c1 900000e0 912a4021 5280da82
+<4>[ 1478.422294] 4938  91074000 95f10936 17ffffb4 900000c1 900000e0 912a4021 5280dcc2 9108a000
+<4>[ 1478.422311] 4958  95f1092f 17ffffea aa1303e1 900000e0 91082000 95f1092a 17ffffcd a9bd7bfd
+<4>[ 1478.422327] 4978  910003fd a90153f3 f9405414 b40003f4 aa0003f3 f90013f5 91042295 aa1503e0
+<4>[ 1478.422343] 4998  95f140bf b980d261 91058283 d2800022 9100a021 f8217a9f b9416e81 51000421
+<4>[ 1478.422359] 49b8  b9016e81 b940d260 53067c01 9ac02042 8b010c61 14000010 1400000f f822103f
+<4>[ 1478.422375] 49d8  a94c0a63 f9000462 91030261 aa1503e0 f9000043 f900567f f9006261 f9006661
+<4>[ 1478.422391] 49f8  95f13fcd f94013f5 a94153f3 a8c37bfd d65f03c0 f9800031 c85f7c20 8a220000
+<4>[ 1478.422407] 4a18  c8037c20 35ffffa3 17ffffee a9bd7bfd 910003fd a90153f3 f9401014 b4000834
+<4>[ 1478.422423] 4a38  f90013f5 aa0003f3 b9404000 37f800a0 b9405260 37000700 12800000 b9004260
+<4>[ 1478.422439] 4a58  a9400261 f9000420 f9000001 f9000273 f9000673 a905fe7f 97ffff18 aa0003f5
+<4>[ 1478.422455] 4a78  91052283 1400001b 1400001a 52800001 aa0303e0 52800022 2a0103e5 88e57c62
+<4>[ 1478.422471] 4a98  2a0503e0 350003c0 a9410263 f9000460 91004261 9104e285 52800004 f9000003
+<4>[ 1478.422488] 
+<4>[ 1478.422488] SP: 0xffffffc00a3bbb10:
+<4>[ 1478.422490] b910  01401300 ffffff80 00000004 00000000 00000000 00000000 1ae0a000 ffffff80
+<4>[ 1478.422507] b930  0a3bb940 ffffffc0 0811d568 ffffffc0 0a3bb980 ffffffc0 086313a8 ffffffc0
+<4>[ 1478.422523] b950  0a3bb9c0 ffffffc0 96000045 00000000 00000000 00000000 009e48d0 ffffffc0
+<4>[ 1478.422539] b970  60000005 00000000 08631398 ffffffc0 0a3bb9b0 ffffffc0 086317b0 ffffffc0
+<4>[ 1478.422556] b990  13664400 ffffff80 ffffffff 0000007f 0a3bbb10 ffffffc0 3fd8e300 ffffff80
+<4>[ 1478.422572] b9b0  0a3bbaf0 ffffffc0 0810a284 ffffffc0 08b5e818 ffffffc0 00000000 00000000
+<4>[ 1478.422588] b9d0  08b5e748 ffffffc0 00000000 00000000 00000000 00000000 00000040 00000000
+<4>[ 1478.422604] b9f0  0000003f 00000000 00000000 00000000 13664600 ffffff80 00000000 00000000
+<4>[ 1478.422620] ba10  01ab6020 ffffff80 298c47c0 ffffff80 00000fe0 00000000 00000000 00000000
+<4>[ 1478.422636] ba30  fefefeff fefefefe 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.422652] ba50  00000000 00000000 13664400 ffffff80 2e2e4590 ffffff80 283b5200 ffffff80
+<4>[ 1478.422668] ba70  08b5e838 ffffffc0 00a28000 ffffffc0 08b5e818 ffffffc0 136644e0 ffffff80
+<4>[ 1478.422684] ba90  00000000 00000000 01401300 ffffff80 00000000 00000000 0a3bbb10 ffffffc0
+<4>[ 1478.422700] bab0  009e48b8 ffffffc0 0a3bbb10 ffffffc0 009e48d0 ffffffc0 60000005 00000000
+<4>[ 1478.422717] bad0  0a3bbae0 ffffffc0 08633d78 ffffffc0 ffffffff 0000007f 08634ca8 ffffffc0
+<4>[ 1478.422733] baf0  0a3bbb10 ffffffc0 009e48d0 ffffffc0 13664400 ffffff80 00000000 00000000
+<4>[ 1478.422749] bb10* 0a3bbb60 ffffffc0 081e44b0 ffffffc0 009fcde0 ffffffc0 00000000 00000000
+<4>[ 1478.422765] bb30  0368c830 ffffff80 2e2e4590 ffffff80 283b5200 ffffff80 08b4bbc0 ffffffc0
+<4>[ 1478.422781] bb50  00000006 00000000 00000000 00000000 0a3bbbb0 ffffffc0 081dd2ac ffffffc0
+<4>[ 1478.422798] bb70  283b5200 ffffff80 00000000 00000000 2e2e4590 ffffff80 081e4358 ffffffc0
+<4>[ 1478.422814] bb90  283b5210 ffffff80 00020002 00000000 283b5200 ffffff80 081eb630 00000000
+<4>[ 1478.422830] bbb0  0a3bbbf0 ffffffc0 081de174 ffffffc0 0a3bbce0 ffffffc0 283b5200 ffffff80
+<4>[ 1478.422846] bbd0  00000000 00000000 00000041 00000000 00000000 00000000 283b5200 ffffff80
+<4>[ 1478.422861] bbf0  0a3bbc00 ffffffc0 081ee648 ffffffc0 0a3bbcb0 ffffffc0 081ee7ac ffffffc0
+<4>[ 1478.422878] bc10  01ab6000 ffffff80 0a3bbdfc ffffffc0 00000001 00000000 862fc3a0 0000007f
+<4>[ 1478.422894] bc30  80000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.422910] bc50  00000000 00000000 298c47c0 ffffff80 0771ac50 ffffff80 00000120 00000000
+<4>[ 1478.422926] bc70  00100000 00000000 0a3bbcf0 ffffffc0 00000000 00000000 00000000 00000002
+<4>[ 1478.422942] bc90  2e2e4590 ffffff80 081bab08 ffffffc0 02b47180 ffffff80 2864b000 0000007f
+<4>[ 1478.422958] bcb0  0a3bbdc0 ffffffc0 081de454 ffffffc0 01ab6000 ffffff80 0000006d 00000000
+<4>[ 1478.422974] bcd0  ffffff9c 00000000 081bab40 ffffffc0 021f8160 ffffff80 2216fd80 ffffff80
+<4>[ 1478.422990] bcf0  229689d3 0000000b 01ab6025 ffffff80 00000000 00000000 01524c00 ffffff80
+<4>[ 1478.423007] 
+<4>[ 1478.423007] X0: 0xffffffc008b5e818:
+<4>[ 1478.423009] e618  00000001 00000000 00000000 00000000 ffffffff 00000001 00000000 ffffffff
+<4>[ 1478.423025] e638  00000002 00000000 0000000f 00000000 00000002 00000000 00000000 00000000
+<4>[ 1478.423041] e658  ffffffff 00000002 00000000 ffffffff 00000004 00000000 0000000f 00000000
+<4>[ 1478.423057] e678  00000004 00000000 00000000 00000000 ffffffff 00000003 00000000 ffffffff
+<4>[ 1478.423074] e698  00000008 00000000 0000000f 00000000 00000008 00000000 00000000 00000000
+<4>[ 1478.423089] e6b8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423105] e6d8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423121] e6f8  00000000 00000000 01bf1800 ffffff80 08a66be4 ffffffc0 00000002 00000000
+<4>[ 1478.423137] e718  08a66bd8 ffffffc0 00000001 00000000 00000000 00000000 01abd8b8 ffffff80
+<4>[ 1478.423153] e738  0843b034 ffffffc0 019fd948 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.423169] e758  01496f00 ffffff80 010c08e0 ffffff80 1ad22e78 ffffff80 2ba3ea78 ffffff80
+<4>[ 1478.423186] e778  00000000 00000000 00000000 00000000 08b5e788 ffirst_on_flag: 0,o
+
+
+
+
+
+
+
+<4>[ 1478.423202] e798  00000152 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423218] e7b8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423234] e7d8  00000000 00000000 00000000 00000000 01b0a000 ffffff80 014980c0 ffffff80
+<4>[ 1478.423250] e7f8  0000000e 00000000 0134f780 ffffff80 020a4a00 ffffff80 00000000 00000000
+<4>[ 1478.423266] e818* 298c47c0 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423282] e838  01348480 ffffff80 136644e0 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.423298] e858  00000000 00000000 00000000 00000000 00000000 00000000 0fc00000 00000006
+<4>[ 1478.423314] e878  00000001 00000000 0120c050 ffffff80 00000000 00000000 0118d980 ffffff80
+<4>[ 1478.423330] e898  00000000 00000000 01c4e400 ffffff80 00003210 00923211 00013202 00503203
+<4>[ 1478.423347] e8b8  00043206 00273207 00013208 00f03209 0001320a 0068320b 0000ffff 00000000
+<4>[ 1478.423363] e8d8  0000000f 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423378] e8f8  0fb00000 00000000 ffffffff 0000000f 00000000 00000000 00000000 00000000
+<4>[ 1478.423394] e918  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423410] e938  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423426] e958  00000000 00000000 000007ff 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423442] e978  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423458] e998  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423473] e9b8  00000000 00000000 01c60900 ffffff80 01c61c40 ffffff80 01c62f80 ffffff80
+<4>[ 1478.423490] e9d8  01c642c0 ffffff80 01c66940 ffffff80 01c673a8 ffffff80 01c67e10 ffffff80
+<4>[ 1478.423506] e9f8  01c68878 ffffff80 01c69d48 ffffff80 01c6a7c0 ffffff80 01c6b238 ffffff80
+<4>[ 1478.423524] 
+<4>[ 1478.423524] X2: 0xffffffc008b5e748:
+<4>[ 1478.423526] e548  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423542] e568  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423558] e588  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423574] e5a8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423589] e5c8  0140d9c0 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423606] e5e8  00000000 00000000 00000000 00000000 ffffffff 00000000 00000000 ffffffff
+<4>[ 1478.423621] e608  00000001 00000000 0000000f 00000000 00000001 00000000 00000000 00000000
+<4>[ 1478.423637] e628  ffffffff 00000001 00000000 ffffffff 00000002 00000000 0000000f 00000000
+<4>[ 1478.423653] e648  00000002 00000000 00000000 00000000 ffffffff 00000002 00000000 ffffffff
+<4>[ 1478.423669] e668  00000004 00000000 0000000f 00000000 00000004 00000000 00000000 00000000
+<4>[ 1478.423685] e688  ffffffff 00000003 00000000 ffffffff 00000008 00000000 0000000f 00000000
+<4>[ 1478.423701] e6a8  00000008 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423717] e6c8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423733] e6e8  00000000 00000000 00000000 00000000 00000000 00000000 01bf1800 ffffff80
+<4>[ 1478.423749] e708  08a66be4 ffffffc0 00000002 00000000 08a66bd8 ffffffc0 00000001 00000000
+<4>[ 1478.423765] e728  00000000 00000000 01abd8b8 ffffff80 0843b034 ffffffc0 019fd948 ffffff80
+<4>[ 1478.423781] e748* 00000000 00000000 00000000 00000000 01496f00 ffffff80 010c08e0 ffffff80
+<4>[ 1478.423797] e768  1ad22e78 ffffff80 2ba3ea78 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.423813] e788  08b5e788 ffffffc0 08b5e788 ffffffc0 00000152 00000000 00000000 00000000
+<4>[ 1478.423829] e7a8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423844] e7c8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423860] e7e8  01b0a000 ffffff80 014980c0 ffffff80 0000000e 00000000 0134f780 ffffff80
+<4>[ 1478.423876] e808  020a4a00 ffffff80 00000000 00000000 298c47c0 ffffff80 00000000 00000000
+<4>[ 1478.423892] e828  00000000 00000000 00000000 00000000 01348480 ffffff80 136644e0 ffffff80
+<4>[ 1478.423909] e848  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.423925] e868  00000000 00000000 0fc00000 00000006 00000001 00000000 0120c050 ffffff80
+<4>[ 1478.423941] e888  00000000 00000000 0118d980 ffffff80 00000000 00000000 01c4e400 ffffff80
+<4>[ 1478.423957] e8a8  00003210 00923211 00013202 00503203 00043206 00273207 00013208 00f03209
+<4>[ 1478.423974] e8c8  0001320a 0068320b 0000ffff 00000000 0000000f 00000000 00000000 00000000
+<4>[ 1478.423990] e8e8  00000000 00000000 00000000 00000000 0fb00000 00000000 ffffffff 0000000f
+<4>[ 1478.424005] e908  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424021] e928  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424039] 
+<4>[ 1478.424039] X8: 0xffffff8013664600:
+<4>[ 1478.424041] 4400  00000000 00000000 08b5e330 ffffffc0 00000000 00000000 00000000 00000000
+<4>[ 1478.424057] 4420  00000000 00000000 00000000 00000000 13664430 ffffff80 13664430 ffffff80
+<4>[ 1478.424073] 4440  13664440 ffffff80 13664440 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.424089] 4460  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424105] 4480  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424122] 44a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424138] 44c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424153] 44e0  08b5e838 ffffffc0 00000000 00000000 136644f0 ffffff80 136644f0 ffffff80
+<4>[ 1478.424170] 4500  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424185] 4520  00000000 00000000 13664528 ffffff80 13664528 ffffff80 13664538 ffffff80
+<4>[ 1478.424202] 4540  13664538 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424218] 4560  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424233] 4580  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424249] 45a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424265] 45c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424280] 45e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424296] 4600* 271e72c0 ffffff80 01bf12c8 ffffff80 0841981c ffffffc0 00000000 00000000
+<4>[ 1478.424313] 4620  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424328] 4640  00000000 00000000 00000000 00000000 01bf1000 ffffff80 0000007c 00000000
+<4>[ 1478.424344] 4660  00987cfd ffffffc0 009872b0 ffffffc0 006a20d8 ffffffc0 0089f018 ffffffc0
+<4>[ 1478.424360] 4680  00000000 00000000 13476c00 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.424376] 46a0  00000000 00000000 0295f800 ffffff80 0295f000 ffffff80 273e0800 ffffff80
+<4>[ 1478.424392] 46c0  00000005 00000064 00000000 00000000 0000000f 00000000 000000c8 00000000
+<4>[ 1478.424409] 46e0  00640000 00640064 00000000 00000000 00000000 00000002 00000002 00000000
+<4>[ 1478.424425] 4700  ffffffe0 0000000f 13664708 ffffff80 13664708 ffffff80 00985514 ffffffc0
+<4>[ 1478.424441] 4720  00000000 00000000 00000000 00000000 00000000 00000000 08139550 ffffffc0
+<4>[ 1478.424457] 4740  00200000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424474] 4760  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424489] 4780  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424505] 47a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424521] 47c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424537] 47e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424554] 
+<4>[ 1478.424554] X10: 0xffffff8001ab6020:
+<4>[ 1478.424556] 5e20  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424572] 5e40  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424589] 5e60  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424605] 5e80  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424621] 5ea0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424637] 5ec0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424653] 5ee0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424669] 5f00  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424685] 5f20  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424701] 5f40  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424717] 5f60  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424733] 5f80  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424749] 5fa0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424765] 5fc0  00000000 00000000 00000000 00000000 00000000 752f0000 64726573 2f6b7369
+<4>[ 1478.424781] 5fe0  35306367 75623261 2f646c69 6e72656b 642d6c65 6c657665 722f706f 00746f6f
+<4>[ 1478.424798] 6000  01ab6020 ffffff80 28653ec9 0000007f 00000001 00000000 00000000 00000000
+<4>[ 1478.424814] 6020* 7665642f 70706d2f 7265735f 65636976 00000000 00000000 656c6269 00000000
+<4>[ 1478.424830] 6040  6968636b 706d5f70 6f732e70 0000312e 00312e6f 00000000 00000000 00000000
+<4>[ 1478.424847] 6060  74757074 636f722f 6968636b 6b725f70 32363533 61726f5f 2f65676e 6c697562
+<4>[ 1478.424863] 6080  696c2f64 6c737062 322e302d 2f312e31 7473696c 6275702f 5f63696c 66667573
+<4>[ 1478.424880] 60a0  6c5f7869 2e747369 00746164 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424896] 60c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424912] 60e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424928] 6100  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424944] 6120  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424960] 6140  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424976] 6160  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.424992] 6180  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425008] 61a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425024] 61c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425041] 61e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425056] 6200  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425074] 
+<4>[ 1478.425074] X11: 0xffffff80298c47c0:
+<4>[ 1478.425076] 45c0  fffff000 00000000 00000000 00000000 00000000 2b4d4100 b884465c 1c1181e4
+<4>[ 1478.425092] 45e0  a8d00db0 bcdceefa 0000001b 00000000 00000018 00000000 00000028 00000000
+<4>[ 1478.425108] 4600  00000000 80000000 00000000 00000000 00000000 41e00000 00000000 00000000
+<4>[ 1478.425125] 4620  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425141] 4640  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425157] 4660  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425172] 4680  00000028 00000000 00000018 00000000 6d50314e 44048de8 b0a8eb4e ffe480d5
+<4>[ 1478.425189] 46a0  69607963 2c4ae3d0 6f24698e c46f231f 00000000 c2000000 00000000 c2000000
+<4>[ 1478.425205] 46c0  bc97ea19 d82fe607 bbadff8e e4d27939 073a1597 3cfd9f3e c078e4bc 9365436f
+<4>[ 1478.425221] 46e0  d48ac9e7 d9639509 14f22d5b 4a06d666 c3e9edb8 b1f9791e 2fef7d54 801ce12c
+<4>[ 1478.425238] 4700  0e29ced0 4dc8e4e1 dccf59e2 5304df09 4087ce4a 65152699 719f6b04 33f6f1b0
+<4>[ 1478.425254] 4720  61e6bedd 0fbd2b66 dc945575 d6d6b063 bd72eba8 d96b9b05 7ac96d8b 96df8ec6
+<4>[ 1478.425270] 4740  75458874 e323d116 0f8ce5ff 75fc5fd0 0d4e013c c26a3c35 dc587a1b 3e69e5fd
+<4>[ 1478.425287] 4760  800c64fc 5252d715 caf2e2e6 7f5ce01d 105770d4 adc8732f 8a5539aa 0de8730c
+<4>[ 1478.425304] 4780  00000091 01000000 12f94000 ffffffc0 00000000 00000000 00000000 00000000
+<4>[ 1478.425320] 47a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425336] 47c0* 00000020 00000000 ffffffff ffffffff 00000000 00000001 00000000 00000000
+<4>[ 1478.425352] 47e0  0a3b8000 ffffffc0 00000001 00400140 00000000 00000001 00000000 00000000
+<4>[ 1478.425369] 4800  00000030 00000000 00000003 00000015 000564ae 00000001 13788a40 ffffff80
+<4>[ 1478.425385] 4820  00000003 00000003 00000001 00000065 00000065 00000065 00000000 00000000
+<4>[ 1478.425401] 4840  087d3780 ffffffc0 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425418] 4860  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425434] 4880  04612c00 00000000 0000e9d0 00000000 00000001 00000000 00000000 00000000
+<4>[ 1478.425451] 48a0  00000000 00000000 3fd8ec90 ffffff80 3fd8ec90 ffffff80 00000001 00000000
+<4>[ 1478.425467] 48c0  2a3f14c9 00000158 01c51f07 00000000 a9b7efe1 000000b8 01c51f07 00000000
+<4>[ 1478.425483] 48e0  00000001 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425499] 4900  abef8400 00000147 0000358e 00000000 00d63ed5 00000000 00d46910 000003e1
+<4>[ 1478.425516] 4920  000051e6 00000000 0000012b 00000000 00000128 00000000 00000124 0000012c
+<4>[ 1478.425532] 4940  298c4940 ffffff80 298c4940 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.425548] 4960  0000001e 00000000 00000000 00000000 298c4970 ffffff80 00000000 00000000
+<4>[ 1478.425564] 4980  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425581] 49a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425600] 
+<4>[ 1478.425600] X19: 0xffffff8013664400:
+<4>[ 1478.425602] 4200  00000014 03010016 6b12bb63 00000000 00000000 00000000 e80d8a00 0000007f
+<4>[ 1478.425618] 4220  ffe00180 0000007f 00000008 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425635] 4240  641e0058 00000004 00020027 00000000 00210012 00001304 00001270 0002002a
+<4>[ 1478.425651] 4260  00000000 00210012 ffff7482 ffff73de 00020029 00000000 00210012 fe4ff41d
+<4>[ 1478.425667] 4280  fe582fcb 0002000e 00000000 00010012 fffff009 ffffef75 ffffffff ffffffff
+<4>[ 1478.425684] 42a0  464c457f 00010102 00000000 00000000 00b70003 00000001 0000d040 00000000
+<4>[ 1478.425701] 42c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425717] 42e0  00000001 00000004 00000040 00000000 00000040 00000000 00000040 00000000
+<4>[ 1478.425733] 4300  13665600 ffffff80 000001f8 00000000 00000008 00000000 00000003 00000004
+<4>[ 1478.425749] 4320  00000238 00000000 00000238 00000000 00000238 00000000 0000001b 00000000
+<4>[ 1478.425765] 4340  0000001b 00000000 00000001 00000000 00000001 00000005 00000000 00000000
+<4>[ 1478.425781] 4360  00000000 00000000 00000000 00000000 0003fa70 00000000 0003fa70 00000000
+<4>[ 1478.425798] 4380  00010000 00000000 00000001 00000006 0003fc30 00000000 0004fc30 00000000
+<4>[ 1478.425814] 43a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425830] 43c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425847] 43e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425863] 4400* 00000000 00000000 08b5e330 ffffffc0 00000000 00000000 00000000 00000000
+<4>[ 1478.425879] 4420  00000000 00000000 00000000 00000000 13664430 ffffff80 13664430 ffffff80
+<4>[ 1478.425895] 4440  13664440 ffffff80 13664440 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.425911] 4460  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425927] 4480  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425943] 44a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425959] 44c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.425975] 44e0  08b5e838 ffffffc0 00000000 00000000 136644f0 ffffff80 136644f0 ffffff80
+<4>[ 1478.425992] 4500  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426008] 4520  00000000 00000000 13664528 ffffff80 13664528 ffffff80 13664538 ffffff80
+<4>[ 1478.426024] 4540  13664538 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426040] 4560  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426056] 4580  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426072] 45a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426088] 45c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426104] 45e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426121] 
+<4>[ 1478.426121] X20: 0xffffff802e2e4590:
+<4>[ 1478.426123] 4390  00000000 00000000 00000000 00000000 00000000 00000000 2e2e43a8 ffffff80
+<4>[ 1478.426139] 43b0  2e2e43a8 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426155] 43d0  00000000 00000000 2e2e43d8 ffffff80 2e2e43d8 ffffff80 2e2e43e8 ffffff80
+<4>[ 1478.426171] 43f0  2e2e43e8 ffffff80 2e2e4160 ffffff80 283b1620 ffffff80 2e2e4408 ffffff80
+<4>[ 1478.426188] 4410  2e2e4408 ffffff80 014540b0 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.426205] 4430  00000000 00000000 00000001 00000000 00000000 00000000 08653680 ffffffc0
+<4>[ 1478.426221] 4450  00000000 00000000 2e2e42f8 ffffff80 00000000 00000021 00000000 00000000
+<4>[ 1478.426237] 4470  01100cca 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426254] 4490  00000000 00000000 00000000 00000000 2e2e44a0 ffffff80 2e2e44a0 ffffff80
+<4>[ 1478.426270] 44b0  00000000 00000000 00000000 00000000 00000000 00000000 08653500 ffffffc0
+<4>[ 1478.426286] 44d0  00000040 00000000 00000000 00000000 2e2e44e0 ffffff80 2e2e44e0 ffffff80
+<4>[ 1478.426302] 44f0  00000000 00000000 2e2e44f8 ffffff80 2e2e44f8 ffffff80 00000000 00000000
+<4>[ 1478.426318] 4510  40c189b6 00000000 00000000 00000000 00000000 00000000 2e2e4530 ffffff80
+<4>[ 1478.426335] 4530  00000000 00000001 00200000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426351] 4550  2e2e4550 ffffff80 2e2e4550 ffffff80 2e2e4560 ffffff80 2e2e4560 ffffff80
+<4>[ 1478.426367] 4570  2e2e4570 ffffff80 2e2e4570 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.426384] 4590* 000521b0 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426401] 45b0  08653440 ffffffc0 01027800 ffffff80 2e2e46f0 ffffff80 000000ce 00000000
+<4>[ 1478.426417] 45d0  00000001 0f500000 00000000 00000000 6b12bb3d 00000000 1a7a3ccd 00000000
+<4>[ 1478.426434] 45f0  6b12bb3d 00000000 1a7a3ccd 00000000 6b12bb3d 00000000 1aad19a3 00000000
+<4>[ 1478.426450] 4610  00000000 000c0000 00000000 00000000 00000007 00000000 00000000 00000000
+<4>[ 1478.426466] 4630  00000000 00000000 00000000 00000000 2e2e4640 ffffff80 2e2e4640 ffffff80
+<4>[ 1478.426483] 4650  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426499] 4670  2e2e4670 ffffff80 2e2e4670 ffffff80 2e2e4680 ffffff80 2e2e4680 ffffff80
+<4>[ 1478.426515] 4690  283fba70 ffffff80 01027d08 ffffff80 2e2e46a0 ffffff80 2e2e46a0 ffffff80
+<4>[ 1478.426532] 46b0  2216fe30 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426548] 46d0  00000001 00000000 00000000 00000000 086550d8 ffffffc0 00000000 00000000
+<4>[ 1478.426564] 46f0  2e2e4590 ffffff80 00000000 00000021 00000000 00000000 01100cca 00000000
+<4>[ 1478.426580] 4710  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426597] 4730  00000000 00000000 2e2e4738 ffffff80 2e2e4738 ffffff80 00000000 00000000
+<4>[ 1478.426613] 4750  00000000 00000000 00000000 00000000 08655840 ffffffc0 00000000 00000000
+<4>[ 1478.426632] 4770  00000000 00000000 2e2e4778 ffffff80 2e2e4778 ffffff80 00000000 00000000
+<4>[ 1478.426654] 
+<4>[ 1478.426654] X21: 0xffffff80283b5200:
+<4>[ 1478.426656] 5000  00000000 00000000 00000000 00000000 021f8020 ffffff80 01455240 ffffff80
+<4>[ 1478.426678] 5020  0502df08 ffffff80 08665410 ffffffc0 00000000 00000000 00000004 00000000
+<4>[ 1478.426699] 5040  00020020 000a801d 00000000 00000000 00000000 00000000 283b5058 ffffff80
+<4>[ 1478.426721] 5060  283b5058 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426742] 5080  00000000 00000000 00000000 00000000 134d3000 ffffff80 00000000 00000000
+<4>[ 1478.426763] 50a0  00000000 00000000 00000020 00000000 00000253 00000000 00000000 00000000
+<4>[ 1478.426784] 50c0  00000000 00000000 283b50c8 ffffff80 283b50c8 ffffff80 283b50d8 ffffff80
+<4>[ 1478.426806] 50e0  283b50d8 ffffff80 0502e068 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.426827] 5100  00000000 00000000 00000000 00000000 021f8160 ffffff80 0151a600 ffffff80
+<4>[ 1478.426848] 5120  0210c828 ffffff80 08698630 ffffffc0 00000000 00000000 00000001 00000000
+<4>[ 1478.426870] 5140  00020002 000a201f 00000000 00000000 00000000 00000000 283b5158 ffffff80
+<4>[ 1478.426891] 5160  283b5158 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.426912] 5180  00000000 00000000 00000000 00000000 1ae0a600 ffffff80 00000000 00000000
+<4>[ 1478.426934] 51a0  00000000 00000000 00000000 00000000 ffffffff ffffffff 00000000 00000000
+<4>[ 1478.426955] 51c0  13664e00 ffffff80 283b51c8 ffffff80 283b51c8 ffffff80 283b51d8 ffffff80
+<4>[ 1478.426977] 51e0  283b51d8 ffffff80 014f7d48 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.426998] 5200* 00000000 00000000 00000000 00000000 021f8160 ffffff80 2216fd80 ffffff80
+<4>[ 1478.427019] 5220  2e2e4590 ffffff80 009fcde0 ffffffc0 00000000 00000000 00000001 00000000
+<4>[ 1478.427041] 5240  00020002 0000001f 00000000 00000000 00000000 00000000 283b5258 ffffff80
+<4>[ 1478.427062] 5260  283b5258 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427084] 5280  00000000 00000000 00000000 00000000 1ae0a600 ffffff80 00000000 00000000
+<4>[ 1478.427105] 52a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427126] 52c0  00000000 00000000 283b52c8 ffffff80 283b52c8 ffffff80 283b52d8 ffffff80
+<4>[ 1478.427148] 52e0  283b52d8 ffffff80 2e2e46f0 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.427169] 5300  00000000 00000000 00000000 00000000 021f8020 ffffff80 025a9840 ffffff80
+<4>[ 1478.427190] 5320  025a6168 ffffff80 08665410 ffffffc0 00000000 00000000 00000004 00000000
+<4>[ 1478.427211] 5340  00020000 000a801d 00000000 00000000 00000000 00000000 283b5358 ffffff80
+<4>[ 1478.427233] 5360  283b5358 ffffff80 00000340 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427254] 5380  00000000 00000000 00000000 00000000 135e7600 ffffff80 00000000 00000000
+<4>[ 1478.427276] 53a0  00000000 00000000 00000020 00000000 00000340 00000000 00000000 00000000
+<4>[ 1478.427297] 53c0  00000000 00000000 283b53c8 ffffff80 283b53c8 ffffff80 283b53d8 ffffff80
+<4>[ 1478.427318] 53e0  283b53d8 ffffff80 025a62c8 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.427341] 
+<4>[ 1478.427341] X22: 0xffffffc008b5e838:
+<4>[ 1478.427343] e638  00000002 00000000 0000000f 00000000 00000002 00000000 00000000 00000000
+<4>[ 1478.427364] e658  ffffffff 00000002 00000000 ffffffff 00000004 00000000 0000000f 00000000
+<4>[ 1478.427385] e678  00000004 00000000 00000000 00000000 ffffffff 00000003 00000000 ffffffff
+<4>[ 1478.427407] e698  00000008 00000000 0000000f 00000000 00000008 00000000 00000000 00000000
+<4>[ 1478.427427] e6b8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427448] e6d8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427469] e6f8  00000000 00000000 01bf1800 ffffff80 08a66be4 ffffffc0 00000002 00000000
+<4>[ 1478.427490] e718  08a66bd8 ffffffc0 00000001 00000000 00000000 00000000 01abd8b8 ffffff80
+<4>[ 1478.427512] e738  0843b034 ffffffc0 019fd948 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.427533] e758  01496f00 ffffff80 010c08e0 ffffff80 1ad22e78 ffffff80 2ba3ea78 ffffff80
+<4>[ 1478.427554] e778  00000000 00000000 00000000 00000000 08b5e788 ffffffc0 08b5e788 ffffffc0
+<4>[ 1478.427575] e798  00000152 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427596] e7b8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427617] e7d8  00000000 00000000 00000000 00000000 01b0a000 ffffff80 014980c0 ffffff80
+<4>[ 1478.427638] e7f8  0000000e 00000000 0134f780 ffffff80 020a4a00 ffffff80 00000000 00000000
+<4>[ 1478.427660] e818  298c47c0 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427681] e838* 01348480 ffffff80 136644e0 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.427702] e858  00000000 00000000 00000000 00000000 00000000 00000000 0fc00000 00000006
+<4>[ 1478.427723] e878  00000001 00000000 0120c050 ffffff80 00000000 00000000 0118d980 ffffff80
+<4>[ 1478.427745] e898  00000000 00000000 01c4e400 ffffff80 00003210 00923211 00013202 00503203
+<4>[ 1478.427766] e8b8  00043206 00273207 00013208 00f03209 0001320a 0068320b 0000ffff 00000000
+<4>[ 1478.427787] e8d8  0000000f 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427808] e8f8  0fb00000 00000000 ffffffff 0000000f 00000000 00000000 00000000 00000000
+<4>[ 1478.427830] e918  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427851] e938  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427872] e958  00000000 00000000 000007ff 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427893] e978  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427914] e998  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.427935] e9b8  00000000 00000000 01c60900 ffffff80 01c61c40 ffffff80 01c62f80 ffffff80
+<4>[ 1478.427956] e9d8  01c642c0 ffffff80 01c66940 ffffff80 01c673a8 ffffff80 01c67e10 ffffff80
+<4>[ 1478.427978] e9f8  01c68878 ffffff80 01c69d48 ffffff80 01c6a7c0 ffffff80 01c6b238 ffffff80
+<4>[ 1478.427999] ea18  01c70900 ffffff80 01c71c40 ffffff80 01c72f80 ffffff80 01c742c0 ffffff80
+<4>[ 1478.428022] 
+<4>[ 1478.428022] X23: 0xffffffc000a28000:
+<4>[ 1478.428024] 7e00  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428045] 7e20  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428067] 7e40  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428088] 7e60  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428109] 7e80  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428130] 7ea0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428151] 7ec0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428172] 7ee0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428193] 7f00  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428214] 7f20  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428235] 7f40  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428256] 7f60  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428277] 7f80  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428298] 7fa0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428319] 7fc0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428340] 7fe0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428361] 8000* 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428382] 8020  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428403] 8040  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428425] 8060  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428446] 8080  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428467] 80a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428487] 80c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428509] 80e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428530] 8100  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428551] 8120  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428572] 8140  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428593] 8160  00000000 00000000 00000000 00000000 00000000 00000000 00000008 00000000
+<4>[ 1478.428614] 8180  009ff418 ffffffc0 00000008 00000000 009ff3d8 ffffffc0 000000fe 00000000
+<4>[ 1478.428636] 81a0  00000000 000000a0 000000fd 00000004 00000000 00000000 00000009 00000000
+<4>[ 1478.428657] 81c0  00000120 00000270 00000480 00001000 0000110c 00001700 000019cc 00002000
+<4>[ 1478.428678] 81e0  000020fc 000021e0 00002dfc 00003000 0000326c 00004000 0000424c 00005000
+<4>[ 1478.428701] 
+<4>[ 1478.428701] X24: 0xffffffc008b5e818:
+<4>[ 1478.428703] e618  00000001 00000000 00000000 00000000 ffffffff 00000001 00000000 ffffffff
+<4>[ 1478.428725] e638  00000002 00000000 0000000f 00000000 00000002 00000000 00000000 00000000
+<4>[ 1478.428746] e658  ffffffff 00000002 00000000 ffffffff 00000004 00000000 0000000f 00000000
+<4>[ 1478.428767] e678  00000004 00000000 00000000 00000000 ffffffff 00000003 00000000 ffffffff
+<4>[ 1478.428788] e698  00000008 00000000 0000000f 00000000 00000008 00000000 00000000 00000000
+<4>[ 1478.428809] e6b8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428830] e6d8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428851] e6f8  00000000 00000000 01bf1800 ffffff80 08a66be4 ffffffc0 00000002 00000000
+<4>[ 1478.428872] e718  08a66bd8 ffffffc0 00000001 00000000 00000000 00000000 01abd8b8 ffffff80
+<4>[ 1478.428894] e738  0843b034 ffffffc0 019fd948 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.428915] e758  01496f00 ffffff80 010c08e0 ffffff80 1ad22e78 ffffff80 2ba3ea78 ffffff80
+<4>[ 1478.428936] e778  00000000 00000000 00000000 00000000 08b5e788 ffffffc0 08b5e788 ffffffc0
+<4>[ 1478.428958] e798  00000152 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428979] e7b8  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.428999] e7d8  00000000 00000000 00000000 00000000 01b0a000 ffffff80 014980c0 ffffff80
+<4>[ 1478.429021] e7f8  0000000e 00000000 0134f780 ffffff80 020a4a00 ffffff80 00000000 00000000
+<4>[ 1478.429042] e818* 298c47c0 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429063] e838  01348480 ffffff80 136644e0 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.429085] e858  00000000 00000000 00000000 00000000 00000000 00000000 0fc00000 00000006
+<4>[ 1478.429106] e878  00000001 00000000 0120c050 ffffff80 00000000 00000000 0118d980 ffffff80
+<4>[ 1478.429127] e898  00000000 00000000 01c4e400 ffffff80 00003210 00923211 00013202 00503203
+<4>[ 1478.429149] e8b8  00043206 00273207 00013208 00f03209 0001320a 0068320b 0000ffff 00000000
+<4>[ 1478.429171] e8d8  0000000f 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429192] e8f8  0fb00000 00000000 ffffffff 0000000f 00000000 00000000 00000000 00000000
+<4>[ 1478.429213] e918  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429235] e938  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429256] e958  00000000 00000000 000007ff 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429278] e978  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429299] e998  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429320] e9b8  00000000 00000000 01c60900 ffffff80 01c61c40 ffffff80 01c62f80 ffffff80
+<4>[ 1478.429342] e9d8  01c642c0 ffffff80 01c66940 ffffff80 01c673a8 ffffff80 01c67e10 ffffff80
+<4>[ 1478.429363] e9f8  01c68878 ffffff80 01c69d48 ffffff80 01c6a7c0 ffffff80 01c6b238 ffffff80
+<4>[ 1478.429386] 
+<4>[ 1478.429386] X25: 0xffffff80136644e0:
+<4>[ 1478.429389] 42e0  00000001 00000004 00000040 00000000 00000040 00000000 00000040 00000000
+<4>[ 1478.429410] 4300  13665600 ffffff80 000001f8 00000000 00000008 00000000 00000003 00000004
+<4>[ 1478.429431] 4320  00000238 00000000 00000238 00000000 00000238 00000000 0000001b 00000000
+<4>[ 1478.429452] 4340  0000001b 00000000 00000001 00000000 00000001 00000005 00000000 00000000
+<4>[ 1478.429473] 4360  00000000 00000000 00000000 00000000 0003fa70 00000000 0003fa70 00000000
+<4>[ 1478.429494] 4380  00010000 00000000 00000001 00000006 0003fc30 00000000 0004fc30 00000000
+<4>[ 1478.429516] 43a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429536] 43c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429557] 43e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429578] 4400  00000000 00000000 08b5e330 ffffffc0 00000000 00000000 00000000 00000000
+<4>[ 1478.429599] 4420  00000000 00000000 00000000 00000000 13664430 ffffff80 13664430 ffffff80
+<4>[ 1478.429620] 4440  13664440 ffffff80 13664440 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.429641] 4460  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429662] 4480  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429683] 44a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429704] 44c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429726] 44e0* 08b5e838 ffffffc0 00000000 00000000 136644f0 ffffff80 136644f0 ffffff80
+<4>[ 1478.429747] 4500  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429768] 4520  00000000 00000000 13664528 ffffff80 13664528 ffffff80 13664538 ffffff80
+<4>[ 1478.429789] 4540  13664538 ffffff80 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429811] 4560  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429831] 4580  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429852] 45a0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429873] 45c0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429894] 45e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429915] 4600  271e72c0 ffffff80 01bf12c8 ffffff80 0841981c ffffffc0 00000000 00000000
+<4>[ 1478.429936] 4620  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.429957] 4640  00000000 00000000 00000000 00000000 01bf1000 ffffff80 0000007c 00000000
+<4>[ 1478.429979] 4660  00987cfd ffffffc0 009872b0 ffffffc0 006a20d8 ffffffc0 0089f018 ffffffc0
+<4>[ 1478.430000] 4680  00000000 00000000 13476c00 ffffff80 00000000 00000000 00000000 00000000
+<4>[ 1478.430022] 46a0  00000000 00000000 0295f800 ffffff80 0295f000 ffffff80 273e0800 ffffff80
+<4>[ 1478.430043] 46c0  00000005 00000064 00000000 00000000 0000000f 00000000 000000c8 00000000
+<4>[ 1478.430066] 
+<4>[ 1478.430066] X27: 0xffffff8001401300:
+<4>[ 1478.430068] 1100  ffffffff ffffffff ffffffff ffbffbff ffffffff 00ffffff 00000000 0000000c
+<4>[ 1478.430090] 1120  00000000 00000000 01023800 ffffff80 ffffffff ffffffff 00000000 00000000
+<4>[ 1478.430112] 1140  01401140 ffffff80 01401140 ffffff80 01401150 ffffff80 01401150 ffffff80
+<4>[ 1478.430134] 1160  01498bd0 ffffff80 014988d0 ffffff80 00000000 00000000 01440120 ffffff80
+<4>[ 1478.430157] 1180  00300000 00000002 00000000 00000000 00000000 00000000 01401180 ffffff80
+<4>[ 1478.430179] 11a0  00000000 00000001 014011b8 ffffff80 014440c0 ffffff80 ffff002f ffffffff
+<4>[ 1478.430200] 11c0  ffffffff ffffffff efffffff ffffffff ffffffff 00dfffff 00000000 00000002
+<4>[ 1478.430222] 11e0  00000000 00000000 01024000 ffffff80 ffffffff fffffeff 00000000 00000000
+<4>[ 1478.430243] 1200  01401200 ffffff80 01401200 ffffff80 01401210 ffffff80 01401210 ffffff80
+<4>[ 1478.430265] 1220  01401220 ffffff80 01401220 ffffff80 00000000 00000000 014441e0 ffffff80
+<4>[ 1478.430286] 1240  00300000 00000002 00000000 00000000 00000000 00000000 01401240 ffffff80
+<4>[ 1478.430307] 1260  00000000 00000001 01401278 ffffff80 01440238 ffffff80 ffff002f fffffeff
+<4>[ 1478.430329] 1280  ffffffff ffffffff ffffffff ffffffff efffdfff 00ffffff 00000000 00000002
+<4>[ 1478.430351] 12a0  00000000 00000000 01026800 ffffff80 ffffffff ffffffff 00000000 00000000
+<4>[ 1478.430372] 12c0  014012c0 ffffff80 014012c0 ffffff80 014012d0 ffffff80 014012d0 ffffff80
+<4>[ 1478.430393] 12e0  014012e0 ffffff80 014012e0 ffffff80 00000000 00000000 01440358 ffffff80
+<4>[ 1478.430415] 1300* 00200000 00000002 00000000 00000000 00000000 00000000 01401300 ffffff80
+<4>[ 1478.430436] 1320  00000000 00000001 01401338 ffffff80 010bc2f8 ffffff80 ffff002f ffffffff
+<4>[ 1478.430457] 1340  ffffffff fffffdff ffffefff ffffffff ffffffff 00fffaff 00000000 0000009b
+<4>[ 1478.430479] 1360  00000000 00000000 01027800 ffffff80 fffffffe ffffffff 00000000 00000000
+<4>[ 1478.430500] 1380  01401380 ffffff80 01401380 ffffff80 01401390 ffffff80 01401390 ffffff80
+<4>[ 1478.430522] 13a0  2216fe10 ffffff80 0146c090 ffffff80 00000000 00000000 010bc418 ffffff80
+<4>[ 1478.430544] 13c0  00200000 00000002 00000000 00000000 00000000 00000000 014013c0 ffffff80
+<4>[ 1478.430565] 13e0  00000000 00000001 014013f8 ffffff80 01440470 ffffff80 fff7002f ffefffff
+<4>[ 1478.430587] 1400  fffeffff ffffffff ffffffff ffffffff ffffffef 00ffffff 00000000 0000002a
+<4>[ 1478.430608] 1420  00000000 00000000 01298000 ffffff80 dfffffff ffffffff 00000000 00000000
+<4>[ 1478.430629] 1440  01401440 ffffff80 01401440 ffffff80 01401450 ffffff80 01401450 ffffff80
+<4>[ 1478.430651] 1460  02710990 ffffff80 01401510 ffffff80 00000000 00000000 01440590 ffffff80
+<4>[ 1478.430672] 1480  00200008 00000002 00000000 00000000 3fd21c50 ffffff80 014013c0 ffffff80
+<4>[ 1478.430693] 14a0  dd4905aa 00000007 014014b8 ffffff80 014406a8 ffffff80 636e6970 006c7274
+<4>[ 1478.430715] 14c0  ffffffff ffffffff ffffffff ffffffff ffffffff 00ffffff 00000000 00000006
+<4>[ 1478.430737] 14e0  086619c0 ffffffc0 01298000 ffffff80 ffffffff ffbfffff 00000000 00000000
+<4>[ 1478.430760] 
+<4>[ 1478.430760] X29: 0xffffffc00a3bbb10:
+<4>[ 1478.430763] b910  01401300 ffffff80 00000004 00000000 00000000 00000000 1ae0a000 ffffff80
+<4>[ 1478.430784] b930  0a3bb940 ffffffc0 0811d568 ffffffc0 0a3bb980 ffffffc0 086313a8 ffffffc0
+<4>[ 1478.430806] b950  0a3bb9c0 ffffffc0 96000045 00000000 00000000 00000000 009e48d0 ffffffc0
+<4>[ 1478.430827] b970  60000005 00000000 08631398 ffffffc0 0a3bb9b0 ffffffc0 086317b0 ffffffc0
+<4>[ 1478.430849] b990  13664400 ffffff80 ffffffff 0000007f 0a3bbb10 ffffffc0 3fd8e300 ffffff80
+<4>[ 1478.430871] b9b0  0a3bbaf0 ffffffc0 0810a284 ffffffc0 08b5e818 ffffffc0 00000000 00000000
+<4>[ 1478.430893] b9d0  08b5e748 ffffffc0 00000000 00000000 00000000 00000000 00000040 00000000
+<4>[ 1478.430914] b9f0  0000003f 00000000 00000000 00000000 13664600 ffffff80 00000000 00000000
+<4>[ 1478.430935] ba10  01ab6020 ffffff80 298c47c0 ffffff80 00000fe0 00000000 00000000 00000000
+<4>[ 1478.430956] ba30  fefefeff fefefefe 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.430978] ba50  00000000 00000000 13664400 ffffff80 2e2e4590 ffffff80 283b5200 ffffff80
+<4>[ 1478.430999] ba70  08b5e838 ffffffc0 00a28000 ffffffc0 08b5e818 ffffffc0 136644e0 ffffff80
+<4>[ 1478.431021] ba90  00000000 00000000 01401300 ffffff80 00000000 00000000 0a3bbb10 ffffffc0
+<4>[ 1478.431042] bab0  009e48b8 ffffffc0 0a3bbb10 ffffffc0 009e48d0 ffffffc0 60000005 00000000
+<4>[ 1478.431063] bad0  0a3bbae0 ffffffc0 08633d78 ffffffc0 ffffffff 0000007f 08634ca8 ffffffc0
+<4>[ 1478.431085] baf0  0a3bbb10 ffffffc0 009e48d0 ffffffc0 13664400 ffffff80 00000000 00000000
+<4>[ 1478.431106] bb10* 0a3bbb60 ffffffc0 081e44b0 ffffffc0 009fcde0 ffffffc0 00000000 00000000
+<4>[ 1478.431128] bb30  0368c830 ffffff80 2e2e4590 ffffff80 283b5200 ffffff80 08b4bbc0 ffffffc0
+<4>[ 1478.431149] bb50  00000006 00000000 00000000 00000000 0a3bbbb0 ffffffc0 081dd2ac ffffffc0
+<4>[ 1478.431170] bb70  283b5200 ffffff80 00000000 00000000 2e2e4590 ffffff80 081e4358 ffffffc0
+<4>[ 1478.431191] bb90  283b5210 ffffff80 00020002 00000000 283b5200 ffffff80 081eb630 00000000
+<4>[ 1478.431213] bbb0  0a3bbbf0 ffffffc0 081de174 ffffffc0 0a3bbce0 ffffffc0 283b5200 ffffff80
+<4>[ 1478.431234] bbd0  00000000 00000000 00000041 00000000 00000000 00000000 283b5200 ffffff80
+<4>[ 1478.431255] bbf0  0a3bbc00 ffffffc0 081ee648 ffffffc0 0a3bbcb0 ffffffc0 081ee7ac ffffffc0
+<4>[ 1478.431277] bc10  01ab6000 ffffff80 0a3bbdfc ffffffc0 00000001 00000000 862fc3a0 0000007f
+<4>[ 1478.431299] bc30  80000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.431320] bc50  00000000 00000000 298c47c0 ffffff80 0771ac50 ffffff80 00000120 00000000
+<4>[ 1478.431341] bc70  00100000 00000000 0a3bbcf0 ffffffc0 00000000 00000000 00000000 00000002
+<4>[ 1478.431362] bc90  2e2e4590 ffffff80 081bab08 ffffffc0 02b47180 ffffff80 2864b000 0000007f
+<4>[ 1478.431384] bcb0  0a3bbdc0 ffffffc0 081de454 ffffffc0 01ab6000 ffffff80 0000006d 00000000
+<4>[ 1478.431405] bcd0  ffffff9c 00000000 081bab40 ffffffc0 021f8160 ffffff80 2216fd80 ffffff80
+<4>[ 1478.431427] bcf0  229689d3 0000000b 01ab6025 ffffff80 00000000 00000000 01524c00 ffffff80
+<0>[ 1478.431453] Code: 911002c2 9113c2d6 a90e0676 aa1803e0 (f9000039) 
+<4>[ 1478.431460] ---[ end trace b6991a47006a6ee4 ]---
+<0>[ 1478.468077] Kernel panic - not syncing: Oops: Fatal exception
+<2>[ 1478.468084] SMP: stopping secondary CPUs
+<2>[ 1478.468096] CPU1: stopping
+<2>[ 1478.468099] CPU0: stopping
+<4>[ 1478.468108] CPU: 0 PID: 0 Comm: swapper/0 Tainted: P      D    O      5.10.160 #5
+<4>[ 1478.468111] Hardware name: Rockchip RK3562 ORANGE LP4 V10 Board (DT)
+<4>[ 1478.468115] Call trace:
+<4>[ 1478.468129]  dump_backtrace+0x0/0x150
+<4>[ 1478.468134]  show_stack+0x14/0x20
+<2>[ 1478.468136] CPU2: stopping
+<4>[ 1478.468143]  dump_stack_lvl+0xc4/0xf0
+<4>[ 1478.468148]  dump_stack+0x14/0x2c
+<4>[ 1478.468154]  local_cpu_stop+0x40/0x60
+<4>[ 1478.468158]  ipi_handler+0x68/0x90
+<4>[ 1478.468164]  handle_percpu_devid_fasteoi_ipi+0x4c/0x58
+<4>[ 1478.468169]  generic_handle_irq_desc+0x10/0x18
+<4>[ 1478.468173]  __handle_domain_irq+0xa8/0xb0
+<4>[ 1478.468179]  gic_handle_irq+0x80/0x98
+<4>[ 1478.468183]  el1_irq+0xc8/0x180
+<4>[ 1478.468189]  arch_local_irq_enable+0x8/0x20
+<4>[ 1478.468193]  cpuidle_enter+0x34/0x48
+<4>[ 1478.468197]  do_idle+0x214/0x21c
+<4>[ 1478.468201]  cpu_startup_entry+0x20/0x38
+<4>[ 1478.468206]  rest_init+0xb8/0xc4
+<4>[ 1478.468212]  arch_call_rest_init+0xc/0x14
+<4>[ 1478.468216]  start_kernel+0x448/0x460
+<4>[ 1478.468222] CPU: 1 PID: 0 Comm: swapper/1 Tainted: P      D    O      5.10.160 #5
+<4>[ 1478.468225] Hardware name: Rockchip RK3562 ORANGE LP4 V10 Board (DT)
+<4>[ 1478.468228] Call trace:
+<4>[ 1478.468234]  dump_backtrace+0x0/0x150
+<4>[ 1478.468239]  show_stack+0x14/0x20
+<4>[ 1478.468244]  dump_stack_lvl+0xc4/0xf0
+<4>[ 1478.468248]  dump_stack+0x14/0x2c
+<4>[ 1478.468253]  local_cpu_stop+0x40/0x60
+<4>[ 1478.468257]  ipi_handler+0x68/0x90
+<4>[ 1478.468263]  handle_percpu_devid_fasteoi_ipi+0x4c/0x58
+<4>[ 1478.468267]  generic_handle_irq_desc+0x10/0x18
+<4>[ 1478.468271]  __handle_domain_irq+0xa8/0xb0
+<4>[ 1478.468275]  gic_handle_irq+0x80/0x98
+<4>[ 1478.468279]  el1_irq+0xc8/0x180
+<4>[ 1478.468284]  arch_local_irq_enable+0x8/0x20
+<4>[ 1478.468287]  cpuidle_enter+0x34/0x48
+<4>[ 1478.468291]  do_idle+0x214/0x21c
+<4>[ 1478.468295]  cpu_startup_entry+0x20/0x38
+<4>[ 1478.468301]  secondary_start_kernel+0x1e0/0x1f0
+<4>[ 1478.468306] CPU: 2 PID: 0 Comm: swapper/2 Tainted: P      D    O      5.10.160 #5
+<4>[ 1478.468310] Hardware name: Rockchip RK3562 ORANGE LP4 V10 Board (DT)
+<4>[ 1478.468312] Call trace:
+<4>[ 1478.468318]  dump_backtrace+0x0/0x150
+<4>[ 1478.468322]  show_stack+0x14/0x20
+<4>[ 1478.468327]  dump_stack_lvl+0xc4/0xf0
+<4>[ 1478.468331]  dump_stack+0x14/0x2c
+<4>[ 1478.468336]  local_cpu_stop+0x40/0x60
+<4>[ 1478.468341]  ipi_handler+0x68/0x90
+<4>[ 1478.468346]  handle_percpu_devid_fasteoi_ipi+0x4c/0x58
+<4>[ 1478.468350]  generic_handle_irq_desc+0x10/0x18
+<4>[ 1478.468354]  __handle_domain_irq+0xa8/0xb0
+<4>[ 1478.468358]  gic_handle_irq+0x80/0x98
+<4>[ 1478.468361]  el1_irq+0xc8/0x180
+<4>[ 1478.468366]  arch_local_irq_enable+0x8/0x20
+<4>[ 1478.468370]  cpuidle_enter+0x34/0x48
+<4>[ 1478.468374]  do_idle+0x214/0x21c
+<4>[ 1478.468378]  cpu_startup_entry+0x20/0x38
+<4>[ 1478.468383]  secondary_start_kernel+0x1e0/0x1f0
+<4>[ 1478.468387] CRU:
+<4>[ 1478.468402] 00000000: 00001064 00003042 00000000 00000007 00007f00 00000000 00000000 00000000
+<4>[ 1478.468415] 00000020: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468427] 00000040: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468441] 00000060: 00002063 00001441 00000000 00000007 00007f00 00000000 00000000 00000000
+<4>[ 1478.468453] 00000080: 0000307d 00003041 00000000 00000007 00007f00 00000000 00000000 00000000
+<4>[ 1478.468466] 000000a0: 0000307d 00003041 00000000 00000007 00007f00 00000000 00000000 00000000
+<4>[ 1478.468479] 000000c0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468492] 000000e0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468505] 00000100: 00008993 00000087 00000005 00000003 0000000f 00000181 00000128 00000000
+<4>[ 1478.468518] 00000120: 00008080 00008080 00008181 00000101 00000709 00000005 00000000 00000103
+<4>[ 1478.468530] 00000140: 00000003 00000000 00000081 00000000 00000303 00000001 00000005 00000200
+<4>[ 1478.468544] 00000160: 00000001 00000041 00000401 00004203 00000002 00000001 00000025 00008003
+<4>[ 1478.468556] 00000180: 00000102 00000002 00000000 00000000 00000203 00000000 00000000 00000000
+<4>[ 1478.468569] 000001a0: 00000505 0000000b 00000000 00000813 00000001 00000000 000000a7 00000000
+<4>[ 1478.468582] 000001c0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468594] 000001e0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468607] 00000200: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468620] 00000220: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468632] 00000240: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468646] 00000260: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468658] 00000280: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468671] 000002a0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468684] 000002c0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468696] 000002e0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468709] 00000300: 00008005 0000c200 00000000 00000000 00004000 00004000 00000080 00000000
+<4>[ 1478.468722] 00000320: 00000155 000000ff 00000200 00000000 0000800e 000083c2 000087cb 00000000
+<4>[ 1478.468735] 00000340: 000001f0 00008008 00000000 000007ff 00000000 0000007c 00000030 0000001f
+<4>[ 1478.468748] 00000360: 00000200 00004b1f 00000010 00000007 00000000 00000000 00000000 00000000
+<4>[ 1478.468760] 00000380: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468773] 000003a0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468786] 000003c0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468798] 000003e0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468811] 00000400: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468823] 00000420: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468836] 00000440: 00000500 00000000 00000000 00000000 00000000 00000000 00000000 00000008
+<4>[ 1478.468849] 00000460: 00000000 00000800 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468862] 00000480: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468874] 000004a0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468887] 000004c0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468900] 000004e0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468912] 00000500: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468925] 00000520: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468938] 00000540: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468950] 00000560: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468963] 00000580: 00a000a8 00003001 00a000a8 00007c39 00a000a8 00007c39 00a000a8 00007c39
+<4>[ 1478.468977] 000005a0: 00a000a5 0000b007 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.468989] 000005c0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1478.469002] 000005e0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<3>[ 1478.469006] CPU0 online:0
+<3>[ 1478.469013] 	PC: <0xffffffc008117ac8> local_cpu_stop+0x58/0x60
+<3>[ 1478.469070] 
+<3>[ 1478.469073] CPU1 online:0
+<3>[ 1478.469078] 	PC: <0xffffffc008117ac8> local_cpu_stop+0x58/0x60
+<3>[ 1478.469113] 	PC: <0xffffffc008117ac4> local_cpu_stop+0x54/0x60
+<3>[ 1478.469140] 
+<3>[ 1478.469142] CPU2 online:0
+<3>[ 1478.469148] 	PC: <0xffffffc008117ac4> local_cpu_stop+0x54/0x60
+<3>[ 1478.469204] 
+<3>[ 1478.469207] CPU3 online:1
+<3>[ 1478.469214] 	PC: <0xffffffc008385c28> rockchip_panic_notify+0x10c/0x368
+<3>[ 1478.469220] 	PC: <0xffffffc008385c2c> rockchip_panic_notify+0x110/0x368
+<3>[ 1478.469225] 	PC: <0xffffffc008385c28> rockchip_panic_notify+0x10c/0x368
+<3>[ 1478.469232] 	PC: <0xffffffc008385c2c> rockchip_panic_notify+0x110/0x368
+<3>[ 1478.469237] 	PC: <0xffffffc008385c28> rockchip_panic_notify+0x10c/0x368
+<3>[ 1478.469243] 	PC: <0xffffffc008385c2c> rockchip_panic_notify+0x110/0x368
+<3>[ 1478.469296] 
+<4>[ 1478.469302]            CPU0       CPU1       CPU2       CPU3       
+<4>[ 1478.469314]  11:     252464     237666     234976     244832     GICv2  30 Level     arch_timer
+<4>[ 1478.469322]  14:      86881      84435      78508      63255     GICv2  77 Level     rk_timer
+<4>[ 1478.469332]  19:          6          0          0          0     GICv2 150 Level     dmc
+<4>[ 1478.469339]  20:      37321          0          0          0     GICv2  44 Level     ff200000.i2c
+<4>[ 1478.469348]  23:          0          0          0          0     GICv2 151 Level     ff30a000.iommu, ff300000.npu
+<4>[ 1478.469355]  24:          0          0          0          0     GICv2 154 Level     ff340100.rkvdec
+<4>[ 1478.469362]  25:          0          0          0          0     GICv2 155 Level     ff340800.iommu
+<4>[ 1478.469369]  26:          0          0          0          0     GICv2 114 Level     rockchip-mipi-csi2-hw
+<4>[ 1478.469377]  27:          0          0          0          0     GICv2 115 Level     rockchip-mipi-csi2-hw
+<4>[ 1478.469384]  28:          0          0          0          0     GICv2 116 Level     rockchip-mipi-csi2-hw
+<4>[ 1478.469391]  29:          0          0          0          0     GICv2 117 Level     rockchip-mipi-csi2-hw
+<4>[ 1478.469398]  30:          0          0          0          0     GICv2 118 Level     rockchip-mipi-csi2-hw
+<4>[ 1478.469405]  31:          0          0          0          0     GICv2 119 Level     rockchip-mipi-csi2-hw
+<4>[ 1478.469412]  32:          0          0          0          0     GICv2  60 Level     rockchip-mipi-csi2-hw
+<4>[ 1478.469419]  33:          0          0          0          0     GICv2  61 Level     rockchip-mipi-csi2-hw
+<4>[ 1478.469426]  34:        124          0          0          0     GICv2 131 Level     rkcifhw
+<4>[ 1478.469433]  35:          0          0          0          0     GICv2 120 Level     rkisp_hw
+<4>[ 1478.469440]  36:         56          0          0          0     GICv2 121 Level     rkisp_hw
+<4>[ 1478.469447]  37:        120          0          0          0     GICv2 122 Level     rkisp_hw
+<4>[ 1478.469455]  38:      32942          0          0          0     GICv2 167 Level     ff407e00.iommu, ff400000.vop
+<4>[ 1478.469463]  39:          0          0          0          0     GICv2 158 Level     ff440f00.iommu, rga2
+<4>[ 1478.469470]  40:          0          0          0          0     GICv2 153 Level     ff450000.jpegd
+<4>[ 1478.469477]  41:          0          0          0          0     GICv2 152 Level     ff450480.iommu
+<4>[ 1478.469484]  42:        102          0          0          0     GICv2  63 Level     ttyS1
+<4>[ 1478.469491]  43:      25906          0          0          0     GICv2  72 Level     ff730000.saradc
+<4>[ 1478.469497]  44:          0          0          0          0     GICv2 110 Level     sai
+<4>[ 1478.469505]  45:     267421          0          0          0     GICv2  95 Level     mmc0
+<4>[ 1478.469511]  46:    1183837          0          0          0     GICv2  89 Level     dw-mci
+<4>[ 1478.469519]  48:        128          0          0          0     GICv2 143 Level     ff990000.dma-controller
+<4>[ 1478.469526]  49:          0          0          0          0     GICv2 142 Level     ff990000.dma-controller
+<4>[ 1478.469533]  51:      13287          0          0          0     GICv2  45 Level     ffa00000.i2c
+<4>[ 1478.469540]  52:       6056          0          0          0     GICv2  46 Level     ffa10000.i2c
+<4>[ 1478.469548]  53:        404          0          0          0     GICv2  49 Level     ffa40000.i2c
+<4>[ 1478.469555]  54:          0          0          0          0     GICv2 134 Edge      ffa60000.watchdog
+<4>[ 1478.469562]  55:          0          0          0          0     GICv2 157 Level     rockchip_thermal
+<4>[ 1478.469570]  57:          0          0          0          0     GICv2  32 Level     (null)
+<4>[ 1478.469576]  58:          0          0          0          0     GICv2  34 Level     (null)
+<4>[ 1478.469582]  59:          0          0          0          0     GICv2  36 Level     (null)
+<4>[ 1478.469589]  60:          0          0          0          0     GICv2  38 Level     (null)
+<4>[ 1478.469596]  61:          0          0          0          0     GICv2  40 Level     (null)
+<4>[ 1478.469603]  62:          0          0          0          0     GICv2 274 Edge      debug-signal
+<4>[ 1478.469610]  63:          0          0          0          0     GICv2  62 Level     debug
+<4>[ 1478.469619]  64:         29          0          0          0  rockchip_gpio_irq   3 Level     rk817
+<4>[ 1478.469626]  65:          0          0         13          0     rk817   0 Edge      rk805_pwrkey_fall
+<4>[ 1478.469633]  66:          0          0         13          0     rk817   1 Edge      rk805_pwrkey_rise
+<4>[ 1478.469641]  70:          0          0          0          0     rk817   5 Edge      RTC alarm
+<4>[ 1478.469649]  73:          0          0          2          0     rk817   8 Edge      rk817_plug_in
+<4>[ 1478.469656]  74:          0          0          1          0     rk817   9 Edge      rk817_plug_out
+<4>[ 1478.469670]  89:          0          0          0          0     GICv2 187 Level     rockchip_usb2phy_ls
+<4>[ 1478.469677]  90:          2          0          0          0     GICv2 185 Level     rockchip_usb2phy_bvalid
+<4>[ 1478.469684]  91:          0          0          0          0     GICv2 186 Level     rockchip_usb2phy_id
+<4>[ 1478.469691]  92:          0          0          0          0     GICv2 188 Level     rockchip_usb2phy_ls
+<4>[ 1478.469698]  93:          0          0          0          0  rockchip_gpio_irq   8 Level     left_input
+<4>[ 1478.469705]  94:          0          0          0          0  rockchip_gpio_irq   6 Level     right_input
+<4>[ 1478.469714]  95:       4212          0          0          0  rockchip_gpio_irq  13 Edge      Hynitron Touch Int
+<4>[ 1478.469723]  98:         11          0          0          0  rockchip_gpio_irq   0 Edge      husb320_int_gpio
+<4>[ 1478.469731]  99:         25          0          0          0     GICv2 181 Level     dwc3
+<4>[ 1478.469739] 100:          0          0          0          0  rockchip_gpio_irq   5 Edge      gsensor-irq
+<4>[ 1479.469869]            CPU0       CPU1       CPU2       CPU3       
+<4>[ 1479.469877]  11:     252464     237666     234976     244832     GICv2  30 Level     arch_timer
+<4>[ 1479.469884]  14:      86881      84435      78508      63255     GICv2  77 Level     rk_timer
+<4>[ 1479.469891]  19:          6          0          0          0     GICv2 150 Level     dmc
+<4>[ 1479.469898]  20:      37321          0          0          0     GICv2  44 Level     ff200000.i2c
+<4>[ 1479.469905]  23:          0          0          0          0     GICv2 151 Level     ff30a000.iommu, ff300000.npu
+<4>[ 1479.469912]  24:          0          0          0          0     GICv2 154 Level     ff340100.rkvdec
+<4>[ 1479.469918]  25:          0          0          0          0     GICv2 155 Level     ff340800.iommu
+<4>[ 1479.469924]  26:          0          0          0          0     GICv2 114 Level     rockchip-mipi-csi2-hw
+<4>[ 1479.469931]  27:          0          0          0          0     GICv2 115 Level     rockchip-mipi-csi2-hw
+<4>[ 1479.469937]  28:          0          0          0          0     GICv2 116 Level     rockchip-mipi-csi2-hw
+<4>[ 1479.469943]  29:          0          0          0          0     GICv2 117 Level     rockchip-mipi-csi2-hw
+<4>[ 1479.469949]  30:          0          0          0          0     GICv2 118 Level     rockchip-mipi-csi2-hw
+<4>[ 1479.469956]  31:          0          0          0          0     GICv2 119 Level     rockchip-mipi-csi2-hw
+<4>[ 1479.469962]  32:          0          0          0          0     GICv2  60 Level     rockchip-mipi-csi2-hw
+<4>[ 1479.469969]  33:          0          0          0          0     GICv2  61 Level     rockchip-mipi-csi2-hw
+<4>[ 1479.469975]  34:        124          0          0          0     GICv2 131 Level     rkcifhw
+<4>[ 1479.469982]  35:          0          0          0          0     GICv2 120 Level     rkisp_hw
+<4>[ 1479.469988]  36:         56          0          0          0     GICv2 121 Level     rkisp_hw
+<4>[ 1479.469994]  37:        120          0          0          0     GICv2 122 Level     rkisp_hw
+<4>[ 1479.470001]  38:      32942          0          0          0     GICv2 167 Level     ff407e00.iommu, ff400000.vop
+<4>[ 1479.470008]  39:          0          0          0          0     GICv2 158 Level     ff440f00.iommu, rga2
+<4>[ 1479.470014]  40:          0          0          0          0     GICv2 153 Level     ff450000.jpegd
+<4>[ 1479.470020]  41:          0          0          0          0     GICv2 152 Level     ff450480.iommu
+<4>[ 1479.470026]  42:        102          0          0          0     GICv2  63 Level     ttyS1
+<4>[ 1479.470033]  43:      25906          0          0          0     GICv2  72 Level     ff730000.saradc
+<4>[ 1479.470039]  44:          0          0          0          0     GICv2 110 Level     sai
+<4>[ 1479.470045]  45:     267421          0          0          0     GICv2  95 Level     mmc0
+<4>[ 1479.470052]  46:    1183837          0          0          0     GICv2  89 Level     dw-mci
+<4>[ 1479.470058]  48:        128          0          0          0     GICv2 143 Level     ff990000.dma-controller
+<4>[ 1479.470065]  49:          0          0          0          0     GICv2 142 Level     ff990000.dma-controller
+<4>[ 1479.470071]  51:      13287          0          0          0     GICv2  45 Level     ffa00000.i2c
+<4>[ 1479.470078]  52:       6056          0          0          0     GICv2  46 Level     ffa10000.i2c
+<4>[ 1479.470084]  53:        404          0          0          0     GICv2  49 Level     ffa40000.i2c
+<4>[ 1479.470090]  54:          0          0          0          0     GICv2 134 Edge      ffa60000.watchdog
+<4>[ 1479.470096]  55:          0          0          0          0     GICv2 157 Level     rockchip_thermal
+<4>[ 1479.470103]  57:          0          0          0          0     GICv2  32 Level     (null)
+<4>[ 1479.470109]  58:          0          0          0          0     GICv2  34 Level     (null)
+<4>[ 1479.470115]  59:          0          0          0          0     GICv2  36 Level     (null)
+<4>[ 1479.470121]  60:          0          0          0          0     GICv2  38 Level     (null)
+<4>[ 1479.470127]  61:          0          0          0          0     GICv2  40 Level     (null)
+<4>[ 1479.470134]  62:          0          0          0          0     GICv2 274 Edge      debug-signal
+<4>[ 1479.470140]  63:          0          0          0          0     GICv2  62 Level     debug
+<4>[ 1479.470146]  64:         29          0          0          0  rockchip_gpio_irq   3 Level     rk817
+<4>[ 1479.470152]  65:          0          0         13          0     rk817   0 Edge      rk805_pwrkey_fall
+<4>[ 1479.470159]  66:          0          0         13          0     rk817   1 Edge      rk805_pwrkey_rise
+<4>[ 1479.470166]  70:          0          0          0          0     rk817   5 Edge      RTC alarm
+<4>[ 1479.470173]  73:          0          0          2          0     rk817   8 Edge      rk817_plug_in
+<4>[ 1479.470179]  74:          0          0          1          0     rk817   9 Edge      rk817_plug_out
+<4>[ 1479.470189]  89:          0          0          0          0     GICv2 187 Level     rockchip_usb2phy_ls
+<4>[ 1479.470195]  90:          2          0          0          0     GICv2 185 Level     rockchip_usb2phy_bvalid
+<4>[ 1479.470202]  91:          0          0          0          0     GICv2 186 Level     rockchip_usb2phy_id
+<4>[ 1479.470208]  92:          0          0          0          0     GICv2 188 Level     rockchip_usb2phy_ls
+<4>[ 1479.470214]  93:          0          0          0          0  rockchip_gpio_irq   8 Level     left_input
+<4>[ 1479.470221]  94:          0          0          0          0  rockchip_gpio_irq   6 Level     right_input
+<4>[ 1479.470227]  95:       4212          0          0          0  rockchip_gpio_irq  13 Edge      Hynitron Touch Int
+<4>[ 1479.470234]  98:         11          0          0          0  rockchip_gpio_irq   0 Edge      husb320_int_gpio
+<4>[ 1479.470241]  99:         25          0          0          0     GICv2 181 Level     dwc3
+<4>[ 1479.470247] 100:          0          0          0          0  rockchip_gpio_irq   5 Edge      gsensor-irq
+<4>[ 1479.470250] PMU:
+<4>[ 1479.470252] pwr       0x0210: 000000dd 00000000 00000000 00000000
+<4>[ 1479.470262] status    0x0230: 000000dd 00000000 00000000 00000000
+<4>[ 1479.470271] req       0x0110: 00000170 00000000 00000000 00000000
+<4>[ 1479.470279] idle      0x0128: 000001f2 00000000 00005fff 00000000
+<4>[ 1479.470287] ack       0x0120: 000001f2 00000000 000001f2 00000000
+<4>[ 1479.470295] clkungate 0x0140: 00000000 00000000 00000000 00000000
+<4>[ 1479.470302] mem_sd    0x0300: 0000ffff 0000ff00 00000000 00000000
+<4>[ 1479.470316] rockchip-thermal ffa70000.tsadc: channal 0: temperature(46 C)
+<4>[ 1479.470318] THERMAL REGS:
+<4>[ 1479.470331] 00000000: 00000100 00000003 00000007 00000001 00000000 00000001 00000000 00000001
+<4>[ 1479.470344] 00000020: 00000000 00000000 00000000 00000620 00000000 00000000 00000000 00000000
+<4>[ 1479.470356] 00000040: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+<4>[ 1479.470369] 00000060: 00000000 00000000 00000000 0000064f 00000000 00000000 00000000 00000000
+<4>[ 1479.470374] 00000080: 00000000 00000000
+<0>[ 1479.470377] Kernel Offset: disabled
+<0>[ 1479.470380] CPU features: 0x000,00000002,20002004
+<0>[ 1479.470382] Memory Limit: none
+<6>[ 1479.470397] cpu cpu0: cur_freq: 1416000000 Hz, volt: 1000000 uV
+<6>[ 1479.470402] rockchip-dmc dmc: cur_freq: 1272000000 Hz, volt: 875000 uV

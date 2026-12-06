@@ -1,0 +1,244 @@
+DRM ok 480x960 mode=480x960 pitch=1920
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+input touch=10(hyn_ts) pwr=8 home=9 x=0..480 y=0..960 swap=0
+camera ready 640x480 -> canvas 960x480 rot=270 imgrot=0
+TAP panel=282,89 logical=870,282 btn=3 mode=0
+conf rot=270 imgrot=90
+imgrot -> 90
+TAP panel=270,91 logical=868,270 btn=3 mode=0
+conf rot=270 imgrot=180
+imgrot -> 180
+preview fps=30.9
+preview fps=30.0
+preview fps=30.0
+HOME single
+PHOTO begin
+VCM /dev/v4l-subdev8 (m01_b_dw9714 2-000c
+)AF begin 640x480
+AF coarse f=0 s=21.9
+AF coarse f=16 s=1412.9
+AF coarse f=32 s=1492.4
+AF coarse f=48 s=1386.4
+AF coarse f=64 s=1310.6
+AF fine f=24 s=373.0
+AF fine f=28 s=592.5
+AF fine f=32 s=1398.1
+AF fine f=36 s=1067.6
+AF fine f=40 s=482.2
+AF best=32 sharp=1492.4
+S_FMT 2592x1944 stride=2592 size=7558272 planes=1
+PHOTO 5MP got=1 2592x1944
+PHOTO /userdisk/photos/IMG_20261205_170725_799.jpg 2592x1944 write=1 632ms
+SENSOR /dev/v4l-subdev7 (m01_b_gc05a2 2-0037
+)PHOTO sensor exp=1836 again=1830 dgain=-1 focus=32
+RAW S_FMT busy, retry 1
+RAW fmt 2592x1944 stride=3328 size=6469632 fourcc=BA10
+RAW free=12788.6MB need=23.8MB
+RAW frame 1 idx=0 len=6496256 used=6469632
+RAW frame 2 idx=1 len=6496256 used=6469632
+RAW frame 3 idx=0 len=6496256 used=6469632
+RAW frame 4 idx=1 len=6496256 used=6469632
+RAW frame 5 idx=0 len=6496256 used=6469632
+RAW pack rt=1 lag1=0.651 lag2=0.996 ok=1
+RAW saved /userdisk/photos/IMG_20261205_170725_799.raw 6469632 bytes
+DNG gray R/G/B=151.0/187.6/121.0 neutral=0.8047,1,0.6451
+DNG ok /userdisk/photos/IMG_20261205_170725_799.dng 2592x1944 bytes=10126506 preview=1
+RAW dng=0 327ms
+RAW json /userdisk/photos/IMG_20261205_170725_799.json
+PHOTO raw=0 996ms
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+preview fps=1.3
+perf WARN 17:07:28 fps=1.1 poll=3.7 dq=0.0 blit=6.3 enc=0.0 pres=6.1 slow=0
+TAP panel=220,120 logical=839,220 btn=2 mode=0
+photo decode /userdisk/photos/IMG_20261205_170725_799.jpg got=921600/921600
+TAP panel=352,185 logical=774,352 btn=4 mode=1
+TAP panel=366,177 logical=782,366 btn=-1 mode=1
+TAP panel=354,177 logical=782,354 btn=4 mode=1
+delete /userdisk/photos/IMG_20261205_170725_799.jpg
+delete /userdisk/photos/IMG_20261205_170725_799.dng
+delete /userdisk/photos/IMG_20261205_170725_799.raw
+delete /userdisk/photos/IMG_20261205_170725_799.json
+video play /userdisk/videos/VID_20261205_170124_824.mp4
+TAP panel=364,182 logical=777,364 btn=-1 mode=1
+TAP panel=365,173 logical=786,365 btn=-1 mode=1
+TAP panel=354,177 logical=782,354 btn=4 mode=1
+TAP panel=340,136 logical=823,340 btn=4 mode=1
+delete /userdisk/videos/VID_20261205_170124_824.mp4
+video play /userdisk/videos/VID_20261205_170059_371.mp4
+TAP panel=344,143 logical=816,344 btn=4 mode=1
+TAP panel=338,134 logical=825,338 btn=4 mode=1
+delete /userdisk/videos/VID_20261205_170059_371.mp4
+video play /userdisk/videos/VID_20261205_165849_296.mp4
+TAP panel=338,133 logical=826,338 btn=4 mode=1
+TAP panel=351,128 logical=831,351 btn=4 mode=1
+delete /userdisk/videos/VID_20261205_165849_296.mp4
+video play /userdisk/videos/VID_20261205_164126_479.mp4
+TAP panel=361,136 logical=823,361 btn=4 mode=1
+TAP panel=363,135 logical=824,363 btn=4 mode=1
+delete /userdisk/videos/VID_20261205_164126_479.mp4
+video play /userdisk/videos/VID_20261205_164101_402.mp4
+TAP panel=351,135 logical=824,351 btn=4 mode=1
+TAP panel=359,123 logical=836,359 btn=4 mode=1
+delete /userdisk/videos/VID_20261205_164101_402.mp4
+video play /userdisk/videos/test30.mp4
+TAP panel=352,124 logical=835,352 btn=4 mode=1
+TAP panel=352,160 logical=799,352 btn=4 mode=1
+TAP panel=342,154 logical=805,342 btn=4 mode=1
+delete /userdisk/videos/test30.mp4
+video play /userdisk/videos/BV1DKkkz4EHN_16.mp4
+TAP panel=339,168 logical=791,339 btn=4 mode=1
+TAP panel=360,173 logical=786,360 btn=4 mode=1
+delete /userdisk/videos/BV1DKkkz4EHN_16.mp4
+video play /userdisk/videos/BV1DKkkz4EHN_64.mp4
+TAP panel=348,169 logical=790,348 btn=4 mode=1
+TAP panel=357,148 logical=811,357 btn=4 mode=1
+delete /userdisk/videos/BV1DKkkz4EHN_64.mp4
+photo decode /userdisk/photos/IMG_20261204_142737_438.jpg got=921600/921600
+TAP panel=363,172 logical=787,363 btn=4 mode=1
+TAP panel=348,139 logical=820,348 btn=4 mode=1
+delete /userdisk/photos/IMG_20261204_142737_438.jpg
+delete /userdisk/photos/IMG_20261204_142737_438.dng
+delete /userdisk/photos/IMG_20261204_142737_438.raw
+delete /userdisk/photos/IMG_20261204_142737_438.json
+photo decode /userdisk/photos/IMG_20261204_132610_034.jpg got=921600/921600
+TAP panel=162,111 logical=848,162 btn=1 mode=1
+video play /userdisk/videos/VID_20261203_213101_322.mp4
+TAP panel=211,113 logical=846,211 btn=2 mode=1
+photo decode /userdisk/photos/IMG_20261204_132610_034.jpg got=921600/921600
+TAP panel=235,119 logical=840,235 btn=2 mode=1
+photo decode /userdisk/photos/IMG_20261122_184400.jpg got=921600/921600
+TAP panel=234,116 logical=843,234 btn=2 mode=1
+photo decode /userdisk/photos/IMG_20261122_184520.jpg got=921600/921600
+TAP panel=172,100 logical=859,172 btn=-1 mode=1
+TAP panel=160,102 logical=857,160 btn=1 mode=1
+photo decode /userdisk/photos/IMG_20261122_184400.jpg got=921600/921600
+TAP panel=177,136 logical=823,177 btn=-1 mode=1
+TAP panel=156,137 logical=822,156 btn=1 mode=1
+photo decode /userdisk/photos/IMG_20261204_132610_034.jpg got=921600/921600
+HOME single
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+perf WARN 17:08:00 fps=0.9 poll=3.9 dq=0.0 blit=6.3 enc=0.0 pres=6.2 slow=0
+preview fps=8.6
+HOME single
+PHOTO begin
+AF begin 640x480
+AF coarse f=0 s=1076.9
+AF coarse f=16 s=55.3
+AF coarse f=32 s=1346.4
+AF coarse f=48 s=1146.6
+AF coarse f=64 s=961.2
+AF fine f=24 s=34.5
+AF fine f=28 s=17.2
+AF fine f=32 s=22.0
+AF fine f=36 s=27.7
+AF fine f=40 s=28.2
+AF best=32 sharp=1346.4
+S_FMT 2592x1944 stride=2592 size=7558272 planes=1
+PHOTO 5MP got=1 2592x1944
+PHOTO /userdisk/photos/IMG_20261205_170805_471.jpg 2592x1944 write=1 626ms
+PHOTO sensor exp=1836 again=1418 dgain=-1 focus=32
+RAW S_FMT busy, retry 1
+RAW fmt 2592x1944 stride=3328 size=6469632 fourcc=BA10
+RAW free=12883.4MB need=23.8MB
+RAW frame 1 idx=0 len=6496256 used=6469632
+RAW frame 2 idx=1 len=6496256 used=6469632
+RAW frame 3 idx=0 len=6496256 used=6469632
+RAW frame 4 idx=1 len=6496256 used=6469632
+RAW frame 5 idx=0 len=6496256 used=6469632
+RAW pack rt=1 lag1=0.024 lag2=0.941 ok=1
+RAW saved /userdisk/photos/IMG_20261205_170805_471.raw 6469632 bytes
+DNG gray R/G/B=144.4/176.7/114.3 neutral=0.8171,1,0.6468
+DNG ok /userdisk/photos/IMG_20261205_170805_471.dng 2592x1944 bytes=10106263 preview=1
+RAW dng=0 336ms
+RAW json /userdisk/photos/IMG_20261205_170805_471.json
+PHOTO raw=0 960ms
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+preview fps=8.3
+perf WARN 17:08:07 fps=3.4 poll=4.3 dq=0.0 blit=6.4 enc=0.0 pres=6.2 slow=0
+HOME double
+REC encoder MPP avc 640x480 30 fps 2500000 bps
+REC start /userdisk/videos/VID_20261205_170809_193.h264 640x480
+HOME single
+preview fps=30.5
+HOME double
+REC cadence median=33.4ms n=116
+REC frames=119 drops=0 werr=0
+REC stop 4.0s frames=119 fps=30 bytes=1185911 -> /userdisk/videos/VID_20261205_170809_193.h264
+MP4 ok /userdisk/videos/VID_20261205_170809_193.mp4 1187995 bytes
+HOME single
+PHOTO begin
+AF begin 640x480
+AF coarse f=0 s=13.5
+AF coarse f=16 s=8.8
+AF coarse f=32 s=14.1
+AF coarse f=48 s=14.5
+AF coarse f=64 s=12.9
+AF fine f=40 s=26.5
+AF fine f=44 s=42.1
+AF fine f=48 s=41.7
+AF fine f=52 s=33.6
+AF fine f=56 s=19.7
+AF best=44 sharp=42.1
+S_FMT 2592x1944 stride=2592 size=7558272 planes=1
+PHOTO 5MP got=1 2592x1944
+PHOTO /userdisk/photos/IMG_20261205_170815_907.jpg 2592x1944 write=1 573ms
+PHOTO sensor exp=1836 again=1280 dgain=-1 focus=44
+RAW S_FMT busy, retry 1
+RAW fmt 2592x1944 stride=3328 size=6469632 fourcc=BA10
+RAW free=12865.5MB need=23.8MB
+RAW frame 1 idx=0 len=6496256 used=6469632
+RAW frame 2 idx=1 len=6496256 used=6469632
+RAW frame 3 idx=0 len=6496256 used=6469632
+RAW frame 4 idx=1 len=6496256 used=6469632
+RAW frame 5 idx=0 len=6496256 used=6469632
+RAW pack rt=1 lag1=-0.587 lag2=0.987 ok=1
+RAW saved /userdisk/photos/IMG_20261205_170815_907.raw 6469632 bytes
+DNG gray R/G/B=164.0/197.8/121.3 neutral=0.8290,1,0.6131
+DNG ok /userdisk/photos/IMG_20261205_170815_907.dng 2592x1944 bytes=10099033 preview=1
+RAW dng=0 334ms
+RAW json /userdisk/photos/IMG_20261205_170815_907.json
+PHOTO raw=0 981ms
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+preview fps=12.0
+perf WARN 17:08:18 fps=5.1 poll=6.0 dq=0.0 blit=6.6 enc=1.8 pres=8.0 slow=0
+TAP panel=205,95 logical=864,205 btn=2 mode=0
+photo decode /userdisk/photos/IMG_20261205_170815_907.jpg got=921600/921600
+TAP panel=368,128 logical=831,368 btn=-1 mode=1
+TAP panel=367,127 logical=832,367 btn=-1 mode=1
+TAP panel=157,98 logical=861,157 btn=1 mode=1
+video play /userdisk/videos/VID_20261205_170809_193.mp4
+TAP panel=216,101 logical=858,216 btn=2 mode=1
+photo decode /userdisk/photos/IMG_20261205_170815_907.jpg got=921600/921600
+TAP panel=365,153 logical=806,365 btn=-1 mode=1
+TAP panel=356,141 logical=818,356 btn=4 mode=1
+TAP panel=363,143 logical=816,363 btn=4 mode=1
+delete /userdisk/photos/IMG_20261205_170815_907.jpg
+delete /userdisk/photos/IMG_20261205_170815_907.dng
+delete /userdisk/photos/IMG_20261205_170815_907.raw
+delete /userdisk/photos/IMG_20261205_170815_907.json
+video play /userdisk/videos/VID_20261205_170809_193.mp4
+TAP panel=360,139 logical=820,360 btn=4 mode=1
+TAP panel=336,138 logical=821,336 btn=4 mode=1
+TAP panel=324,136 logical=823,324 btn=4 mode=1
+delete /userdisk/videos/VID_20261205_170809_193.mp4
+photo decode /userdisk/photos/IMG_20261205_170805_471.jpg got=921600/921600
+TAP panel=363,136 logical=823,363 btn=4 mode=1
+TAP panel=362,134 logical=825,362 btn=4 mode=1
+delete /userdisk/photos/IMG_20261205_170805_471.jpg
+delete /userdisk/photos/IMG_20261205_170805_471.dng
+delete /userdisk/photos/IMG_20261205_170805_471.raw
+delete /userdisk/photos/IMG_20261205_170805_471.json
+photo decode /userdisk/photos/IMG_20261204_132610_034.jpg got=921600/921600
+HOME single
+video29 driver=rkisp_v8 card=rkisp_mainpath
+S_FMT 640x480 stride=640 size=460800 planes=1
+perf WARN 17:08:33 fps=0.1 poll=0.0 dq=0.0 blit=6.3 enc=0.0 pres=10.8 slow=0
+preview fps=27.9
+KEY exit code=116
+keepdisplay child=1289 sec=8
+camera exit

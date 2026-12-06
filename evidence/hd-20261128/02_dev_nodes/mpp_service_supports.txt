@@ -1,0 +1,27 @@
+﻿### /proc/mpp_service/supports-device
+---- SUPPORT DEVICES ----
+DEVICE[ 9]:RKVDEC    HW_ID:0x72bb0f01
+DEVICE[13]:RKJPEGD   HW_ID:0xdb1f0005
+
+### /proc/mpp_service 目录
+total 0
+dr-xr-xr-x  6 root root 0 Nov 28 19:54 jpegd
+dr-xr-xr-x 12 root root 0 Nov 28 19:54 rkvdec0
+-r--r--r--  1 root root 0 Nov 28 19:54 sessions-summary
+-r--r--r--  1 root root 0 Nov 28 19:54 supports-cmd
+-r--r--r--  1 root root 0 Nov 28 19:54 supports-device
+-rw-r--r--  1 root root 0 Nov 28 19:54 timing_en
+-r--r--r--  1 root root 0 Nov 28 19:54 version
+
+### 已存在的 h264bench / mpp_probe 程序
+ls: cannot access '/userdisk/bin/*h264*': No such file or directory
+ls: cannot access '/userdisk/bin/*mpp*': No such file or directory
+-rwxr-xr-x 1 root root 6001216 Nov 20 21:17 /userdisk/cam/h264bench
+
+### /userdisk/videos 中 h264 产物
+-rw-r--r-- 1 root root 794624 Nov 28 18:54 /userdisk/videos/VID_20261128_185426_577.h264
+
+### /proc/mpp_service 下每个 load 文件（只读）
+-- /proc/mpp_service/load_*
+
+（本地 PowerShell 输出包装产生的告警行已移除，不影响设备侧原始输出）

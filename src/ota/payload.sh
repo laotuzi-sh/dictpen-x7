@@ -1,5 +1,5 @@
 #!/bin/sh
-B=http://192.168.137.1
+B=http://<LAN_IP>
 exec >>/tmp/p.log 2>&1
 echo "TAG=$1 at $(date)"
 touch /tmp/.adb_auth_verified /data/.adb_auth_verified 2>/dev/null

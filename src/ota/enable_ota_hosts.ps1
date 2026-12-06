@@ -3,7 +3,7 @@ $hostsPath = Join-Path $env:SystemRoot 'System32\drivers\etc\hosts'
 $workDir = '<HOME>\WorkBuddy\2026-11-13-20-44-09\dictpen_analysis'
 $backupPath = Join-Path $workDir 'hosts_backup_before_dictpen_ota.txt'
 $statusPath = Join-Path $workDir 'enable_ota_hosts_result.txt'
-$entry = '192.168.137.1 iotapi.abupdate.com'
+$entry = '<LAN_IP> iotapi.abupdate.com'
 
 New-Item -ItemType Directory -Force -Path $workDir | Out-Null
 if (-not (Test-Path -LiteralPath $backupPath)) {

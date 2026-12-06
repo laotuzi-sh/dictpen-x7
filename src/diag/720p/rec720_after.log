@@ -1,0 +1,19 @@
+=== rec720_after start Sun Dec  6 09:01:52 CST 2026
+cf_guards=396
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 1590)
+crc_before=8
+v4l2 /dev/video29 1280x720 fmt=NV12 stride=1280 sizeimage=1382400
+EXPBUF: Invalid argument
+vidrec rc=1
+crc_after=8
+ls: cannot access '/userdisk/vidrec/rec720_after.h264': No such file or directory
+--- YAVG sample
+/userdisk/vidrec/rec720_after.h264: No such file or directory
+/userdisk/vidrec/rec720_after.h264: No such file or directory
+--- restore 2592
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 645)
+  775 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+  776 root      0:00 /usr/bin/rkaiq_3A_server
+  777 root      0:00 logger -t rkaiq_3A
+  858 root      0:00 /usr/bin/CaptureFrame
+=== rec720_after done Sun Dec  6 09:02:01 CST 2026

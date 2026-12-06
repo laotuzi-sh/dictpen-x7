@@ -1,0 +1,2294 @@
+camwatch box=400,0-480,80 hold=1500ms
+2026-11-21 11:35:01 camwatch start box=400,0-480,80 hold=1500
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 11:45:03 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 11:45:14 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 11:45:36 power code=116 val=1
+2026-11-21 11:45:37 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 11:45:52 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 11:46:10 power code=116 val=1
+2026-11-21 11:46:10 power code=116 val=0
+2026-11-21 11:46:11 power code=116 val=1
+2026-11-21 11:46:11 trigger camera (power x2)
+2026-11-21 11:46:11 power code=116 val=0
+2026-11-21 11:46:12 power code=116 val=1
+2026-11-21 11:46:12 power code=116 val=0
+2026-11-21 11:46:13 power code=116 val=1
+2026-11-21 11:46:14 power code=116 val=0
+2026-11-21 11:46:14 power code=116 val=1
+2026-11-21 11:46:15 power code=116 val=0
+2026-11-21 11:46:15 power code=116 val=1
+2026-11-21 11:46:15 power code=116 val=0
+2026-11-21 11:46:15 power code=116 val=1
+2026-11-21 11:46:15 power code=116 val=0
+2026-11-21 11:46:16 adckey code=102 val=1
+2026-11-21 11:46:16 adckey code=102 val=0
+2026-11-21 11:46:17 adckey code=102 val=1
+2026-11-21 11:46:17 adckey code=102 val=0
+2026-11-21 11:46:17 adckey code=102 val=1
+2026-11-21 11:46:17 trigger ignored (home x2): camera already running
+2026-11-21 11:46:17 adckey code=102 val=0
+2026-11-21 11:46:18 power code=116 val=1
+2026-11-21 11:46:18 power code=116 val=0
+2026-11-21 11:46:18 power code=116 val=1
+2026-11-21 11:46:18 trigger ignored (power x2): camera already running
+2026-11-21 11:46:18 power code=116 val=0
+2026-11-21 11:46:51 power code=116 val=1
+2026-11-21 11:46:51 power code=116 val=0
+2026-11-21 11:46:52 adckey code=102 val=1
+2026-11-21 11:46:52 adckey code=102 val=0
+2026-11-21 11:46:52 power code=116 val=1
+2026-11-21 11:46:53 power code=116 val=0
+2026-11-21 11:46:59 power code=116 val=1
+2026-11-21 11:46:59 power code=116 val=0
+2026-11-21 11:47:00 power code=116 val=1
+2026-11-21 11:47:00 power code=116 val=0
+2026-11-21 11:47:00 power code=116 val=1
+2026-11-21 11:47:00 trigger ignored (power x2): camera already running
+2026-11-21 11:47:00 power code=116 val=0
+2026-11-21 11:47:13 power code=116 val=1
+2026-11-21 11:47:14 power code=116 val=0
+2026-11-21 11:47:14 power code=116 val=1
+2026-11-21 11:47:14 trigger ignored (power x2): camera already running
+2026-11-21 11:47:14 power code=116 val=0
+2026-11-21 11:47:14 power code=116 val=1
+2026-11-21 11:47:14 power code=116 val=0
+2026-11-21 11:47:14 adckey code=102 val=1
+2026-11-21 11:47:15 adckey code=102 val=0
+2026-11-21 11:47:15 adckey code=102 val=1
+2026-11-21 11:47:15 trigger ignored (home x2): camera already running
+2026-11-21 11:47:15 adckey code=102 val=0
+2026-11-21 11:47:15 adckey code=102 val=1
+2026-11-21 11:47:15 adckey code=102 val=0
+2026-11-21 11:47:51 power code=116 val=1
+2026-11-21 11:47:51 power code=116 val=0
+2026-11-21 11:47:54 adckey code=102 val=1
+2026-11-21 11:47:54 adckey code=102 val=0
+2026-11-21 11:48:28 power code=116 val=1
+2026-11-21 11:48:28 power code=116 val=0
+2026-11-21 11:48:29 power code=116 val=1
+2026-11-21 11:48:29 power code=116 val=0
+2026-11-21 11:48:29 power code=116 val=1
+2026-11-21 11:48:29 trigger camera (power x2)
+2026-11-21 11:48:29 power code=116 val=0
+2026-11-21 11:48:30 power code=116 val=1
+2026-11-21 11:48:30 power code=116 val=0
+2026-11-21 11:48:32 power code=116 val=1
+2026-11-21 11:48:32 power code=116 val=0
+2026-11-21 11:48:32 power code=116 val=1
+2026-11-21 11:48:32 power code=116 val=0
+2026-11-21 11:48:35 adckey code=102 val=1
+2026-11-21 11:48:35 adckey code=102 val=0
+2026-11-21 11:49:09 power code=116 val=1
+2026-11-21 11:49:09 power code=116 val=0
+2026-11-21 11:49:11 adckey code=102 val=1
+2026-11-21 11:49:11 adckey code=102 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 11:51:10 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 11:52:37 power code=116 val=1
+2026-11-21 11:52:37 power code=116 val=0
+2026-11-21 11:52:38 power code=116 val=1
+2026-11-21 11:52:38 power code=116 val=0
+2026-11-21 11:52:38 power code=116 val=1
+2026-11-21 11:52:38 trigger camera (power x2)
+2026-11-21 11:52:38 power code=116 val=0
+2026-11-21 11:52:39 power code=116 val=1
+2026-11-21 11:52:40 power code=116 val=0
+2026-11-21 11:52:43 power code=116 val=1
+2026-11-21 11:52:44 power code=116 val=0
+2026-11-21 11:52:45 power code=116 val=1
+2026-11-21 11:52:46 power code=116 val=0
+2026-11-21 11:52:46 power code=116 val=1
+2026-11-21 11:52:47 power code=116 val=0
+2026-11-21 11:52:47 power code=116 val=1
+2026-11-21 11:52:47 power code=116 val=0
+2026-11-21 11:52:47 power code=116 val=1
+2026-11-21 11:52:47 trigger camera (power x2)
+2026-11-21 11:52:48 power code=116 val=0
+2026-11-21 11:52:51 power code=116 val=1
+2026-11-21 11:52:51 power code=116 val=0
+2026-11-21 11:52:54 power code=116 val=1
+2026-11-21 11:52:54 power code=116 val=0
+2026-11-21 11:52:54 power code=116 val=1
+2026-11-21 11:52:54 trigger camera (power x2)
+2026-11-21 11:52:54 power code=116 val=0
+2026-11-21 11:55:05 power code=116 val=1
+2026-11-21 11:55:06 power code=116 val=0
+2026-11-21 11:55:09 power code=116 val=1
+2026-11-21 11:55:10 power code=116 val=0
+2026-11-21 11:55:10 power code=116 val=1
+2026-11-21 11:55:10 trigger camera (power x2)
+2026-11-21 11:55:10 power code=116 val=0
+2026-11-21 11:55:21 power code=116 val=1
+2026-11-21 11:55:21 power code=116 val=0
+2026-11-21 11:55:24 power code=116 val=1
+2026-11-21 11:55:24 power code=116 val=0
+2026-11-21 11:55:24 power code=116 val=1
+2026-11-21 11:55:24 trigger camera (power x2)
+2026-11-21 11:55:24 power code=116 val=0
+2026-11-21 11:55:27 power code=116 val=1
+2026-11-21 11:55:27 power code=116 val=0
+2026-11-21 11:55:53 power code=116 val=1
+2026-11-21 11:55:53 power code=116 val=0
+2026-11-21 11:55:54 power code=116 val=1
+2026-11-21 11:55:54 power code=116 val=0
+2026-11-21 11:58:18 power code=116 val=1
+2026-11-21 11:58:18 power code=116 val=0
+2026-11-21 11:58:19 power code=116 val=1
+2026-11-21 11:58:22 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 19:31:28 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 19:37:51 power code=116 val=1
+2026-11-21 19:37:51 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 19:46:43 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 20:01:51 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 20:04:43 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 20:16:37 power code=116 val=1
+2026-11-21 20:16:37 power code=116 val=0
+2026-11-21 20:16:38 adckey code=102 val=1
+2026-11-21 20:16:38 adckey code=102 val=0
+2026-11-21 20:16:38 adckey code=102 val=1
+2026-11-21 20:16:38 trigger camera (home x2)
+2026-11-21 20:16:39 adckey code=102 val=0
+2026-11-21 20:16:55 power code=116 val=1
+2026-11-21 20:16:55 power code=116 val=0
+2026-11-21 20:25:37 power code=116 val=1
+2026-11-21 20:25:37 power code=116 val=0
+2026-11-21 20:25:37 power code=116 val=1
+2026-11-21 20:25:37 trigger camera (power x2)
+2026-11-21 20:25:37 power code=116 val=0
+2026-11-21 20:25:46 power code=116 val=1
+2026-11-21 20:25:46 power code=116 val=0
+2026-11-21 20:32:12 power code=116 val=1
+2026-11-21 20:32:12 power code=116 val=0
+2026-11-21 20:32:40 power code=116 val=1
+2026-11-21 20:32:40 power code=116 val=0
+2026-11-21 20:32:40 power code=116 val=1
+2026-11-21 20:32:40 trigger camera (power x2)
+2026-11-21 20:32:40 power code=116 val=0
+2026-11-21 20:32:48 power code=116 val=1
+2026-11-21 20:32:48 power code=116 val=0
+2026-11-21 20:32:48 power code=116 val=1
+2026-11-21 20:32:48 trigger camera (power x2)
+2026-11-21 20:32:48 power code=116 val=0
+2026-11-21 20:32:51 power code=116 val=1
+2026-11-21 20:32:51 power code=116 val=0
+2026-11-21 20:37:05 power code=116 val=1
+2026-11-21 20:37:05 power code=116 val=0
+2026-11-21 20:37:18 power code=116 val=1
+2026-11-21 20:37:21 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 20:37:52 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 20:46:02 power code=116 val=1
+2026-11-21 20:46:03 power code=116 val=0
+2026-11-21 20:46:03 power code=116 val=1
+2026-11-21 20:46:03 power code=116 val=0
+2026-11-21 20:46:04 power code=116 val=1
+2026-11-21 20:46:05 power code=116 val=0
+2026-11-21 20:46:07 power code=116 val=1
+2026-11-21 20:46:10 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 20:51:26 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 20:59:06 power code=116 val=1
+2026-11-21 20:59:06 power code=116 val=0
+2026-11-21 20:59:49 power code=116 val=1
+2026-11-21 20:59:49 power code=116 val=0
+2026-11-21 20:59:49 power code=116 val=1
+2026-11-21 20:59:49 trigger camera (power x2)
+2026-11-21 20:59:49 power code=116 val=0
+2026-11-21 20:59:59 power code=116 val=1
+2026-11-21 21:00:00 power code=116 val=0
+2026-11-21 21:00:09 power code=116 val=1
+2026-11-21 21:00:09 power code=116 val=0
+2026-11-21 21:00:11 power code=116 val=1
+2026-11-21 21:00:11 power code=116 val=0
+2026-11-21 21:00:14 power code=116 val=1
+2026-11-21 21:00:14 power code=116 val=0
+2026-11-21 21:01:07 power code=116 val=1
+2026-11-21 21:01:07 power code=116 val=0
+2026-11-21 21:01:10 power code=116 val=1
+2026-11-21 21:01:10 power code=116 val=0
+2026-11-21 21:03:06 power code=116 val=1
+2026-11-21 21:03:07 power code=116 val=0
+2026-11-21 21:03:08 power code=116 val=1
+2026-11-21 21:03:08 power code=116 val=0
+2026-11-21 21:03:08 power code=116 val=1
+2026-11-21 21:03:08 trigger camera (power x2)
+2026-11-21 21:03:08 power code=116 val=0
+2026-11-21 21:03:13 power code=116 val=1
+2026-11-21 21:03:14 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 21:10:15 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 21:10:24 adckey code=102 val=1
+2026-11-21 21:10:24 adckey code=102 val=0
+2026-11-21 21:14:19 power code=116 val=1
+2026-11-21 21:14:19 power code=116 val=0
+2026-11-21 21:14:19 power code=116 val=1
+2026-11-21 21:14:19 trigger camera (power x2)
+2026-11-21 21:14:19 power code=116 val=0
+2026-11-21 21:14:31 power code=116 val=1
+2026-11-21 21:14:31 power code=116 val=0
+2026-11-21 21:15:03 power code=116 val=1
+2026-11-21 21:15:04 power code=116 val=0
+2026-11-21 21:15:05 power code=116 val=1
+2026-11-21 21:15:05 power code=116 val=0
+2026-11-21 21:15:06 power code=116 val=1
+2026-11-21 21:15:06 power code=116 val=0
+2026-11-21 21:15:08 power code=116 val=1
+2026-11-21 21:15:08 power code=116 val=0
+2026-11-21 21:15:08 power code=116 val=1
+2026-11-21 21:15:08 trigger camera (power x2)
+2026-11-21 21:15:08 power code=116 val=0
+2026-11-21 21:15:30 power code=116 val=1
+2026-11-21 21:15:30 power code=116 val=0
+2026-11-21 21:16:05 power code=116 val=1
+2026-11-21 21:16:05 power code=116 val=0
+2026-11-21 21:16:09 power code=116 val=1
+2026-11-21 21:16:09 power code=116 val=0
+2026-11-21 21:16:10 power code=116 val=1
+2026-11-21 21:16:10 power code=116 val=0
+2026-11-21 21:16:11 power code=116 val=1
+2026-11-21 21:16:11 trigger camera (power x2)
+2026-11-21 21:16:11 power code=116 val=0
+2026-11-21 21:16:11 power code=116 val=1
+2026-11-21 21:16:11 power code=116 val=0
+2026-11-21 21:16:44 power code=116 val=1
+2026-11-21 21:16:44 power code=116 val=0
+2026-11-21 21:16:49 power code=116 val=1
+2026-11-21 21:16:49 power code=116 val=0
+2026-11-21 21:20:41 power code=116 val=1
+2026-11-21 21:20:42 power code=116 val=0
+2026-11-21 21:20:56 power code=116 val=1
+2026-11-21 21:20:56 power code=116 val=0
+2026-11-21 21:27:07 power code=116 val=1
+2026-11-21 21:27:07 power code=116 val=0
+2026-11-21 21:27:07 power code=116 val=1
+2026-11-21 21:27:07 trigger camera (power x2)
+2026-11-21 21:27:11 power code=116 val=0
+2026-11-21 21:27:13 power code=116 val=1
+2026-11-21 21:27:14 power code=116 val=0
+2026-11-21 21:27:17 power code=116 val=1
+2026-11-21 21:27:21 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-21 21:27:48 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-21 21:27:49 adckey code=102 val=1
+2026-11-21 21:27:50 adckey code=102 val=0
+2026-11-21 21:27:50 power code=116 val=1
+2026-11-21 21:27:54 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-22 10:58:59 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-22 11:23:57 power code=116 val=1
+2026-11-22 11:23:57 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-22 11:25:35 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-22 11:26:50 power code=116 val=1
+2026-11-22 11:26:50 power code=116 val=0
+2026-11-22 11:29:00 power code=116 val=1
+2026-11-22 11:29:00 power code=116 val=0
+2026-11-22 11:29:02 power code=116 val=1
+2026-11-22 11:29:02 power code=116 val=0
+2026-11-22 11:29:02 power code=116 val=1
+2026-11-22 11:29:02 trigger camera (power x2)
+2026-11-22 11:29:02 power code=116 val=0
+2026-11-22 11:29:08 power code=116 val=1
+2026-11-22 11:29:08 power code=116 val=0
+2026-11-22 11:30:20 power code=116 val=1
+2026-11-22 11:30:20 power code=116 val=0
+2026-11-22 11:30:23 power code=116 val=1
+2026-11-22 11:30:23 power code=116 val=0
+2026-11-22 11:30:23 power code=116 val=1
+2026-11-22 11:30:23 trigger camera (power x2)
+2026-11-22 11:30:23 power code=116 val=0
+2026-11-22 11:30:26 power code=116 val=1
+2026-11-22 11:30:26 power code=116 val=0
+2026-11-22 11:30:26 power code=116 val=1
+2026-11-22 11:30:26 power code=116 val=0
+2026-11-22 11:30:27 power code=116 val=1
+2026-11-22 11:30:27 power code=116 val=0
+2026-11-22 11:30:28 power code=116 val=1
+2026-11-22 11:30:28 trigger camera (power x2)
+2026-11-22 11:30:28 power code=116 val=0
+2026-11-22 11:30:28 power code=116 val=1
+2026-11-22 11:30:28 power code=116 val=0
+2026-11-22 11:31:01 power code=116 val=1
+2026-11-22 11:31:01 power code=116 val=0
+2026-11-22 11:31:06 power code=116 val=1
+2026-11-22 11:31:07 power code=116 val=0
+2026-11-22 11:31:09 power code=116 val=1
+2026-11-22 11:31:10 power code=116 val=0
+2026-11-22 11:31:11 power code=116 val=1
+2026-11-22 11:31:11 power code=116 val=0
+2026-11-22 11:31:16 power code=116 val=1
+2026-11-22 11:31:16 power code=116 val=0
+2026-11-22 11:31:16 power code=116 val=1
+2026-11-22 11:31:16 trigger camera (power x2)
+2026-11-22 11:31:16 power code=116 val=0
+2026-11-22 11:31:23 power code=116 val=1
+2026-11-22 11:31:23 power code=116 val=0
+2026-11-22 11:31:24 power code=116 val=1
+2026-11-22 11:31:24 trigger camera (power x2)
+2026-11-22 11:31:24 power code=116 val=0
+2026-11-22 11:31:24 power code=116 val=1
+2026-11-22 11:31:24 power code=116 val=0
+2026-11-22 11:31:50 power code=116 val=1
+2026-11-22 11:31:50 power code=116 val=0
+2026-11-22 11:31:53 power code=116 val=1
+2026-11-22 11:31:53 power code=116 val=0
+2026-11-22 11:31:53 power code=116 val=1
+2026-11-22 11:31:53 trigger ignored (power x2): camera already running
+2026-11-22 11:31:53 power code=116 val=0
+2026-11-22 11:31:57 power code=116 val=1
+2026-11-22 11:31:57 power code=116 val=0
+2026-11-22 11:31:58 power code=116 val=1
+2026-11-22 11:31:58 power code=116 val=0
+2026-11-22 11:31:58 power code=116 val=1
+2026-11-22 11:31:58 trigger camera (power x2)
+2026-11-22 11:31:58 power code=116 val=0
+2026-11-22 11:32:03 power code=116 val=1
+2026-11-22 11:32:03 power code=116 val=0
+2026-11-22 11:32:05 power code=116 val=1
+2026-11-22 11:32:05 power code=116 val=0
+2026-11-22 11:32:05 power code=116 val=1
+2026-11-22 11:32:05 trigger camera (power x2)
+2026-11-22 11:32:05 power code=116 val=0
+2026-11-22 11:32:11 power code=116 val=1
+2026-11-22 11:32:11 power code=116 val=0
+2026-11-22 11:32:12 adckey code=102 val=1
+2026-11-22 11:32:12 adckey code=102 val=0
+2026-11-22 11:32:12 adckey code=102 val=1
+2026-11-22 11:32:12 trigger camera (home x2)
+2026-11-22 11:32:12 adckey code=102 val=0
+2026-11-22 11:32:34 power code=116 val=1
+2026-11-22 11:32:34 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-22 11:38:36 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-22 11:40:56 power code=116 val=1
+2026-11-22 11:40:56 power code=116 val=0
+2026-11-22 11:41:03 power code=116 val=1
+2026-11-22 11:41:03 power code=116 val=0
+2026-11-22 11:48:19 adckey code=102 val=1
+2026-11-22 11:48:19 adckey code=102 val=0
+2026-11-22 11:48:22 power code=116 val=1
+2026-11-22 11:48:26 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-22 11:50:53 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-22 11:50:53 adckey code=102 val=0
+2026-11-22 11:50:55 adckey code=102 val=1
+2026-11-22 11:50:56 adckey code=102 val=0
+2026-11-22 11:50:57 adckey code=102 val=1
+2026-11-22 11:50:57 adckey code=102 val=0
+2026-11-22 11:50:57 adckey code=102 val=1
+2026-11-22 11:50:57 trigger camera (home x2)
+2026-11-22 11:50:57 adckey code=102 val=0
+2026-11-22 11:50:58 adckey code=102 val=1
+2026-11-22 11:50:58 adckey code=102 val=0
+2026-11-22 11:51:03 adckey code=102 val=1
+2026-11-22 11:51:03 adckey code=102 val=0
+2026-11-22 11:51:07 adckey code=102 val=1
+2026-11-22 11:51:07 adckey code=102 val=0
+2026-11-22 11:51:07 adckey code=102 val=1
+2026-11-22 11:51:07 trigger ignored (home x2): camera already running
+2026-11-22 11:51:07 adckey code=102 val=0
+2026-11-22 11:51:07 adckey code=102 val=1
+2026-11-22 11:51:08 adckey code=102 val=0
+2026-11-22 11:51:14 adckey code=102 val=1
+2026-11-22 11:51:14 adckey code=102 val=0
+2026-11-22 11:51:15 adckey code=102 val=1
+2026-11-22 11:51:15 adckey code=102 val=0
+2026-11-22 11:51:15 adckey code=102 val=1
+2026-11-22 11:51:15 trigger ignored (home x2): camera already running
+2026-11-22 11:51:15 adckey code=102 val=0
+2026-11-22 11:51:45 power code=116 val=1
+2026-11-22 11:51:45 power code=116 val=0
+2026-11-22 11:51:48 power code=116 val=1
+2026-11-22 11:51:48 power code=116 val=0
+2026-11-22 11:51:49 power code=116 val=1
+2026-11-22 11:51:49 power code=116 val=0
+2026-11-22 11:51:49 power code=116 val=1
+2026-11-22 11:51:49 power code=116 val=0
+2026-11-22 11:51:50 power code=116 val=1
+2026-11-22 11:51:50 power code=116 val=0
+2026-11-22 11:51:50 adckey code=102 val=1
+2026-11-22 11:51:50 adckey code=102 val=0
+2026-11-22 11:52:02 adckey code=102 val=1
+2026-11-22 11:52:02 adckey code=102 val=0
+2026-11-22 11:52:04 power code=116 val=1
+2026-11-22 11:52:04 power code=116 val=0
+2026-11-22 11:52:07 power code=116 val=1
+2026-11-22 11:52:07 power code=116 val=0
+2026-11-22 11:52:09 power code=116 val=1
+2026-11-22 11:52:10 power code=116 val=0
+2026-11-22 11:52:10 power code=116 val=1
+2026-11-22 11:52:10 power code=116 val=0
+2026-11-22 11:52:11 power code=116 val=1
+2026-11-22 11:52:21 power code=116 val=0
+2026-11-22 11:52:22 power code=116 val=1
+2026-11-22 11:52:22 power code=116 val=0
+2026-11-22 11:52:22 power code=116 val=1
+2026-11-22 11:52:22 power code=116 val=0
+2026-11-22 11:52:23 adckey code=102 val=1
+2026-11-22 11:52:23 adckey code=102 val=0
+2026-11-22 11:52:31 adckey code=102 val=1
+2026-11-22 11:52:31 adckey code=102 val=0
+2026-11-22 11:52:32 power code=116 val=1
+2026-11-22 11:52:37 power code=116 val=0
+2026-11-22 11:52:37 power code=116 val=1
+2026-11-22 11:52:45 power code=116 val=0
+2026-11-22 11:55:54 power code=116 val=1
+2026-11-22 11:55:54 power code=116 val=0
+2026-11-22 11:55:55 power code=116 val=1
+2026-11-22 11:55:55 power code=116 val=0
+2026-11-22 11:55:56 adckey code=102 val=1
+2026-11-22 11:55:57 adckey code=102 val=0
+2026-11-22 11:55:58 power code=116 val=1
+2026-11-22 11:55:59 power code=116 val=0
+listen /dev/input/event0 (power)
+listen /dev/input/event2 (adckey)
+listen /dev/input/event4 (touch)
+2026-11-22 11:56:33 camwatch start keys=power/adc touchbox=400,0-480,80 hold=1500 dbl=700
+2026-11-22 11:57:15 power code=116 val=1
+2026-11-22 11:57:15 power code=116 val=0
+2026-11-22 11:57:17 adckey code=102 val=1
+2026-11-22 11:57:17 adckey code=102 val=0
+2026-11-22 11:57:17 adckey code=102 val=1
+2026-11-22 11:57:17 adckey code=102 val=0
+2026-11-22 11:57:17 adckey code=102 val=1
+2026-11-22 11:57:17 trigger camera (home x3)
+2026-11-22 11:57:17 adckey code=102 val=0
+2026-11-22 11:57:32 adckey code=102 val=1
+2026-11-22 11:57:33 adckey code=102 val=0
+2026-11-22 11:57:42 adckey code=102 val=1
+2026-11-22 11:57:42 adckey code=102 val=0
+2026-11-22 11:57:50 power code=116 val=1
+2026-11-22 11:57:50 power code=116 val=0
+2026-11-22 11:58:33 adckey code=102 val=1
+2026-11-22 11:58:33 adckey code=102 val=0
+2026-11-22 11:58:33 adckey code=102 val=1
+2026-11-22 11:58:33 adckey code=102 val=0
+2026-11-22 11:58:33 adckey code=102 val=1
+2026-11-22 11:58:33 trigger camera (home x3)
+2026-11-22 11:58:33 adckey code=102 val=0
+2026-11-22 11:58:59 adckey code=102 val=1
+2026-11-22 11:58:59 adckey code=102 val=0
+2026-11-22 11:59:04 adckey code=102 val=1
+2026-11-22 11:59:05 adckey code=102 val=0
+2026-11-22 11:59:25 power code=116 val=1
+2026-11-22 11:59:25 power code=116 val=0
+2026-11-22 11:59:31 power code=116 val=1
+2026-11-22 11:59:32 power code=116 val=0
+2026-11-22 12:02:01 power code=116 val=1
+2026-11-22 12:02:01 power code=116 val=0
+2026-11-22 12:02:11 adckey code=102 val=1
+2026-11-22 12:02:11 adckey code=102 val=0
+2026-11-22 12:02:12 adckey code=102 val=1
+2026-11-22 12:02:12 adckey code=102 val=0
+2026-11-22 12:02:12 adckey code=102 val=1
+2026-11-22 12:02:12 adckey code=102 val=0
+2026-11-22 12:02:14 adckey code=102 val=1
+2026-11-22 12:02:14 adckey code=102 val=0
+2026-11-22 12:02:15 adckey code=102 val=1
+2026-11-22 12:02:15 adckey code=102 val=0
+2026-11-22 12:02:15 adckey code=102 val=1
+2026-11-22 12:02:15 adckey code=102 val=0
+2026-11-22 12:02:15 adckey code=102 val=1
+2026-11-22 12:02:15 trigger camera (home x3)
+2026-11-22 12:02:15 adckey code=102 val=0
+2026-11-22 12:02:44 adckey code=102 val=1
+2026-11-22 12:02:44 adckey code=102 val=0
+2026-11-22 12:02:47 adckey code=102 val=1
+2026-11-22 12:02:48 adckey code=102 val=0
+2026-11-22 12:02:49 adckey code=102 val=1
+2026-11-22 12:02:50 adckey code=102 val=0
+2026-11-22 12:03:01 adckey code=102 val=1
+2026-11-22 12:03:02 adckey code=102 val=0
+2026-11-22 12:03:04 adckey code=102 val=1
+2026-11-22 12:03:04 adckey code=102 val=0
+2026-11-22 12:03:05 power code=116 val=1
+2026-11-22 12:03:05 power code=116 val=0
+2026-11-22 12:21:55 power code=116 val=1
+2026-11-22 12:21:55 power code=116 val=0
+2026-11-22 12:27:34 power code=116 val=1
+2026-11-22 12:27:34 power code=116 val=0
+2026-11-22 12:34:18 power code=116 val=1
+2026-11-22 12:34:19 power code=116 val=0
+2026-11-22 12:35:22 power code=116 val=1
+2026-11-22 12:35:22 power code=116 val=0
+2026-11-22 12:35:37 adckey code=102 val=1
+2026-11-22 12:35:37 adckey code=102 val=0
+2026-11-22 12:35:37 adckey code=102 val=1
+2026-11-22 12:35:38 adckey code=102 val=0
+2026-11-22 12:35:38 adckey code=102 val=1
+2026-11-22 12:35:38 trigger camera (home x3)
+2026-11-22 12:35:38 adckey code=102 val=0
+2026-11-22 12:36:37 adckey code=102 val=1
+2026-11-22 12:36:37 adckey code=102 val=0
+2026-11-22 12:36:46 adckey code=102 val=1
+2026-11-22 12:36:46 adckey code=102 val=0
+2026-11-22 12:36:55 adckey code=102 val=1
+2026-11-22 12:36:55 adckey code=102 val=0
+2026-11-22 12:37:05 power code=116 val=1
+2026-11-22 12:37:05 power code=116 val=0
+2026-11-22 13:16:21 power code=116 val=1
+2026-11-22 13:16:21 power code=116 val=0
+2026-11-22 13:21:01 power code=116 val=1
+2026-11-22 13:21:01 power code=116 val=0
+2026-11-22 13:21:13 power code=116 val=1
+2026-11-22 13:21:13 power code=116 val=0
+2026-11-22 13:21:14 power code=116 val=1
+2026-11-22 13:21:14 power code=116 val=0
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-22 14:19:59 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-22 14:31:57 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-22 14:50:33 home press n=1
+2026-11-22 14:50:57 home press n=1
+2026-11-22 14:50:58 home press n=2
+2026-11-22 14:50:58 home press n=3
+2026-11-22 14:50:58 trigger camera (home x3)
+2026-11-22 14:51:06 home press n=1
+2026-11-22 14:51:11 home press n=1
+2026-11-22 14:52:02 home press n=1
+2026-11-22 14:52:09 home press n=1
+2026-11-22 14:52:24 home press n=1
+2026-11-22 14:52:28 home press n=1
+2026-11-22 14:52:28 home press n=2
+2026-11-22 14:52:40 home press n=1
+2026-11-22 14:52:42 home press n=1
+2026-11-22 14:52:42 home press n=2
+2026-11-22 14:53:41 home press n=1
+2026-11-22 14:54:03 home press n=1
+2026-11-22 14:54:04 home press n=1
+2026-11-22 14:54:04 home press n=2
+2026-11-22 14:54:05 home press n=3
+2026-11-22 14:54:05 trigger camera (home x3)
+2026-11-22 14:54:24 home press n=1
+2026-11-22 14:54:25 home press n=2
+2026-11-22 14:54:25 home press n=3
+2026-11-22 14:54:25 trigger camera (home x3)
+2026-11-22 14:54:29 home press n=1
+2026-11-22 14:54:29 home press n=2
+2026-11-22 14:54:32 home press n=1
+2026-11-22 14:54:33 home press n=2
+2026-11-22 14:54:35 home press n=1
+2026-11-22 14:54:35 home press n=2
+2026-11-22 14:54:38 home press n=1
+2026-11-22 14:54:41 home press n=1
+2026-11-22 14:55:07 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-22 14:58:56 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-22 14:58:57 home press n=1
+2026-11-22 14:58:57 home press n=2
+2026-11-22 14:59:01 home press n=1
+2026-11-22 14:59:01 home press n=2
+2026-11-22 14:59:01 home press n=3
+2026-11-22 14:59:01 trigger camera (home x3)
+2026-11-22 14:59:12 home press n=1
+2026-11-22 14:59:12 home press n=2
+2026-11-22 14:59:12 home press n=3
+2026-11-22 14:59:12 trigger ignored (home x3): camera already running
+2026-11-22 14:59:14 home press n=1
+2026-11-22 14:59:15 home press n=2
+2026-11-22 14:59:15 home press n=3
+2026-11-22 14:59:15 trigger camera (home x3)
+2026-11-22 14:59:20 home press n=1
+2026-11-22 14:59:21 home press n=2
+2026-11-22 14:59:21 home press n=3
+2026-11-22 14:59:21 trigger ignored (home x3): camera already running
+2026-11-22 14:59:23 home press n=1
+2026-11-22 14:59:23 home press n=2
+2026-11-22 14:59:23 home press n=3
+2026-11-22 14:59:23 trigger ignored (home x3): camera already running
+2026-11-22 14:59:41 home press n=1
+2026-11-22 14:59:42 home press n=2
+2026-11-22 14:59:42 home press n=3
+2026-11-22 14:59:42 trigger camera (home x3)
+2026-11-22 14:59:49 home press n=1
+2026-11-22 14:59:53 home press n=1
+2026-11-22 15:00:05 home press n=1
+2026-11-22 15:00:42 home press n=1
+2026-11-22 15:00:42 home press n=2
+2026-11-22 15:02:06 home press n=1
+2026-11-22 15:02:06 home press n=2
+2026-11-22 15:02:06 home press n=3
+2026-11-22 15:02:06 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-22 18:43:31 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-22 18:43:32 home press n=1
+2026-11-22 18:43:32 home press n=2
+2026-11-22 18:43:33 home press n=3
+2026-11-22 18:43:33 trigger camera (home x3)
+2026-11-22 18:43:41 home press n=1
+2026-11-22 18:43:53 home press n=1
+2026-11-22 18:43:57 home press n=1
+2026-11-22 18:44:26 home press n=1
+2026-11-22 18:44:26 home press n=2
+2026-11-22 18:44:26 home press n=3
+2026-11-22 18:44:26 trigger camera (home x3)
+2026-11-22 18:45:07 home press n=1
+2026-11-22 18:45:07 home press n=2
+2026-11-22 18:45:07 home press n=3
+2026-11-22 18:45:07 trigger camera (home x3)
+2026-11-22 18:45:18 home press n=1
+2026-11-22 18:45:25 home press n=1
+2026-11-22 18:45:26 home press n=1
+2026-11-22 18:45:26 home press n=2
+2026-11-22 18:45:30 home press n=1
+2026-11-22 18:45:31 home press n=2
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-22 18:58:09 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-22 18:58:12 home press n=1
+2026-11-22 18:58:12 home press n=2
+2026-11-22 18:58:13 home press n=3
+2026-11-22 18:58:13 trigger camera (home x3)
+2026-11-22 18:58:27 home press n=1
+2026-11-22 18:58:33 home press n=1
+2026-11-22 18:58:33 home press n=2
+2026-11-22 18:58:36 home press n=1
+2026-11-22 18:58:36 home press n=2
+2026-11-22 18:59:02 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-22 19:39:15 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-22 19:43:05 home press n=1
+2026-11-22 19:43:14 home press n=1
+2026-11-22 19:43:14 home press n=2
+2026-11-22 19:43:15 home press n=3
+2026-11-22 19:43:15 trigger camera (home x3)
+2026-11-22 19:49:27 home press n=1
+2026-11-22 19:52:34 home press n=1
+2026-11-22 19:59:21 home press n=1
+2026-11-22 20:11:46 home press n=1
+2026-11-22 20:21:14 home press n=1
+2026-11-22 20:28:18 home press n=1
+2026-11-22 20:28:26 home press n=1
+2026-11-22 20:28:26 home press n=2
+2026-11-22 20:28:27 home press n=3
+2026-11-22 20:28:27 trigger camera (home x3)
+2026-11-22 20:28:43 home press n=1
+2026-11-22 20:28:56 home press n=1
+2026-11-22 20:45:59 home press n=1
+2026-11-22 20:45:59 home press n=2
+2026-11-22 20:45:59 home press n=3
+2026-11-22 20:45:59 trigger camera (home x3)
+2026-11-22 20:49:55 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-22 21:14:36 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-22 21:21:11 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-22 21:21:12 home press n=1
+2026-11-22 21:21:12 home press n=2
+2026-11-22 21:21:12 home press n=3
+2026-11-22 21:21:12 trigger camera (home x3)
+2026-11-22 21:21:12 home press n=1
+2026-11-22 21:21:28 home press n=1
+2026-11-22 21:21:33 home press n=1
+2026-11-22 21:21:33 home press n=2
+2026-11-22 21:21:35 home press n=1
+2026-11-22 21:21:35 home press n=2
+2026-11-22 21:22:40 home press n=1
+2026-11-22 21:23:18 home press n=1
+2026-11-22 21:23:18 home press n=2
+2026-11-22 21:23:18 home press n=3
+2026-11-22 21:23:18 trigger camera (home x3)
+2026-11-22 21:23:26 home press n=1
+2026-11-22 21:23:46 home press n=1
+2026-11-22 21:23:49 home press n=1
+2026-11-22 21:23:49 home press n=2
+2026-11-22 21:24:00 home press n=1
+2026-11-22 21:24:01 home press n=1
+2026-11-22 21:24:01 home press n=2
+2026-11-22 21:25:09 home press n=1
+2026-11-22 21:25:46 home press n=1
+2026-11-22 21:25:52 home press n=1
+2026-11-22 21:25:52 home press n=2
+2026-11-22 21:25:52 home press n=3
+2026-11-22 21:25:52 trigger camera (home x3)
+2026-11-22 21:26:38 home press n=1
+2026-11-22 21:26:39 home press n=2
+2026-11-22 21:26:39 home press n=3
+2026-11-22 21:26:39 trigger camera (home x3)
+2026-11-22 21:26:45 home press n=1
+2026-11-22 21:26:51 home press n=1
+2026-11-22 21:26:55 home press n=1
+2026-11-22 21:26:55 home press n=2
+2026-11-22 21:26:59 home press n=1
+2026-11-22 21:26:59 home press n=2
+2026-11-22 21:27:11 home press n=1
+2026-11-22 21:28:38 home press n=1
+2026-11-22 21:28:38 home press n=2
+2026-11-22 21:28:39 home press n=1
+2026-11-22 21:28:39 home press n=2
+2026-11-22 21:28:39 home press n=3
+2026-11-22 21:28:39 trigger camera (home x3)
+2026-11-22 21:28:45 home press n=1
+2026-11-22 21:29:03 home press n=1
+2026-11-22 21:29:15 home press n=1
+2026-11-22 21:29:15 home press n=2
+2026-11-22 21:29:15 home press n=3
+2026-11-22 21:29:15 trigger camera (home x3)
+2026-11-22 21:29:25 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-23 07:54:12 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-23 07:54:26 home press n=1
+2026-11-23 07:54:26 home press n=2
+2026-11-23 07:54:26 home press n=3
+2026-11-23 07:54:26 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-23 12:52:39 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-23 12:52:44 home press n=1
+2026-11-23 12:52:44 home press n=2
+2026-11-23 12:52:44 home press n=3
+2026-11-23 12:52:44 trigger camera (home x3)
+2026-11-23 12:52:50 home press n=1
+2026-11-23 12:53:03 home press n=1
+2026-11-23 12:53:16 home press n=1
+2026-11-23 12:53:28 home press n=1
+2026-11-23 12:53:43 home press n=1
+2026-11-23 12:54:01 home press n=1
+2026-11-23 12:54:35 home press n=1
+2026-11-23 12:54:44 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-23 13:00:15 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-23 13:00:24 home press n=1
+2026-11-23 13:00:56 home press n=1
+2026-11-23 13:01:14 home press n=1
+2026-11-23 13:01:14 home press n=2
+2026-11-23 13:01:15 home press n=3
+2026-11-23 13:01:15 trigger camera (home x3)
+2026-11-23 13:01:32 home press n=1
+2026-11-23 13:01:42 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-23 18:55:11 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-23 19:58:39 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-23 20:02:29 home press n=1
+2026-11-23 20:02:29 home press n=2
+2026-11-23 20:02:30 home press n=1
+2026-11-23 20:02:30 home press n=2
+2026-11-23 20:02:30 home press n=3
+2026-11-23 20:02:30 trigger camera (home x3)
+2026-11-23 20:02:36 home press n=1
+2026-11-23 20:03:02 home press n=1
+2026-11-23 20:03:37 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-23 20:06:05 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-23 20:15:55 home press n=1
+2026-11-23 21:20:54 home press n=1
+2026-11-23 21:24:41 home press n=1
+2026-11-23 21:42:19 home press n=1
+2026-11-23 21:42:25 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-23 21:43:15 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-24 07:23:08 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-24 07:23:11 home press n=1
+2026-11-24 07:23:11 home press n=2
+2026-11-24 07:23:12 home press n=3
+2026-11-24 07:23:12 trigger camera (home x3)
+2026-11-24 07:23:18 home press n=1
+2026-11-24 07:23:36 home press n=1
+2026-11-24 07:23:54 home press n=1
+2026-11-24 07:23:54 home press n=2
+2026-11-24 07:23:54 home press n=3
+2026-11-24 07:23:54 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-24 08:55:56 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-24 08:59:01 home press n=1
+2026-11-24 08:59:01 home press n=2
+2026-11-24 08:59:01 home press n=3
+2026-11-24 08:59:01 trigger camera (home x3)
+2026-11-24 08:59:22 home press n=1
+2026-11-24 08:59:31 home press n=1
+2026-11-24 09:00:05 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-24 10:59:48 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-24 10:59:48 home press n=1
+2026-11-24 10:59:48 home press n=2
+2026-11-24 10:59:51 home press n=1
+2026-11-24 10:59:51 home press n=2
+2026-11-24 10:59:51 home press n=3
+2026-11-24 10:59:51 trigger camera (home x3)
+2026-11-24 10:59:57 home press n=1
+2026-11-24 11:00:06 home press n=1
+2026-11-24 11:00:10 home press n=1
+2026-11-24 11:00:18 home press n=1
+2026-11-24 11:00:20 home press n=1
+2026-11-24 11:00:43 home press n=1
+2026-11-24 11:01:22 home press n=1
+2026-11-24 11:01:22 home press n=2
+2026-11-24 11:01:23 home press n=3
+2026-11-24 11:01:23 trigger camera (home x3)
+2026-11-24 11:01:28 home press n=1
+2026-11-24 11:01:37 home press n=1
+2026-11-24 11:01:50 home press n=1
+2026-11-24 11:01:50 home press n=2
+2026-11-24 11:01:50 home press n=3
+2026-11-24 11:01:50 trigger ignored (home x3): camera already running
+2026-11-24 11:01:52 home press n=1
+2026-11-24 11:01:52 home press n=2
+2026-11-24 11:01:52 home press n=3
+2026-11-24 11:01:52 trigger ignored (home x3): camera already running
+2026-11-24 11:01:52 home press n=1
+2026-11-24 11:01:54 home press n=1
+2026-11-24 11:01:54 home press n=2
+2026-11-24 11:01:54 home press n=3
+2026-11-24 11:01:54 trigger camera (home x3)
+2026-11-24 11:01:57 home press n=1
+2026-11-24 11:02:19 home press n=1
+2026-11-24 11:02:19 home press n=2
+2026-11-24 11:02:19 home press n=3
+2026-11-24 11:02:19 trigger camera (home x3)
+2026-11-24 11:02:25 home press n=1
+2026-11-24 11:02:32 home press n=1
+2026-11-24 11:02:38 home press n=1
+2026-11-24 11:02:38 home press n=2
+2026-11-24 11:02:50 home press n=1
+2026-11-24 11:02:51 home press n=1
+2026-11-24 11:02:52 home press n=2
+2026-11-24 11:03:09 home press n=1
+2026-11-24 11:03:42 home press n=1
+2026-11-24 11:03:46 home press n=1
+2026-11-24 11:03:54 home press n=1
+2026-11-24 11:13:16 home press n=1
+2026-11-24 11:13:20 home press n=1
+2026-11-24 12:52:09 home press n=1
+2026-11-24 12:52:09 home press n=2
+2026-11-24 12:52:10 home press n=3
+2026-11-24 12:52:10 trigger camera (home x3)
+2026-11-24 12:52:13 home press n=1
+2026-11-24 13:51:31 home press n=1
+2026-11-24 13:51:31 home press n=2
+2026-11-24 13:51:31 home press n=3
+2026-11-24 13:51:31 trigger camera (home x3)
+2026-11-24 13:52:01 home press n=1
+2026-11-24 13:52:03 home press n=1
+2026-11-24 13:52:27 home press n=1
+2026-11-24 13:52:48 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-24 15:37:37 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-24 16:50:34 home press n=1
+2026-11-24 16:50:41 home press n=1
+2026-11-24 16:50:41 home press n=2
+2026-11-24 16:50:41 home press n=3
+2026-11-24 16:50:41 trigger camera (home x3)
+2026-11-24 16:51:12 home press n=1
+2026-11-24 16:51:23 home press n=1
+2026-11-24 16:53:46 home press n=1
+2026-11-24 16:53:46 home press n=2
+2026-11-24 16:53:47 home press n=3
+2026-11-24 16:53:47 trigger camera (home x3)
+2026-11-24 16:54:15 home press n=1
+2026-11-24 16:54:15 home press n=2
+2026-11-24 16:54:15 home press n=3
+2026-11-24 16:54:15 trigger camera (home x3)
+2026-11-24 16:54:21 home press n=1
+2026-11-24 16:54:31 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-24 18:24:08 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-24 18:24:08 home press n=1
+2026-11-24 18:24:09 home press n=2
+2026-11-24 18:24:14 home press n=1
+2026-11-24 18:24:14 home press n=2
+2026-11-24 18:24:14 home press n=3
+2026-11-24 18:24:14 trigger camera (home x3)
+2026-11-24 18:24:20 home press n=1
+2026-11-24 18:24:26 home press n=1
+2026-11-24 18:24:30 home press n=1
+2026-11-24 18:24:30 home press n=2
+2026-11-24 18:24:34 home press n=1
+2026-11-24 18:24:34 home press n=2
+2026-11-24 18:24:44 home press n=1
+2026-11-24 18:24:46 home press n=1
+2026-11-24 18:24:47 home press n=1
+2026-11-24 18:24:48 home press n=2
+2026-11-24 18:24:56 home press n=1
+2026-11-24 18:25:08 home press n=1
+2026-11-24 18:25:13 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-24 18:28:35 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-24 18:28:45 home press n=1
+2026-11-24 18:28:45 home press n=2
+2026-11-24 18:28:45 home press n=3
+2026-11-24 18:28:45 trigger camera (home x3)
+2026-11-24 18:28:55 home press n=1
+2026-11-24 18:29:00 home press n=1
+2026-11-24 18:29:37 home press n=1
+2026-11-24 18:29:57 home press n=1
+2026-11-24 18:30:06 home press n=1
+2026-11-24 18:30:13 home press n=1
+2026-11-24 18:30:13 home press n=2
+2026-11-24 18:30:20 home press n=1
+2026-11-24 18:30:21 home press n=1
+2026-11-24 18:30:22 home press n=1
+2026-11-24 18:30:23 home press n=2
+2026-11-24 18:30:23 home press n=3
+2026-11-24 18:30:23 trigger ignored (home x3): camera already running
+2026-11-24 18:30:33 home press n=1
+2026-11-24 18:30:39 home press n=1
+2026-11-24 18:30:39 home press n=2
+2026-11-24 18:30:49 home press n=1
+2026-11-24 18:30:49 home press n=2
+2026-11-24 18:54:29 home press n=1
+2026-11-24 18:54:32 home press n=1
+2026-11-24 18:54:32 home press n=2
+2026-11-24 18:54:32 home press n=3
+2026-11-24 18:54:32 trigger camera (home x3)
+2026-11-24 18:54:41 home press n=1
+2026-11-24 18:54:41 home press n=2
+2026-11-24 18:54:41 home press n=3
+2026-11-24 18:54:41 trigger ignored (home x3): camera already running
+2026-11-24 18:54:42 home press n=1
+2026-11-24 18:54:42 home press n=2
+2026-11-24 18:54:48 home press n=1
+2026-11-24 19:28:59 home press n=1
+2026-11-24 19:29:00 home press n=2
+2026-11-24 19:29:00 home press n=3
+2026-11-24 19:29:00 trigger camera (home x3)
+2026-11-24 19:29:08 home press n=1
+2026-11-24 19:29:17 home press n=1
+2026-11-24 19:30:03 home press n=1
+2026-11-24 19:30:05 home press n=1
+2026-11-24 19:30:06 home press n=2
+2026-11-24 19:30:06 home press n=3
+2026-11-24 19:30:06 trigger ignored (home x3): camera already running
+2026-11-24 19:30:07 home press n=1
+2026-11-24 19:30:07 home press n=2
+2026-11-24 19:30:08 home press n=1
+2026-11-24 19:30:08 home press n=2
+2026-11-24 19:30:08 home press n=3
+2026-11-24 19:30:08 trigger camera (home x3)
+2026-11-24 19:30:08 home press n=1
+2026-11-24 19:30:11 home press n=1
+2026-11-24 19:30:20 home press n=1
+2026-11-24 19:30:25 home press n=1
+2026-11-24 19:30:38 home press n=1
+2026-11-24 19:31:28 home press n=1
+2026-11-24 19:31:33 home press n=1
+2026-11-24 19:31:39 home press n=1
+2026-11-24 19:32:03 home press n=1
+2026-11-24 19:32:35 home press n=1
+2026-11-24 19:32:36 home press n=2
+2026-11-24 19:32:36 home press n=3
+2026-11-24 19:32:36 trigger camera (home x3)
+2026-11-24 19:32:47 home press n=1
+2026-11-24 19:32:57 home press n=1
+2026-11-24 19:32:58 home press n=2
+2026-11-24 19:32:58 home press n=3
+2026-11-24 19:32:58 trigger camera (home x3)
+2026-11-24 19:33:01 home press n=1
+2026-11-24 19:33:16 home press n=1
+2026-11-24 19:33:17 home press n=2
+2026-11-24 19:33:17 home press n=3
+2026-11-24 19:33:17 trigger camera (home x3)
+2026-11-24 19:33:24 home press n=1
+2026-11-24 19:35:10 home press n=1
+2026-11-24 19:35:10 home press n=2
+2026-11-24 19:35:10 home press n=3
+2026-11-24 19:35:10 trigger camera (home x3)
+2026-11-24 19:35:22 home press n=1
+2026-11-24 20:18:31 home press n=1
+2026-11-24 20:33:34 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-25 07:56:04 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-25 07:56:04 home press n=1
+2026-11-25 07:56:04 home press n=2
+2026-11-25 07:56:05 home press n=3
+2026-11-25 07:56:05 trigger camera (home x3)
+2026-11-25 07:56:31 home press n=1
+2026-11-25 07:56:40 home press n=1
+2026-11-25 07:56:55 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-25 08:50:28 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-25 08:50:33 home press n=1
+2026-11-25 08:50:33 home press n=2
+2026-11-25 08:50:34 home press n=3
+2026-11-25 08:50:34 trigger camera (home x3)
+2026-11-25 08:50:53 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-25 12:42:51 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-25 12:42:51 home press n=1
+2026-11-25 12:42:53 home press n=1
+2026-11-25 12:42:53 home press n=2
+2026-11-25 12:42:54 home press n=3
+2026-11-25 12:42:54 trigger camera (home x3)
+2026-11-25 12:43:02 home press n=1
+2026-11-25 12:43:11 home press n=1
+2026-11-25 12:43:25 home press n=1
+2026-11-25 12:52:57 home press n=1
+2026-11-25 12:53:09 home press n=1
+2026-11-25 12:53:09 home press n=2
+2026-11-25 12:53:09 home press n=3
+2026-11-25 12:53:09 trigger camera (home x3)
+2026-11-25 12:53:36 home press n=1
+2026-11-25 12:54:39 home press n=1
+2026-11-25 12:54:39 home press n=2
+2026-11-25 12:54:39 home press n=3
+2026-11-25 12:54:39 trigger camera (home x3)
+2026-11-25 12:54:45 home press n=1
+2026-11-25 12:56:16 home press n=1
+2026-11-25 12:56:16 home press n=2
+2026-11-25 12:56:17 home press n=3
+2026-11-25 12:56:17 trigger camera (home x3)
+2026-11-25 12:56:22 home press n=1
+2026-11-25 12:58:10 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-25 13:03:39 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-25 13:03:49 home press n=1
+2026-11-25 13:03:51 home press n=1
+2026-11-25 13:04:16 home press n=1
+2026-11-25 13:04:17 home press n=1
+2026-11-25 13:04:17 home press n=2
+2026-11-25 13:04:17 home press n=3
+2026-11-25 13:04:17 trigger camera (home x3)
+2026-11-25 13:04:24 home press n=1
+2026-11-25 13:04:49 home press n=1
+2026-11-25 13:05:05 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-25 13:06:32 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-25 17:55:14 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-25 17:55:14 home press n=1
+2026-11-25 17:55:14 home press n=2
+2026-11-25 17:55:15 home press n=3
+2026-11-25 17:55:15 trigger camera (home x3)
+2026-11-25 17:57:16 home press n=1
+2026-11-25 17:57:17 home press n=2
+2026-11-25 17:57:17 home press n=3
+2026-11-25 17:57:17 trigger camera (home x3)
+2026-11-25 17:57:36 home press n=1
+2026-11-25 17:57:47 home press n=1
+2026-11-25 17:58:02 home press n=1
+2026-11-25 17:58:14 home press n=1
+2026-11-25 18:16:46 home press n=1
+2026-11-25 18:16:46 home press n=2
+2026-11-25 18:16:47 home press n=3
+2026-11-25 18:16:47 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-25 18:55:30 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-25 19:00:19 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-25 19:01:26 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-25 19:33:29 home press n=1
+2026-11-25 19:44:04 home press n=1
+2026-11-25 20:23:02 home press n=1
+2026-11-25 20:25:30 home press n=1
+2026-11-25 20:25:30 home press n=2
+2026-11-25 20:25:31 home press n=3
+2026-11-25 20:25:31 trigger camera (home x3)
+2026-11-25 21:07:58 home press n=1
+2026-11-25 21:11:37 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-26 09:56:58 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-26 12:04:21 home press n=1
+2026-11-26 12:04:28 home press n=1
+2026-11-26 12:04:29 home press n=2
+2026-11-26 12:07:04 home press n=1
+2026-11-26 12:07:13 home press n=1
+2026-11-26 12:07:13 home press n=2
+2026-11-26 12:07:13 home press n=3
+2026-11-26 12:07:13 trigger camera (home x3)
+2026-11-26 12:12:52 home press n=1
+2026-11-26 12:12:54 home press n=1
+2026-11-26 12:12:55 home press n=2
+2026-11-26 12:12:55 home press n=3
+2026-11-26 12:12:55 trigger camera (home x3)
+2026-11-26 12:12:58 home press n=1
+2026-11-26 12:27:08 home press n=1
+2026-11-26 12:27:08 home press n=2
+2026-11-26 12:27:09 home press n=3
+2026-11-26 12:27:09 trigger camera (home x3)
+2026-11-26 12:27:11 home press n=1
+2026-11-26 12:27:21 home press n=1
+2026-11-26 12:27:21 home press n=2
+2026-11-26 12:27:22 home press n=1
+2026-11-26 12:27:23 home press n=2
+2026-11-26 12:27:32 home press n=1
+2026-11-26 12:39:02 home press n=1
+2026-11-26 12:51:38 home press n=1
+2026-11-26 12:51:39 home press n=2
+2026-11-26 12:51:39 home press n=3
+2026-11-26 12:51:39 trigger camera (home x3)
+2026-11-26 12:51:49 home press n=1
+2026-11-26 12:51:56 home press n=1
+2026-11-26 12:52:07 home press n=1
+2026-11-26 12:55:42 home press n=1
+2026-11-26 12:55:43 home press n=2
+2026-11-26 12:55:43 home press n=3
+2026-11-26 12:55:43 trigger camera (home x3)
+2026-11-26 12:55:43 home press n=1
+2026-11-26 12:55:43 home press n=2
+2026-11-26 12:55:49 home press n=1
+2026-11-26 12:55:49 home press n=2
+2026-11-26 12:56:03 home press n=1
+2026-11-26 12:56:03 home press n=2
+2026-11-26 12:57:13 home press n=1
+2026-11-26 12:57:14 home press n=1
+2026-11-26 12:57:15 home press n=2
+2026-11-26 12:57:15 home press n=3
+2026-11-26 12:57:15 trigger camera (home x3)
+2026-11-26 12:57:20 home press n=1
+2026-11-26 12:57:20 home press n=2
+2026-11-26 12:57:20 home press n=3
+2026-11-26 12:57:20 trigger ignored (home x3): camera already running
+2026-11-26 12:57:34 home press n=1
+2026-11-26 12:57:34 home press n=2
+2026-11-26 12:57:35 home press n=1
+2026-11-26 12:57:58 home press n=1
+2026-11-26 12:57:58 home press n=2
+2026-11-26 12:57:58 home press n=3
+2026-11-26 12:57:58 trigger camera (home x3)
+2026-11-26 12:58:00 home press n=1
+2026-11-26 12:58:00 home press n=2
+2026-11-26 12:58:30 home press n=1
+2026-11-26 12:58:30 home press n=2
+2026-11-26 13:24:48 home press n=1
+2026-11-26 13:24:49 home press n=1
+2026-11-26 13:24:50 home press n=2
+2026-11-26 13:24:50 home press n=3
+2026-11-26 13:24:50 trigger camera (home x3)
+2026-11-26 13:26:32 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-26 18:45:15 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-26 18:48:49 home press n=1
+2026-11-26 18:50:38 home press n=1
+2026-11-26 18:50:45 home press n=1
+2026-11-26 19:22:20 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-26 20:35:29 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-26 20:36:30 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-26 21:40:22 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-26 21:40:25 home press n=1
+2026-11-26 21:40:26 home press n=2
+2026-11-26 21:40:26 home press n=3
+2026-11-26 21:40:26 trigger camera (home x3)
+2026-11-26 21:40:26 home press n=1
+2026-11-26 21:40:26 home press n=2
+2026-11-26 21:40:26 home press n=3
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 07:28:21 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 07:28:24 home press n=1
+2026-11-27 07:28:24 home press n=2
+2026-11-27 07:28:24 home press n=3
+2026-11-27 07:28:24 trigger camera (home x3)
+2026-11-27 07:28:31 home press n=1
+2026-11-27 07:28:44 home press n=1
+2026-11-27 07:28:46 home press n=1
+2026-11-27 07:28:52 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 07:31:05 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 07:31:11 home press n=1
+2026-11-27 07:31:12 home press n=2
+2026-11-27 07:31:12 home press n=3
+2026-11-27 07:31:12 trigger camera (home x3)
+2026-11-27 07:31:21 home press n=1
+2026-11-27 07:31:41 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 08:51:55 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 08:53:14 home press n=1
+2026-11-27 08:54:23 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 08:56:37 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 08:58:07 home press n=1
+2026-11-27 08:58:08 home press n=1
+2026-11-27 10:20:25 home press n=1
+2026-11-27 10:20:28 home press n=1
+2026-11-27 10:20:29 home press n=1
+2026-11-27 10:20:29 home press n=1
+2026-11-27 10:20:30 home press n=2
+2026-11-27 10:20:30 home press n=3
+2026-11-27 10:20:30 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 10:28:18 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 10:28:20 home press n=1
+2026-11-27 10:28:20 home press n=2
+2026-11-27 10:28:20 home press n=3
+2026-11-27 10:28:20 trigger camera (home x3)
+2026-11-27 10:29:06 home press n=1
+2026-11-27 10:29:18 home press n=1
+2026-11-27 11:55:43 home press n=1
+2026-11-27 11:55:44 home press n=2
+2026-11-27 11:55:44 home press n=3
+2026-11-27 11:55:44 trigger camera (home x3)
+2026-11-27 11:58:46 home press n=1
+2026-11-27 11:58:46 home press n=2
+2026-11-27 11:58:46 home press n=3
+2026-11-27 11:58:46 trigger camera (home x3)
+2026-11-27 11:58:50 home press n=1
+2026-11-27 12:01:09 home press n=1
+2026-11-27 12:01:09 home press n=2
+2026-11-27 12:01:09 home press n=3
+2026-11-27 12:01:09 trigger camera (home x3)
+2026-11-27 12:01:14 home press n=1
+2026-11-27 12:02:04 home press n=1
+2026-11-27 12:02:04 home press n=2
+2026-11-27 12:02:04 home press n=3
+2026-11-27 12:02:04 trigger camera (home x3)
+2026-11-27 12:02:16 home press n=1
+2026-11-27 12:18:57 home press n=1
+2026-11-27 12:18:57 home press n=2
+2026-11-27 12:18:57 home press n=3
+2026-11-27 12:18:57 trigger camera (home x3)
+2026-11-27 12:19:12 home press n=1
+2026-11-27 12:23:14 home press n=1
+2026-11-27 12:23:14 home press n=2
+2026-11-27 12:23:15 home press n=3
+2026-11-27 12:23:15 trigger camera (home x3)
+2026-11-27 12:23:29 home press n=1
+2026-11-27 12:23:33 home press n=1
+2026-11-27 12:29:32 home press n=1
+2026-11-27 12:29:34 home press n=1
+2026-11-27 12:29:34 home press n=2
+2026-11-27 12:29:34 home press n=3
+2026-11-27 12:29:34 trigger camera (home x3)
+2026-11-27 12:30:01 home press n=1
+2026-11-27 14:21:35 home press n=1
+2026-11-27 14:21:35 home press n=2
+2026-11-27 14:21:35 home press n=3
+2026-11-27 14:21:35 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 14:24:04 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 14:24:05 home press n=1
+2026-11-27 14:24:05 home press n=2
+2026-11-27 14:24:05 home press n=3
+2026-11-27 14:24:05 trigger camera (home x3)
+2026-11-27 14:24:16 home press n=1
+2026-11-27 14:24:16 home press n=2
+2026-11-27 14:24:17 home press n=1
+2026-11-27 14:24:17 home press n=2
+2026-11-27 14:24:17 home press n=3
+2026-11-27 14:24:17 trigger ignored (home x3): camera already running
+2026-11-27 14:24:19 home press n=1
+2026-11-27 14:24:19 home press n=2
+2026-11-27 14:24:19 home press n=3
+2026-11-27 14:24:19 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 15:24:41 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 15:26:25 home press n=1
+2026-11-27 15:26:30 home press n=1
+2026-11-27 15:26:30 home press n=2
+2026-11-27 15:26:31 home press n=3
+2026-11-27 15:26:31 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 19:00:27 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 19:00:29 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 19:46:13 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 19:54:05 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-27 20:23:09 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-27 21:17:57 home press n=1
+2026-11-27 21:18:18 home press n=1
+2026-11-27 21:18:18 home press n=2
+2026-11-27 21:18:18 home press n=3
+2026-11-27 21:18:18 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 10:56:56 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-28 11:01:08 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 11:12:49 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 11:12:49 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 17:59:43 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 18:01:26 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 18:01:26 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-28 18:11:52 home press n=1
+2026-11-28 18:11:52 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 18:13:13 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 18:13:13 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 18:28:54 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 18:31:55 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 18:31:55 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-28 18:53:55 home press n=1
+2026-11-28 18:53:55 home press n=1
+2026-11-28 19:02:49 home press n=1
+2026-11-28 19:02:49 home press n=1
+2026-11-28 19:44:43 home press n=1
+2026-11-28 19:44:43 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-28 19:45:32 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-28 20:04:15 home press n=1
+2026-11-28 20:04:15 home press n=2
+2026-11-28 20:04:15 home press n=3
+2026-11-28 20:04:15 trigger ignored (home x3): camera already running
+2026-11-28 20:04:17 home press n=1
+2026-11-28 20:04:17 home press n=2
+2026-11-28 20:04:18 home press n=1
+2026-11-28 20:04:18 home press n=2
+2026-11-28 20:04:19 home press n=3
+2026-11-28 20:04:19 trigger ignored (home x3): camera already running
+2026-11-28 20:04:20 home press n=1
+2026-11-28 20:04:20 home press n=2
+2026-11-28 20:04:20 home press n=3
+2026-11-28 20:04:20 trigger camera (home x3)
+2026-11-28 20:04:48 home press n=1
+2026-11-28 20:04:48 home press n=2
+2026-11-28 20:04:49 home press n=3
+2026-11-28 20:04:49 trigger camera (home x3)
+2026-11-28 20:05:19 home press n=1
+2026-11-28 20:05:19 home press n=2
+2026-11-28 20:05:19 home press n=3
+2026-11-28 20:05:19 trigger ignored (home x3): camera already running
+2026-11-28 20:05:21 home press n=1
+2026-11-28 20:05:21 home press n=2
+2026-11-28 20:05:22 home press n=3
+2026-11-28 20:05:22 trigger ignored (home x3): camera already running
+2026-11-28 20:05:23 home press n=1
+2026-11-28 20:05:23 home press n=2
+2026-11-28 20:05:23 home press n=3
+2026-11-28 20:05:23 trigger camera (home x3)
+2026-11-28 20:16:43 home press n=1
+2026-11-28 20:18:17 home press n=1
+2026-11-28 20:18:51 home press n=1
+2026-11-28 20:19:26 home press n=1
+2026-11-28 20:26:06 home press n=1
+2026-11-28 20:36:16 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-28 20:46:19 home press n=1
+2026-11-28 20:46:20 home press n=2
+2026-11-28 20:46:20 home press n=3
+2026-11-28 20:46:20 trigger camera (home x3)
+2026-11-28 20:46:29 home press n=1
+2026-11-28 20:46:54 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-29 11:14:25 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-29 14:31:17 home press n=1
+2026-11-29 14:31:18 home press n=1
+2026-11-29 14:31:18 home press n=2
+2026-11-29 14:31:18 home press n=3
+2026-11-29 14:31:18 trigger camera (home x3)
+2026-11-29 14:31:37 home press n=1
+2026-11-29 14:31:59 home press n=1
+2026-11-29 14:31:59 home press n=2
+2026-11-29 14:31:59 home press n=3
+2026-11-29 14:31:59 trigger camera (home x3)
+2026-11-29 14:32:08 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-29 14:37:58 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-29 14:38:03 home press n=1
+2026-11-29 14:38:21 home press n=1
+2026-11-29 14:38:59 home press n=1
+2026-11-29 14:53:29 home press n=1
+2026-11-29 14:53:33 home press n=1
+2026-11-29 14:53:33 home press n=2
+2026-11-29 14:53:34 home press n=3
+2026-11-29 14:53:34 trigger camera (home x3)
+2026-11-29 14:53:38 home press n=1
+2026-11-29 14:53:40 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-29 14:55:59 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-29 14:59:15 home press n=1
+2026-11-29 14:59:31 home press n=1
+2026-11-29 14:59:43 home press n=1
+2026-11-29 15:00:49 home press n=1
+2026-11-29 15:01:30 home press n=1
+2026-11-29 15:01:36 home press n=1
+2026-11-29 15:04:17 home press n=1
+2026-11-29 15:05:14 home press n=1
+2026-11-29 15:13:24 home press n=1
+2026-11-29 15:14:07 home press n=1
+2026-11-29 15:20:11 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-29 15:25:23 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-29 15:27:50 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-29 15:28:01 home press n=1
+2026-11-29 16:03:48 home press n=1
+2026-11-29 16:03:50 home press n=1
+2026-11-29 16:04:08 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-29 18:51:14 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-29 18:51:20 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-29 19:08:51 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-29 19:49:15 home press n=1
+2026-11-29 19:49:23 home press n=1
+2026-11-29 19:50:34 home press n=1
+2026-11-29 20:04:42 home press n=1
+2026-11-29 20:13:26 home press n=1
+2026-11-29 20:47:45 home press n=1
+2026-11-29 21:06:17 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 07:56:12 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 07:56:13 home press n=1
+2026-11-30 07:56:13 home press n=2
+2026-11-30 07:56:13 home press n=3
+2026-11-30 07:56:13 trigger camera (home x3)
+2026-11-30 07:56:45 home press n=1
+2026-11-30 07:57:42 home press n=1
+2026-11-30 07:57:42 home press n=2
+2026-11-30 07:57:42 home press n=3
+2026-11-30 07:57:42 trigger ignored (home x3): camera already running
+2026-11-30 07:57:44 home press n=1
+2026-11-30 07:57:44 home press n=2
+2026-11-30 07:57:44 home press n=3
+2026-11-30 07:57:44 trigger ignored (home x3): camera already running
+2026-11-30 07:57:45 home press n=1
+2026-11-30 07:57:45 home press n=2
+2026-11-30 07:57:46 home press n=3
+2026-11-30 07:57:46 trigger camera (home x3)
+2026-11-30 07:57:50 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 08:50:58 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 08:52:15 home press n=1
+2026-11-30 08:52:43 home press n=1
+2026-11-30 08:54:14 home press n=1
+2026-11-30 08:54:20 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 08:56:28 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 08:56:32 home press n=1
+2026-11-30 08:56:32 home press n=2
+2026-11-30 08:56:43 home press n=1
+2026-11-30 08:57:12 home press n=1
+2026-11-30 08:57:13 home press n=2
+2026-11-30 08:57:13 home press n=3
+2026-11-30 08:57:13 trigger camera (home x3)
+2026-11-30 08:57:13 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 08:57:44 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 08:57:46 home press n=1
+2026-11-30 08:57:46 home press n=2
+2026-11-30 08:57:46 home press n=3
+2026-11-30 08:57:46 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 12:07:34 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 12:08:24 home press n=1
+2026-11-30 12:08:31 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 12:44:29 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 12:44:29 home press n=1
+2026-11-30 12:44:30 home press n=2
+2026-11-30 12:44:30 home press n=3
+2026-11-30 12:44:30 trigger camera (home x3)
+2026-11-30 12:44:30 home press n=1
+2026-11-30 12:44:30 home press n=2
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 12:53:40 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 12:53:41 home press n=1
+2026-11-30 12:53:41 home press n=2
+2026-11-30 12:53:41 home press n=3
+2026-11-30 12:53:41 trigger camera (home x3)
+2026-11-30 12:53:51 home press n=1
+2026-11-30 12:53:59 home press n=1
+2026-11-30 12:54:04 home press n=1
+2026-11-30 12:54:14 home press n=1
+2026-11-30 13:05:03 home press n=1
+2026-11-30 13:05:04 home press n=2
+2026-11-30 13:05:04 home press n=3
+2026-11-30 13:05:04 trigger camera (home x3)
+2026-11-30 13:05:13 home press n=1
+2026-11-30 13:05:13 home press n=2
+2026-11-30 13:05:13 home press n=3
+2026-11-30 13:05:13 trigger ignored (home x3): camera already running
+2026-11-30 13:05:14 home press n=1
+2026-11-30 13:05:15 home press n=2
+2026-11-30 13:05:15 home press n=3
+2026-11-30 13:05:15 trigger ignored (home x3): camera already running
+2026-11-30 13:05:16 home press n=1
+2026-11-30 13:05:17 home press n=1
+2026-11-30 13:05:17 home press n=2
+2026-11-30 13:05:17 home press n=3
+2026-11-30 13:05:17 trigger camera (home x3)
+2026-11-30 13:05:21 home press n=1
+2026-11-30 13:05:28 home press n=1
+2026-11-30 13:18:41 home press n=1
+2026-11-30 13:18:41 home press n=2
+2026-11-30 13:18:41 home press n=3
+2026-11-30 13:18:41 trigger camera (home x3)
+2026-11-30 13:19:34 home press n=1
+2026-11-30 13:19:35 home press n=1
+2026-11-30 13:19:35 home press n=2
+2026-11-30 13:19:35 home press n=3
+2026-11-30 13:19:35 trigger camera (home x3)
+2026-11-30 13:19:54 home press n=1
+2026-11-30 13:19:54 home press n=2
+2026-11-30 13:19:54 home press n=3
+2026-11-30 13:19:54 trigger ignored (home x3): camera already running
+2026-11-30 13:19:56 home press n=1
+2026-11-30 13:19:56 home press n=2
+2026-11-30 13:19:56 home press n=3
+2026-11-30 13:19:56 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 14:46:30 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 14:47:04 home press n=1
+2026-11-30 14:47:05 home press n=1
+2026-11-30 14:47:06 home press n=1
+2026-11-30 14:47:06 home press n=2
+2026-11-30 14:47:09 home press n=1
+2026-11-30 14:50:02 home press n=1
+2026-11-30 15:02:18 home press n=1
+2026-11-30 15:02:54 home press n=1
+2026-11-30 15:22:58 home press n=1
+2026-11-30 15:22:58 home press n=2
+2026-11-30 15:22:59 home press n=1
+2026-11-30 15:23:02 home press n=1
+2026-11-30 15:23:04 home press n=1
+2026-11-30 15:23:05 home press n=2
+2026-11-30 15:23:06 home press n=1
+2026-11-30 15:23:06 home press n=2
+2026-11-30 15:23:18 home press n=1
+2026-11-30 15:25:42 home press n=1
+2026-11-30 15:25:42 home press n=2
+2026-11-30 15:25:45 home press n=1
+2026-11-30 15:25:45 home press n=2
+2026-11-30 15:25:46 home press n=1
+2026-11-30 15:25:46 home press n=1
+2026-11-30 15:25:47 home press n=1
+2026-11-30 15:25:47 home press n=2
+2026-11-30 15:25:48 home press n=1
+2026-11-30 15:25:49 home press n=1
+2026-11-30 15:25:49 home press n=2
+2026-11-30 15:25:51 home press n=1
+2026-11-30 15:25:57 home press n=1
+2026-11-30 15:25:57 home press n=1
+2026-11-30 15:25:58 home press n=2
+2026-11-30 15:25:59 home press n=1
+2026-11-30 15:26:15 home press n=1
+2026-11-30 15:26:15 home press n=2
+2026-11-30 15:26:16 home press n=1
+2026-11-30 15:26:18 home press n=1
+2026-11-30 15:26:37 home press n=1
+2026-11-30 15:26:46 home press n=1
+2026-11-30 15:26:50 home press n=1
+2026-11-30 15:26:58 home press n=1
+2026-11-30 15:26:58 home press n=2
+2026-11-30 15:26:58 home press n=3
+2026-11-30 15:26:58 trigger camera (home x3)
+2026-11-30 15:27:02 home press n=1
+2026-11-30 15:31:57 home press n=1
+2026-11-30 15:31:57 home press n=2
+2026-11-30 15:31:59 home press n=1
+2026-11-30 15:31:59 home press n=2
+2026-11-30 15:31:59 home press n=3
+2026-11-30 15:31:59 trigger camera (home x3)
+2026-11-30 15:35:55 home press n=1
+2026-11-30 15:35:55 home press n=2
+2026-11-30 15:35:55 home press n=3
+2026-11-30 15:35:55 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 15:36:52 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 15:37:54 home press n=1
+2026-11-30 15:37:54 home press n=2
+2026-11-30 15:37:54 home press n=3
+2026-11-30 15:37:54 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 17:32:15 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 17:32:59 home press n=1
+2026-11-30 17:54:02 home press n=1
+2026-11-30 18:26:47 home press n=1
+2026-11-30 18:26:48 home press n=2
+2026-11-30 18:26:52 home press n=1
+2026-11-30 18:26:57 home press n=1
+2026-11-30 18:27:01 home press n=1
+2026-11-30 18:27:02 home press n=2
+2026-11-30 18:27:05 home press n=1
+2026-11-30 18:27:06 home press n=1
+2026-11-30 18:27:11 home press n=1
+2026-11-30 18:27:18 home press n=1
+2026-11-30 18:27:29 home press n=1
+2026-11-30 18:27:30 home press n=2
+2026-11-30 18:27:30 home press n=3
+2026-11-30 18:27:30 trigger camera (home x3)
+2026-11-30 18:27:37 home press n=1
+2026-11-30 18:27:37 home press n=2
+2026-11-30 18:27:39 home press n=1
+2026-11-30 18:27:48 home press n=1
+2026-11-30 18:27:48 home press n=2
+2026-11-30 18:27:53 home press n=1
+2026-11-30 18:27:55 home press n=1
+2026-11-30 18:27:56 home press n=2
+2026-11-30 18:27:56 home press n=3
+2026-11-30 18:27:56 trigger camera (home x3)
+2026-11-30 18:28:18 home press n=1
+2026-11-30 18:28:37 home press n=1
+2026-11-30 18:28:46 home press n=1
+2026-11-30 18:29:14 home press n=1
+2026-11-30 18:29:14 home press n=2
+2026-11-30 18:29:16 home press n=1
+2026-11-30 18:29:20 home press n=1
+2026-11-30 18:29:21 home press n=2
+2026-11-30 18:29:21 home press n=1
+2026-11-30 18:29:23 home press n=1
+2026-11-30 18:29:23 home press n=2
+2026-11-30 18:29:25 home press n=1
+2026-11-30 18:29:26 home press n=1
+2026-11-30 18:29:26 home press n=2
+2026-11-30 18:29:26 home press n=3
+2026-11-30 18:29:26 trigger camera (home x3)
+2026-11-30 18:29:34 home press n=1
+2026-11-30 18:29:40 home press n=1
+2026-11-30 18:30:07 home press n=1
+2026-11-30 18:30:10 home press n=1
+2026-11-30 18:30:14 home press n=1
+2026-11-30 18:30:14 home press n=2
+2026-11-30 18:30:15 home press n=1
+2026-11-30 18:30:16 home press n=1
+2026-11-30 18:30:16 home press n=2
+2026-11-30 18:30:16 home press n=3
+2026-11-30 18:30:16 trigger camera (home x3)
+2026-11-30 18:30:21 home press n=1
+2026-11-30 18:30:30 home press n=1
+2026-11-30 18:30:56 home press n=1
+2026-11-30 18:31:16 home press n=1
+2026-11-30 18:31:17 home press n=2
+2026-11-30 18:31:17 home press n=3
+2026-11-30 18:31:17 trigger camera (home x3)
+2026-11-30 18:31:18 home press n=1
+2026-11-30 18:31:49 home press n=1
+2026-11-30 18:31:49 home press n=2
+2026-11-30 18:31:49 home press n=3
+2026-11-30 18:31:49 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 18:58:08 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-11-30 19:51:02 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-11-30 21:11:09 home press n=1
+2026-11-30 21:12:11 home press n=1
+2026-11-30 21:12:18 home press n=1
+2026-11-30 21:12:25 home press n=1
+2026-11-30 21:31:40 home press n=1
+2026-11-30 21:31:41 home press n=1
+2026-11-30 21:39:22 home press n=1
+2026-12-01 07:22:47 home press n=1
+2026-12-01 07:22:58 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-01 08:55:23 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-01 08:56:04 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-01 09:48:13 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-01 09:48:13 home press n=1
+2026-12-01 09:48:13 home press n=2
+2026-12-01 09:48:13 home press n=3
+2026-12-01 09:48:13 trigger camera (home x3)
+2026-12-01 09:48:13 home press n=1
+2026-12-01 09:48:14 home press n=2
+2026-12-01 09:48:14 home press n=3
+2026-12-01 09:48:14 home press n=1
+2026-12-01 09:48:15 home press n=2
+2026-12-01 09:48:25 home press n=1
+2026-12-01 09:48:33 home press n=1
+2026-12-01 09:48:42 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-01 12:04:06 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-01 12:08:27 home press n=1
+2026-12-01 12:08:27 home press n=2
+2026-12-01 12:08:27 home press n=3
+2026-12-01 12:08:27 trigger camera (home x3)
+2026-12-01 12:08:27 home press n=1
+2026-12-01 12:08:28 home press n=2
+2026-12-01 12:08:28 home press n=3
+2026-12-01 12:08:31 home press n=1
+2026-12-01 12:08:39 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-01 12:10:24 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-01 12:10:43 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-01 12:11:20 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-01 12:11:25 home press n=1
+2026-12-01 12:11:41 home press n=1
+2026-12-01 12:11:45 home press n=1
+2026-12-01 12:11:49 home press n=1
+2026-12-01 12:50:55 home press n=1
+2026-12-01 12:51:00 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-01 21:35:38 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-01 21:35:43 home press n=1
+2026-12-01 22:04:06 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-02 07:20:39 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-02 07:40:42 home press n=1
+2026-12-02 07:42:59 home press n=1
+2026-12-02 09:00:43 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-02 09:50:27 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-02 14:29:14 home press n=1
+2026-12-02 14:29:14 home press n=2
+2026-12-02 14:29:14 home press n=3
+2026-12-02 14:29:14 trigger camera (home x3)
+2026-12-02 14:29:18 home press n=1
+2026-12-02 14:29:51 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-02 15:53:48 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-02 15:54:48 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-02 18:11:47 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-02 18:11:48 home press n=1
+2026-12-02 18:11:48 home press n=2
+2026-12-02 18:11:48 home press n=3
+2026-12-02 18:11:48 trigger camera (home x3)
+2026-12-02 18:11:48 home press n=1
+2026-12-02 18:11:51 home press n=1
+2026-12-02 18:11:51 home press n=2
+2026-12-02 18:12:04 home press n=1
+2026-12-02 18:12:04 home press n=2
+2026-12-02 18:14:52 home press n=1
+2026-12-02 18:14:52 home press n=2
+2026-12-02 18:14:52 home press n=3
+2026-12-02 18:14:52 trigger camera (home x3)
+2026-12-02 18:14:54 home press n=1
+2026-12-02 18:15:00 home press n=1
+2026-12-02 18:15:00 home press n=2
+2026-12-02 18:15:00 home press n=3
+2026-12-02 18:15:00 trigger ignored (home x3): camera already running
+2026-12-02 18:15:04 home press n=1
+2026-12-02 18:15:04 home press n=2
+2026-12-02 18:15:12 home press n=1
+2026-12-02 18:17:04 home press n=1
+2026-12-02 18:17:04 home press n=2
+2026-12-02 18:17:05 home press n=3
+2026-12-02 18:17:05 trigger camera (home x3)
+2026-12-02 18:17:31 home press n=1
+2026-12-02 18:17:31 home press n=2
+2026-12-02 18:17:31 home press n=3
+2026-12-02 18:17:31 trigger camera (home x3)
+2026-12-02 18:17:54 home press n=1
+2026-12-02 18:17:56 home press n=1
+2026-12-02 18:17:56 home press n=2
+2026-12-02 18:17:57 home press n=3
+2026-12-02 18:17:57 trigger camera (home x3)
+2026-12-02 18:18:24 home press n=1
+2026-12-02 18:18:24 home press n=2
+2026-12-02 18:18:25 home press n=3
+2026-12-02 18:18:25 trigger camera (home x3)
+2026-12-02 18:18:58 home press n=1
+2026-12-02 18:18:59 home press n=2
+2026-12-02 18:18:59 home press n=3
+2026-12-02 18:18:59 trigger camera (home x3)
+2026-12-02 18:19:28 home press n=1
+2026-12-02 18:19:28 home press n=2
+2026-12-02 18:19:28 home press n=3
+2026-12-02 18:19:28 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-02 18:21:59 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-02 18:22:00 home press n=1
+2026-12-02 18:22:00 home press n=2
+2026-12-02 18:22:00 home press n=3
+2026-12-02 18:22:00 trigger camera (home x3)
+2026-12-02 18:23:47 home press n=1
+2026-12-02 18:24:00 home press n=1
+2026-12-02 18:24:00 home press n=2
+2026-12-02 18:24:00 home press n=3
+2026-12-02 18:24:00 trigger camera (home x3)
+2026-12-02 18:24:22 home press n=1
+2026-12-02 18:24:24 home press n=1
+2026-12-02 18:40:52 home press n=1
+2026-12-02 18:54:22 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-02 18:57:34 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-02 18:59:59 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-02 20:28:42 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-02 20:30:53 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-02 21:03:02 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-02 21:05:21 home press n=1
+2026-12-02 21:05:22 home press n=1
+2026-12-02 21:05:26 home press n=1
+2026-12-02 21:09:03 home press n=1
+2026-12-02 21:18:32 home press n=1
+2026-12-02 21:18:34 home press n=1
+2026-12-02 21:18:34 home press n=2
+2026-12-02 21:22:37 home press n=1
+2026-12-02 21:23:25 home press n=1
+2026-12-02 21:23:44 home press n=1
+2026-12-02 21:24:17 home press n=1
+2026-12-02 21:24:18 home press n=1
+2026-12-02 21:24:18 home press n=2
+2026-12-02 21:24:19 home press n=3
+2026-12-02 21:24:19 trigger camera (home x3)
+2026-12-02 21:24:25 home press n=1
+2026-12-02 21:24:33 home press n=1
+2026-12-02 21:24:42 home press n=1
+2026-12-02 21:24:57 home press n=1
+2026-12-02 21:25:06 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-03 12:37:43 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-03 12:42:15 home press n=1
+2026-12-03 12:42:15 home press n=2
+2026-12-03 12:42:15 home press n=3
+2026-12-03 12:42:15 trigger camera (home x3)
+2026-12-03 12:42:24 home press n=1
+2026-12-03 12:49:58 home press n=1
+2026-12-03 13:10:38 home press n=1
+2026-12-03 13:14:45 home press n=1
+2026-12-03 13:14:45 home press n=2
+2026-12-03 13:14:46 home press n=1
+2026-12-03 13:14:47 home press n=2
+2026-12-03 13:14:48 home press n=1
+2026-12-03 13:14:49 home press n=1
+2026-12-03 13:14:50 home press n=2
+2026-12-03 13:14:51 home press n=1
+2026-12-03 13:14:51 home press n=2
+2026-12-03 13:14:52 home press n=1
+2026-12-03 13:14:56 home press n=1
+2026-12-03 13:14:56 home press n=2
+2026-12-03 13:14:57 home press n=3
+2026-12-03 13:14:57 trigger camera (home x3)
+2026-12-03 13:14:57 home press n=1
+2026-12-03 13:15:09 home press n=1
+2026-12-03 13:15:26 home press n=1
+2026-12-03 13:15:38 home press n=1
+2026-12-03 13:15:48 home press n=1
+2026-12-03 13:16:32 home press n=1
+2026-12-03 13:16:32 home press n=2
+2026-12-03 13:16:32 home press n=3
+2026-12-03 13:16:32 trigger camera (home x3)
+2026-12-03 13:16:36 home press n=1
+2026-12-03 13:17:14 home press n=1
+2026-12-03 13:18:25 home press n=1
+2026-12-03 13:21:56 home press n=1
+2026-12-03 13:22:00 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-03 16:13:20 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-03 16:57:13 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-03 16:57:18 home press n=1
+2026-12-03 16:57:18 home press n=2
+2026-12-03 16:57:18 home press n=3
+2026-12-03 16:57:18 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-03 19:15:14 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-03 19:46:27 home press n=1
+2026-12-03 20:23:49 home press n=1
+2026-12-03 20:23:49 home press n=2
+2026-12-03 20:23:50 home press n=1
+2026-12-03 20:23:50 home press n=2
+2026-12-03 20:23:51 home press n=1
+2026-12-03 20:23:51 home press n=2
+2026-12-03 20:23:53 home press n=1
+2026-12-03 20:23:53 home press n=2
+2026-12-03 20:23:54 home press n=1
+2026-12-03 20:23:54 home press n=2
+2026-12-03 20:23:55 home press n=1
+2026-12-03 20:23:55 home press n=2
+2026-12-03 20:23:56 home press n=1
+2026-12-03 20:23:56 home press n=2
+2026-12-03 20:23:56 home press n=3
+2026-12-03 20:23:56 trigger camera (home x3)
+2026-12-03 20:23:57 home press n=1
+2026-12-03 20:23:57 home press n=2
+2026-12-03 20:24:05 home press n=1
+2026-12-03 20:24:18 home press n=1
+2026-12-03 20:24:20 home press n=1
+2026-12-03 20:24:20 home press n=2
+2026-12-03 20:24:23 home press n=1
+2026-12-03 20:24:23 home press n=1
+2026-12-03 20:24:24 home press n=2
+2026-12-03 20:24:24 home press n=3
+2026-12-03 20:24:24 trigger ignored (home x3): camera already running
+2026-12-03 20:24:24 home press n=1
+2026-12-03 20:24:24 home press n=2
+2026-12-03 20:24:25 home press n=1
+2026-12-03 20:24:25 home press n=2
+2026-12-03 20:26:47 home press n=1
+2026-12-03 20:26:59 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-03 20:33:03 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-03 21:00:41 home press n=1
+2026-12-03 21:12:58 home press n=1
+2026-12-03 21:15:45 home press n=1
+2026-12-03 21:30:46 home press n=1
+2026-12-03 21:30:46 home press n=2
+2026-12-03 21:30:47 home press n=3
+2026-12-03 21:30:47 trigger camera (home x3)
+2026-12-03 21:30:52 home press n=1
+2026-12-03 21:31:01 home press n=1
+2026-12-03 21:31:01 home press n=2
+2026-12-03 21:31:32 home press n=1
+2026-12-03 21:31:32 home press n=2
+2026-12-03 21:31:57 home press n=1
+2026-12-03 21:31:57 home press n=2
+2026-12-03 21:31:58 home press n=1
+2026-12-03 21:31:59 home press n=2
+2026-12-03 21:31:59 home press n=3
+2026-12-03 21:31:59 trigger camera (home x3)
+2026-12-03 21:32:29 home press n=1
+2026-12-03 21:32:29 home press n=2
+2026-12-03 21:32:30 home press n=1
+2026-12-03 21:32:30 home press n=2
+2026-12-03 21:32:31 home press n=1
+2026-12-03 21:32:31 home press n=2
+2026-12-03 21:32:33 home press n=1
+2026-12-03 21:32:33 home press n=2
+2026-12-03 21:32:34 home press n=1
+2026-12-03 21:32:34 home press n=2
+2026-12-03 21:32:34 home press n=3
+2026-12-03 21:32:34 trigger camera (home x3)
+2026-12-03 21:32:35 home press n=1
+2026-12-03 21:32:50 home press n=1
+2026-12-03 21:33:55 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 07:10:27 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 07:10:27 home press n=1
+2026-12-04 07:10:27 home press n=2
+2026-12-04 07:10:28 home press n=1
+2026-12-04 07:10:28 home press n=2
+2026-12-04 07:10:28 home press n=3
+2026-12-04 07:10:28 trigger camera (home x3)
+2026-12-04 07:10:29 home press n=1
+2026-12-04 07:10:29 home press n=2
+2026-12-04 07:10:55 home press n=1
+2026-12-04 07:10:55 home press n=2
+2026-12-04 07:10:55 home press n=3
+2026-12-04 07:10:55 trigger camera (home x3)
+2026-12-04 07:10:55 home press n=1
+2026-12-04 07:11:26 home press n=1
+2026-12-04 07:11:29 home press n=1
+2026-12-04 07:11:33 home press n=1
+2026-12-04 07:11:34 home press n=1
+2026-12-04 07:11:34 home press n=2
+2026-12-04 07:11:34 home press n=3
+2026-12-04 07:11:34 trigger camera (home x3)
+2026-12-04 07:11:54 home press n=1
+2026-12-04 07:11:54 home press n=2
+2026-12-04 07:12:00 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 07:14:57 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 07:14:58 home press n=1
+2026-12-04 07:14:58 home press n=2
+2026-12-04 07:14:59 home press n=1
+2026-12-04 07:14:59 home press n=2
+2026-12-04 07:15:00 home press n=1
+2026-12-04 07:15:01 home press n=2
+2026-12-04 07:15:02 home press n=1
+2026-12-04 07:15:02 home press n=2
+2026-12-04 07:15:03 home press n=1
+2026-12-04 07:15:03 home press n=2
+2026-12-04 07:15:05 home press n=1
+2026-12-04 07:15:06 home press n=2
+2026-12-04 07:15:07 home press n=1
+2026-12-04 07:15:07 home press n=2
+2026-12-04 07:15:08 home press n=1
+2026-12-04 07:15:08 home press n=2
+2026-12-04 07:15:09 home press n=1
+2026-12-04 07:15:09 home press n=2
+2026-12-04 07:15:10 home press n=1
+2026-12-04 07:15:11 home press n=2
+2026-12-04 07:15:12 home press n=1
+2026-12-04 07:15:12 home press n=2
+2026-12-04 07:15:13 home press n=1
+2026-12-04 07:15:13 home press n=2
+2026-12-04 07:15:14 home press n=1
+2026-12-04 07:15:14 home press n=2
+2026-12-04 07:15:15 home press n=1
+2026-12-04 07:15:15 home press n=2
+2026-12-04 07:15:15 home press n=3
+2026-12-04 07:15:15 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 10:46:32 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 12:26:43 home press n=1
+2026-12-04 12:26:44 home press n=2
+2026-12-04 12:26:45 home press n=1
+2026-12-04 13:19:29 home press n=1
+2026-12-04 13:19:30 home press n=1
+2026-12-04 13:19:54 home press n=1
+2026-12-04 13:23:35 home press n=1
+2026-12-04 13:23:35 home press n=2
+2026-12-04 13:23:59 home press n=1
+2026-12-04 13:23:59 home press n=2
+2026-12-04 13:23:59 home press n=3
+2026-12-04 13:23:59 trigger camera (home x3)
+2026-12-04 13:24:08 home press n=1
+2026-12-04 13:24:14 home press n=1
+2026-12-04 13:24:45 home press n=1
+2026-12-04 13:24:45 home press n=2
+2026-12-04 13:24:45 home press n=3
+2026-12-04 13:24:45 trigger camera (home x3)
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 13:25:47 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 13:25:47 home press n=1
+2026-12-04 13:25:47 home press n=2
+2026-12-04 13:25:47 home press n=3
+2026-12-04 13:25:47 trigger camera (home x3)
+2026-12-04 13:26:07 home press n=1
+2026-12-04 14:27:24 home press n=1
+2026-12-04 14:27:25 home press n=2
+2026-12-04 14:27:25 home press n=3
+2026-12-04 14:27:25 trigger camera (home x3)
+2026-12-04 14:27:25 home press n=1
+2026-12-04 14:27:34 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 15:22:09 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 17:19:56 home press n=1
+2026-12-04 17:21:13 home press n=1
+2026-12-04 17:21:13 home press n=2
+2026-12-04 17:21:14 home press n=3
+2026-12-04 17:21:14 trigger camera (home x3)
+2026-12-04 17:45:39 home press n=1
+2026-12-04 17:45:39 home press n=2
+2026-12-04 19:19:05 home press n=1
+2026-12-04 19:19:59 home press n=1
+2026-12-04 19:20:27 home press n=1
+2026-12-04 19:20:29 home press n=1
+2026-12-04 19:38:12 home press n=1
+2026-12-04 19:38:17 home press n=1
+2026-12-04 19:38:26 home press n=1
+2026-12-04 20:08:55 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 20:20:54 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 20:26:16 home press n=1
+2026-12-04 20:26:19 home press n=1
+2026-12-04 20:28:15 home press n=1
+2026-12-04 20:28:22 home press n=1
+2026-12-04 20:28:27 home press n=1
+2026-12-04 20:29:29 home press n=1
+2026-12-04 20:30:10 home press n=1
+2026-12-04 20:30:12 home press n=1
+2026-12-04 20:30:18 home press n=1
+2026-12-04 20:30:19 home press n=1
+2026-12-04 20:30:20 home press n=1
+2026-12-04 20:30:22 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 20:33:53 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 20:39:07 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 20:39:55 home press n=1
+2026-12-04 20:40:02 home press n=1
+2026-12-04 20:41:36 home press n=1
+2026-12-04 20:43:45 home press n=1
+2026-12-04 20:43:45 home press n=2
+2026-12-04 20:43:47 home press n=1
+2026-12-04 20:43:48 home press n=1
+2026-12-04 20:43:48 home press n=2
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 20:44:37 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 20:45:37 home press n=1
+2026-12-04 20:45:37 home press n=2
+2026-12-04 20:45:38 home press n=1
+2026-12-04 20:45:59 home press n=1
+2026-12-04 20:45:59 home press n=2
+2026-12-04 20:46:01 home press n=1
+2026-12-04 20:46:01 home press n=2
+2026-12-04 20:46:01 home press n=3
+2026-12-04 20:46:01 trigger camera (home x3)
+2026-12-04 20:46:43 home press n=1
+2026-12-04 20:54:54 home press n=1
+2026-12-04 20:55:00 home press n=1
+2026-12-04 20:55:07 home press n=1
+2026-12-04 21:08:15 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 21:09:17 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-04 21:13:18 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-04 21:15:43 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 10:27:21 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 10:33:01 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 10:36:06 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+                                                                                                                                                                                                                                                                                                                                                                                                           listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 10:45:20 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-05 10:47:37 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 11:00:25 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-05 11:00:26 home press n=1
+2026-12-05 11:00:29 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 11:15:07 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 16:09:27 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 16:17:24 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-05 16:17:47 home press n=1
+2026-12-05 16:17:51 home press n=1
+2026-12-05 16:17:51 home press n=2
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 16:27:00 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 16:36:30 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-05 16:54:43 home press n=1
+2026-12-05 16:54:43 home press n=2
+2026-12-05 16:54:44 home press n=1
+2026-12-05 16:54:44 home press n=2
+2026-12-05 16:54:45 home press n=3
+2026-12-05 16:54:45 trigger camera (home x3)
+2026-12-05 16:55:22 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 16:56:42 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 16:59:55 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 17:03:56 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+2026-12-05 17:07:12 home press n=1
+2026-12-05 17:07:12 home press n=2
+2026-12-05 17:07:13 home press n=3
+2026-12-05 17:07:13 trigger camera (home x3)
+2026-12-05 17:07:23 home press n=1
+2026-12-05 17:08:00 home press n=1
+2026-12-05 17:08:02 home press n=1
+2026-12-05 17:08:08 home press n=1
+2026-12-05 17:08:09 home press n=2
+2026-12-05 17:08:09 home press n=3
+2026-12-05 17:08:09 trigger ignored (home x3): camera already running
+2026-12-05 17:08:12 home press n=1
+2026-12-05 17:08:13 home press n=2
+2026-12-05 17:08:13 home press n=3
+2026-12-05 17:08:13 trigger ignored (home x3): camera already running
+2026-12-05 17:08:32 home press n=1
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 17:28:13 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 17:41:32 camwatch start devs=2 touchbox=400,0-480,80 hold=1500
+listen /dev/input/event2 (home adc-keys)
+listen touch hyn_ts x=0..480 y=0..960 swap=0
+2026-12-05 17:52:26 camwatch start devs=2 touchbox=400,0-480,80 hold=1500

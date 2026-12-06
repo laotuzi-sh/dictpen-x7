@@ -1,0 +1,9 @@
+=== regress start Sat Dec  5 18:00:45 CST 2026
+cf_guards=389 cf_pid=1725
+test720fix rc=0
+--- restore state
+  827 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+  828 root      0:04 /usr/bin/rkaiq_3A_server
+  829 root      0:00 logger -t rkaiq_3A
+  992 root      0:00 /usr/bin/CaptureFrame
+=== regress done Sat Dec  5 18:01:12 CST 2026

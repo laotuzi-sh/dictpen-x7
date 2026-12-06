@@ -52,6 +52,8 @@
 | 高清录像可行性边界 | ✅ 结论已证 | [docs/08](docs/08-hd-video-feasibility.md) · [reports/hd-video-evidence.md](reports/hd-video-evidence.md) | RK3562 硬编上限 1080p60；GC05A2 全尺寸 30 fps、720p binning 60 fps；**5MP60 不成立** |
 | 全量备份与恢复方法 | ✅ 实践过 | [docs/10](docs/10-backup-restore.md) | 12 个分区逐卷备份、分块校验、在线快照注意事项、Maskrom 恢复顺序 |
 | 源码级缺陷审计 | ✅ 只读审计 | [docs/09](docs/09-bug-audit.md) | 看门狗误杀、无鉴权删除接口、XSS、启动钩子被改写、CMA 耗竭等 |
+| **内核模块 ABI 对齐方法论** | ✅ 真机验证 | [`src/abi`](src/abi) · [docs/12](docs/12-kernel-module-abi.md) | `vermagic` 一致但结构体错位：反汇编 + 探针模块双向比对，锁定 3 处配置差异 |
+| **USB 主机存储（OTG U 盘）** | 🟡 挂载读写成功、卸载崩溃 | [`src/abi/offp`](src/abi/offp) · [docs/11](docs/11-usb-storage.md) | 11 个存储模块重编对齐后全部装载成功、vfat 读写正常；`umount` 仍会 panic（未定位） |
 | 实验期部署 / 诊断脚本 | 🧪 一次性脚本 | [`src/deploy`](src/deploy) | 123 个用于内核模块、USB、pstore、分区实验的脚本，路径需自行适配 |
 
 > 状态含义：✅ 已在真机跑通并留存证据；🟡 关键路径已验证、仍有一步待复测；🧪 实验过程产物，不保证可直接复用。
@@ -74,6 +76,10 @@
 
 7. **"5MP + 60 fps" 不成立**：GC05A2 全尺寸 2592×1944 只有 30 fps，60 fps 只存在于 binning 的 1280×720 模式；RK3562 硬编上限是 1080p60。合理目标是"720p60"与"1080p/1440×1080@30"两个独立模式。
 
+8. **`vermagic` 对得上，模块也可能一装就重启**。本内核 `CONFIG_MODVERSIONS` 关闭，`insmod` 只校验版本号，**不校验结构体布局**。厂商编译树里 `GENERIC_MSI_IRQ` / `BLK_CGROUP` / `CGROUP_WRITEBACK` 三项为 `y`，但运行内核是 `n`，于是 `struct device` 差 0x18、`request_queue` 差 0x20、`inode` 差 0x10 —— 任何 out-of-tree 模块都会静默越界。这是这台设备所有"模块装不上/一装就崩"问题的共同病根。
+
+9. **USB 主机存储能挂载读写，但卸载必崩**。11 个存储模块按上述方法对齐后全部 `insmod` 成功，`mkfs.vfat` + 挂载 + 8 MB 读写正常；`umount` 稳定触发 `fat_put_super → iput` 崩溃，说明还有 `address_space` / inode 生命周期层面未对齐。当前唯一稳定用法是**只读挂载、用完直接断电**。
+
 ---
 
 ## 仓库结构
@@ -94,14 +100,20 @@ dictpen-x7/
 │   ├── 08-hd-video-feasibility.md
 │   ├── 09-bug-audit.md
 │   ├── 10-backup-restore.md
+│   ├── 11-usb-storage.md
+│   ├── 12-kernel-module-abi.md
+│   ├── external/              # 外部参考资料（保留原作者署名）
 │   └── BUILD.md
 ├── src/
 │   ├── camera/                # 自研相机：camera.cpp / camserve.c / camwatch.c / 诊断脚本
 │   ├── sensor/                # GC05A2 驱动改造与 720p60 模式表
 │   ├── boot/                  # DTB/DTS、FIT、misc、RKVENC 构建与加载
 │   ├── kernel/                # 内核模块布局与 rkvenc 审计工具
+│   ├── abi/                   # 内核模块 ABI 对齐：探针模块、偏移反汇编、厂商 .config
+│   ├── diag/                  # 诊断工具：IQ 比对、pstore/oom 分析、720p 回归脚本
+│   ├── vendor/                # 厂商 IQ 标定数据与 WiFi 频段试验
 │   ├── ota/                   # RKAF/HDIFF/ext4 解析、诊断包构建、OTA 服务端
-│   ├── raw/                   # BA10 解包与 DNG 封装
+│   ├── raw/                   # BA10 解包、DNG 封装、RAW 压力测试
 │   ├── hooks/                 # 开机钩子、ADB 免密、SSH、网络优化
 │   ├── rig/                   # 长周期监控、弱网探测、相册查看器
 │   ├── deploy/                # 实验期部署/诊断脚本（一次性）
@@ -110,9 +122,15 @@ dictpen-x7/
 │   ├── vendor-analysis-20261128.md
 │   ├── hd-video-evidence.md
 │   ├── debug-isp-720p-black.md
+│   ├── usb-storage-progress.md
 │   ├── handover-ota.md
+│   ├── reverse-report/        # 完整逆向报告（HTML，可离线打开）
 │   └── iq/                    # 720p LSC 标定补丁
 └── evidence/                  # 设备端原始日志（已脱敏）
+    ├── hd-20261128/           # 高清录像可行性取证（设备信息 / dmesg / 探测）
+    ├── kernel-logs/            # 崩溃与 ramoops 记录
+    ├── pstore/                 # 开机 panic 记录
+    └── wifi-20261128/          # 频段试验日志
 ```
 
 ---
@@ -166,6 +184,19 @@ python src/ota/run_ota2.py --ip 192.168.137.1
 
 > 固件镜像**不在仓库内**。你需要自己从设备/官方 OTA 取得差分包，并确保型号与版本匹配。
 
+### 5. USB 主机存储（OTG U 盘）
+
+```bash
+# 前提：带 OTG 角色识别的 Type-C 转接头，插上 U 盘
+cd /userdisk/usbmods
+for m in sg_pool scsi_common scsi_mod sd_mod nls_cp437 nls_iso8859-1 nls_utf8 \
+         fat vfat exfat usb-storage; do insmod ./$m.ko; done
+dmesg | tail -20                 # 应看到 usb-storage + /dev/sdX
+mount -t vfat /dev/sda1 /mnt     # 只读挂载更安全：-o ro
+```
+
+> ⚠️ **不要 `umount`**：当前会稳定 panic（见 [docs/11](docs/11-usb-storage.md)）。拷完直接断电。
+
 ---
 
 ## 这个仓库**不包含**什么
@@ -173,8 +204,12 @@ python src/ota/run_ota2.py --ip 192.168.137.1
 - ❌ 官方固件、整机镜像、分区备份（版权与体积原因）
 - ❌ 厂商 SDK、`mpp/`、`openh264/`、内核源码树（请从 Rockchip / 上游获取）
 - ❌ 可执行二进制、`.ko`、`.dtb`（请按 `docs/BUILD.md` 自行构建）
-- ❌ SSH 私钥、设备口令、序列号、MAC、家庭网络信息
+- ❌ SSH 私钥、设备口令、序列号、MAC、家庭网络信息、邻居 AP 扫描结果
 - ❌ 任何可用于访问他人设备的东西
+
+> 例外说明：`src/abi/vendor_headers/` 仅保留 3 个 GPL 头文件
+> （`linux/module.h`、`asm/module.h`、`linux/vermagic.h`）与厂商 `.config`，
+> 目的是让人能复现"配置差异导致 ABI 错位"这件事，不构成 SDK 分发。
 
 ---
 
@@ -192,7 +227,10 @@ python src/ota/run_ota2.py --ip 192.168.137.1
 | [08 高清录像可行性](docs/08-hd-video-feasibility.md) | 硬编/软编边界、目标矩阵、验收标准 |
 | [09 缺陷审计](docs/09-bug-audit.md) | 源码级 bug 清单与触发条件 |
 | [10 备份与恢复](docs/10-backup-restore.md) | 逐分区备份、在线快照、Maskrom 恢复 |
+| [11 USB 主机存储](docs/11-usb-storage.md) | OTG U 盘、存储栈模块对齐、`umount` 崩溃与规避 |
+| [12 内核模块 ABI 对齐](docs/12-kernel-module-abi.md) | 反汇编取证、探针模块、三处配置差异、验证流程 |
 | [BUILD](docs/BUILD.md) | 工具链、依赖、构建步骤与已知坑 |
+| [外部资料](docs/external/adb-access-vendor-method.md) | 社区 ADB 鉴权绕过方法（原作者署名，非本项目成果） |
 
 ---
 

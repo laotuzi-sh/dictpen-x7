@@ -1,0 +1,15 @@
+﻿命令: ffprobe -v error -show_entries stream=codec_name,profile,level,width,height,r_frame_rate,avg_frame_rate,nb_frames,bit_rate -show_entries format=duration,size,format_name -of default=nw=1 <file>
+文件: 设备 /userdisk/videos/VID_20261128_185426_577.h264 (794624 字节)
+
+codec_name=h264
+profile=Constrained Baseline
+width=640
+height=480
+level=30
+r_frame_rate=25/1
+avg_frame_rate=25/1
+bit_rate=N/A
+nb_frames=N/A
+format_name=h264
+duration=N/A
+size=794624

@@ -1,0 +1,79 @@
+########## start Sat Nov 28 20:16:03 CST 2026 ##########
+===== 5G_baseline Sat Nov 28 20:16:03 CST 2026 =====
+Connected to <MAC> (on wlan0)
+	SSID: <WIFI_SSID_5G>
+	freq: 5200
+	RX: 39977640 bytes (49538 packets)
+	TX: 95759094 bytes (81888 packets)
+	signal: -63 dBm
+	rx bitrate: 65.0 MBit/s MCS 7
+	tx bitrate: 81.0 MBit/s MCS 4 40MHz
+
+	bss flags:	short-preamble short-slot-time
+	dtim period:	1
+	beacon int:	100
+	tx retries:	42346
+	tx failed:	12
+	signal:  	-63 dBm
+	signal avg:	-61 dBm
+	beacon signal avg:	-52 dBm
+	tx bitrate:	81.0 MBit/s MCS 4 40MHz
+	rx bitrate:	65.0 MBit/s MCS 7
+	expected throughput:	35.705Mbps
+ping: socket: Address family not supported by protocol
+20 packets transmitted, 20 received, 0% packet loss, time 19061ms
+rtt min/avg/max/mdev = 2.712/4.090/10.262/1.774 ms
+cloudflare bytes=10000000 speed=1624399B/s time=6.156122s
+OK
+===== 2.4G Sat Nov 28 20:16:33 CST 2026 =====
+Connected to <MAC> (on wlan0)
+	SSID: <WIFI_SSID_5G>
+	freq: 5200
+	RX: 47128 bytes (128 packets)
+	TX: 17735 bytes (111 packets)
+	signal: -52 dBm
+	rx bitrate: 6.0 MBit/s
+	tx bitrate: 81.0 MBit/s MCS 4 40MHz
+
+	bss flags:	short-preamble short-slot-time
+	dtim period:	1
+	beacon int:	100
+	tx retries:	48
+	tx failed:	1
+	signal:  	-52 dBm
+	signal avg:	-52 dBm
+	beacon signal avg:	-54 dBm
+	tx bitrate:	81.0 MBit/s MCS 4 40MHz
+	rx bitrate:	6.0 MBit/s
+	expected throughput:	35.705Mbps
+ping: socket: Address family not supported by protocol
+20 packets transmitted, 20 received, 0% packet loss, time 19064ms
+rtt min/avg/max/mdev = 2.247/6.761/76.482/16.023 ms
+cloudflare bytes=9734176 speed=486712B/s time=19.999847s
+OK
+===== 5G_restored Sat Nov 28 20:17:14 CST 2026 =====
+Connected to <MAC> (on wlan0)
+	SSID: <WIFI_SSID_5G>
+	freq: 5200
+	RX: 11139826 bytes (8026 packets)
+	TX: 599636 bytes (5385 packets)
+	signal: -54 dBm
+	rx bitrate: 6.0 MBit/s
+	tx bitrate: 121.5 MBit/s MCS 6 40MHz
+
+	bss flags:	short-preamble short-slot-time
+	dtim period:	1
+	beacon int:	100
+	tx retries:	5309
+	tx failed:	1
+	signal:  	-54 dBm
+	signal avg:	-56 dBm
+	beacon signal avg:	-54 dBm
+	tx bitrate:	121.5 MBit/s MCS 6 40MHz
+	rx bitrate:	6.0 MBit/s
+	expected throughput:	42.388Mbps
+ping: socket: Address family not supported by protocol
+20 packets transmitted, 20 received, 0% packet loss, time 19057ms
+rtt min/avg/max/mdev = 1.829/2.754/4.675/0.648 ms
+cloudflare bytes=9584317 speed=479174B/s time=20.001737s
+########## done Sat Nov 28 20:17:53 CST 2026 ##########

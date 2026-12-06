@@ -73,8 +73,9 @@
 - 720p ISP：59.96 fps，YAVG=94.4（非黑），dmesg CSI CRC 8→8。
 - 720p RAW：60 fps，5 帧，CRC 8→8。
 - 恢复 2592：29.9 fps，YAVG=70（非黑），CRC 8→8。
+- 720p60 硬编录像（vidrec --copy）：238 帧、59.36 fps、2,590,414 B，CRC 8→8；第 2 秒帧 YAVG=89.7、方向正向（Sprite 标签可读）。首帧为黑（编码起始帧），第 2 秒起正常；该节点 DMABUF EXPBUF 返回 EINVAL，MMAP `--copy` 正常。
 - AI 答疑：用户确认方向恢复；s_stream 显示 `2592x1944@30`。
-- 相机 App：2592 通路 + `imgrot=180` 与厂商时期标定一致（12/4 厂商驱动照片正向）；canvasgrid 运行时预览区全黑（笔扣放遮挡），未做视觉复核。
+- 相机 App：0x03 下 2592 流为正向（canvas_0 与 panel_conf 截图可证）；17:07 在 0x00 驱动下把 imgrot 调成 180 并持久化，方向修复后该值反了。已将 `/userdisk/cam/ui.conf` 改回 `270 0`，panelshot 确认屏上预览正向；源码默认 `g_img_rot` 同步改为 0。
 - 备注：同一 0x03 下，自建 720p 模式输出正向、2592 输出倒向（两者基础读出方向不同），分别与各自软件补偿匹配。
 
 ## 结论

@@ -1,0 +1,19 @@
+=== check720flip start Sat Dec  5 18:03:31 CST 2026
+cf_guards=389
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 827)
+--- start 720p stream
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 59.72 fps
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<--- regs during 720p stream (0x0100 / 0x0101)
+<0x01
+<0x03
+<<<<<<<<<< 59.97 fps
+<<<crc_during=8
+--- after stream stop: 0x0101
+0x03
+--- restore 2592
+stopped process in pidfile '/tmp/.rkaiq_3A' (pid 3160)
+ 3247 root      0:00 /bin/sh -c /usr/bin/rkaiq_3A_server 2>&1 | logger -t rkaiq_3A
+ 3248 root      0:01 /usr/bin/rkaiq_3A_server
+ 3249 root      0:00 logger -t rkaiq_3A
+ 3310 root      0:00 /usr/bin/CaptureFrame
+=== check720flip done Sat Dec  5 18:03:44 CST 2026

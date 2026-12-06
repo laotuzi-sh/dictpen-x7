@@ -1,0 +1,54 @@
+# MPP 服务细节采集（只读）
+采集时间：2026-11-28
+设备：root@<DEVICE_IP>:2222
+
+## /proc/mpp_service/version
+```
+0d40b4ed5cee author: Yandong Lin 2023-05-29 video: rockchip: mpp: fix some issue for ccu flow
+```
+
+## /proc/mpp_service/sessions-summary
+（命令执行成功，输出为空）
+
+## /userdisk/diag/*.log 中 grep -i -e mpp -e h264 -e venc -e encod
+（0 条匹配，无输出）
+
+## /userdisk/diag/*.log 文件列表
+```
+-rw-r--r-- 1 root root 1580752 Nov 28 19:57 /userdisk/diag/app_samples.log
+-rw-r--r-- 1 root root   50759 Nov 28 19:45 /userdisk/diag/boot.log
+-rw-r--r-- 1 root root   11943 Nov 28 19:45 /userdisk/diag/events.log
+```
+
+## 设备上已有的 h264bench 程序
+```
+ls -l /userdisk/cam/h264bench
+-rwxr-xr-x 1 root root 6001216 Nov 20 21:17 /userdisk/cam/h264bench
+file /userdisk/cam/h264bench
+/userdisk/cam/h264bench: ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), statically linked, with debug_info, not stripped
+```
+
+## 设备上已有的 H.264 产物
+```
+ls -l /userdisk/videos/*.h264
+-rw-r--r-- 1 root root 794624 Nov 28 18:54 /userdisk/videos/VID_20261128_185426_577.h264
+```
+
+## 该 H.264 文件头 16 字节（od -An -tx1 -N 16）
+```
+ 00 00 00 01 67 42 c0 1e 8c 68 0a 03 da 01 e1 10
+```
+解读：Annex-B 起始码 `00 00 00 01` + NAL 类型 0x67(SPS)，SPS 第二字节 0x42 = profile_idc 66（Baseline），
+第三字节 0x1e = level_idc 30（Level 3.0）。与“软编（OpenH264 Baseline）”产物特征一致。
+
+## /proc/mpp_service 目录
+```
+dr-xr-xr-x  6 root root 0 Nov 28 19:54 jpegd
+dr-xr-xr-x 12 root root 0 Nov 28 19:54 rkvdec0
+-r--r--r--  1 root root 0 Nov 28 19:54 sessions-summary
+-r--r--r--  1 root root 0 Nov 28 19:54 supports-cmd
+-r--r--r--  1 root root 0 Nov 28 19:54 supports-device
+-rw-r--r--  1 root root 0 Nov 28 19:54 timing_en
+-r--r--r--  1 root root 0 Nov 28 19:54 version
+```
+注意：目录下只有 jpegd 与 rkvdec0 两个设备子目录，**没有 venc 子目录**。

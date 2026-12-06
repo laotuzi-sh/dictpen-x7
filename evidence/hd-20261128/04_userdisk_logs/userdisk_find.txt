@@ -1,0 +1,43 @@
+﻿### find /userdisk -maxdepth 3 (mpp|h264|enc)
+/userdisk/uresource/localdict/dictpen-poem-sentenceV2.dat
+/userdisk/uresource/localdict/dictpen-blng-sentenceV2.dat
+/userdisk/uresource/localdict/dictpen-blng-sentence-muti-dictV2.dat
+/userdisk/uresource/localdict/word-frequency.txt
+/userdisk/uresource/localdict/dictpen-poem-sentenceV2-patchV2.dat
+/userdisk/uresource/localdict/dictpen-blng-sentence-mutiV2-patchV2.dat
+/userdisk/uresource/localdict/dictpen-blng-sentenceV2-patchV2.dat
+/userdisk/cam/h264bench
+/userdisk/record/FromSentence_follow_result.wav
+/userdisk/videos/VID_20261128_185426_577.h264
+
+### ls -l /userdisk
+total 1116
+drwx------ 2 root root    4096 Nov 12 16:43 Favorite
+drwx------ 2 root root    4096 Nov 13 19:25 Music
+-rw-r--r-- 1 root root 1031168 Nov 22 14:16 _tail.bin
+drwxr-xr-x 2 root root    4096 Nov 22 14:17 backup_live
+-rwxr-xr-x 1 root root     437 Nov 15 16:55 backup_parts.sh
+drwxr-xr-x 2 root root    4096 Nov 21 19:44 bin
+drwxrwxr-x 3 root root    4096 Nov 28 19:05 cam
+drwxr-xr-x 2 root root    4096 Nov 15 17:27 camera
+drwxr-xr-x 5 root root    4096 Nov 28 19:45 corefile
+drwxr-xr-x 2 root root    4096 Nov 28 19:45 database
+drwxr-xr-x 2 root root    4096 Nov 28 18:56 diag
+drwx------ 2 root root   16384 Jul 30  2024 lost+found
+drwxr-xr-x 7 root root    4096 Jul  5  2025 miniapp
+drwxr-xr-x 2 root root    4096 Nov 27 19:41 net
+drwxr-xr-x 2 root root   12288 Nov 28 19:05 photos
+drwxr-xr-x 2 root root    4096 Nov 18 13:09 record
+drwxr-xr-x 2 root root    4096 Nov  1  2025 scantrans
+drwxr-xr-x 3 root root    4096 Aug  5  2017 secondary
+drwxr-xr-x 2 root root    4096 Nov 21 20:01 skip_re
+drwx------ 2 root root    4096 Nov 21 20:07 ssh
+drwxr-xr-x 2 root root    4096 Jul  5  2025 swap
+drwxr-xr-x 4 root root    4096 Jul 30  2024 uresource
+drwxr-xr-x 2 root root    4096 Nov 28 18:54 videos
+
+### df -h /userdisk
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/mmcblk0p12   24G  5.9G   17G  27% /userdisk
+
+### find /tmp /root /data /oem -maxdepth 2 (mpp|h264|enc)

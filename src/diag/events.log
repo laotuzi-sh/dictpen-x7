@@ -1,0 +1,203 @@
+[2026-11-21 11:46:23] boot up=1030s
+[2026-11-21 11:46:29] boot up=1036s
+[2026-11-21 11:46:29] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=1036s
+[2026-11-21 11:48:02] boot up=1129s
+[2026-11-21 11:48:02] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=1129s
+[2026-11-21 11:51:10] boot up=6s
+[2026-11-21 11:51:10] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=6s
+[2026-11-21 11:54:20] restart monitor
+[2026-11-21 11:54:20] boot up=196s
+[2026-11-21 11:54:20] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=196s
+[2026-11-21 19:31:28] restart monitor
+[2026-11-21 19:31:28] boot up=6s
+[2026-11-21 19:31:28] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=6s
+[2026-11-21 19:46:43] restart monitor
+[2026-11-21 19:46:43] boot up=8s
+[2026-11-21 19:46:43] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=8s
+[2026-11-21 20:01:38] ssid_change '<WIFI_SSID_5G>' -> '' up=903s
+[2026-11-21 20:01:51] restart monitor
+[2026-11-21 20:01:51] boot up=10s
+[2026-11-21 20:01:51] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=10s
+[2026-11-21 20:04:43] restart monitor
+[2026-11-21 20:04:43] boot up=20s
+[2026-11-21 20:04:43] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=20s
+[2026-11-21 20:37:52] restart monitor
+[2026-11-21 20:37:52] boot up=20s
+[2026-11-21 20:37:52] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=20s
+[2026-11-21 20:51:26] restart monitor
+[2026-11-21 20:51:26] boot up=22s
+[2026-11-21 20:51:26] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=22s
+[2026-11-21 21:10:15] restart monitor
+[2026-11-21 21:10:15] boot up=22s
+[2026-11-21 21:10:15] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=22s
+[2026-11-21 21:27:48] restart monitor
+[2026-11-21 21:27:48] boot up=22s
+  pstore: dmesg-ramoops-0
+  pstore: dmesg-ramoops-1
+[2026-11-21 21:27:48] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=22s
+[2026-11-22 10:58:59] restart monitor
+[2026-11-22 10:58:59] boot up=22s
+[2026-11-22 10:58:59] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=22s
+[2026-11-22 11:09:18] ssid_change '<WIFI_SSID_5G>' -> '' up=640s
+[2026-11-22 11:24:24] ssid_change '' -> '<WIFI_SSID_5G>' up=1547s
+[2026-11-22 11:25:35] restart monitor
+[2026-11-22 11:25:35] boot up=20s
+  pstore: dmesg-ramoops-0
+  pstore: dmesg-ramoops-1
+[2026-11-22 11:25:35] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=20s
+[2026-11-22 11:50:53] restart monitor
+[2026-11-22 11:50:53] boot up=22s
+[2026-11-22 11:50:53] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=22s
+[2026-11-22 14:31:56] restart monitor
+[2026-11-22 14:31:56] boot up=20s
+[2026-11-22 14:31:56] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=20s
+[2026-11-22 14:58:56] restart monitor
+[2026-11-22 14:58:56] boot up=22s
+[2026-11-22 14:58:56] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=22s
+[2026-11-22 18:43:30] restart monitor
+[2026-11-22 18:43:30] boot up=22s
+[2026-11-22 18:43:30] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-22 18:58:09] restart monitor
+[2026-11-22 18:58:09] boot up=22s
+[2026-11-22 18:58:09] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-22 19:39:15] restart monitor
+[2026-11-22 19:39:15] boot up=22s
+[2026-11-22 19:39:15] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-22 21:14:36] restart monitor
+[2026-11-22 21:14:36] boot up=22s
+[2026-11-22 21:14:36] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-22 21:21:11] restart monitor
+[2026-11-22 21:21:11] boot up=22s
+[2026-11-22 21:21:11] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-22 21:26:21] ssid_change 'SDZX' -> '' up=331s
+[2026-11-22 21:26:51] ssid_change '' -> 'SDZX' up=362s
+[2026-11-23 07:54:12] restart monitor
+[2026-11-23 07:54:12] boot up=22s
+[2026-11-23 07:54:12] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-23 12:52:39] restart monitor
+[2026-11-23 12:52:39] boot up=22s
+[2026-11-23 12:52:39] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-23 13:00:14] restart monitor
+[2026-11-23 13:00:14] boot up=22s
+[2026-11-23 13:00:14] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-23 13:22:06] ssid_change 'SDZX' -> '' up=1333s
+[2026-11-23 13:22:36] ssid_change '' -> 'SDZX' up=1363s
+[2026-11-23 18:55:11] restart monitor
+[2026-11-23 18:55:11] boot up=22s
+[2026-11-23 18:55:11] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-23 19:58:38] restart monitor
+[2026-11-23 19:58:38] boot up=22s
+[2026-11-23 19:58:38] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-23 20:06:05] restart monitor
+[2026-11-23 20:06:05] boot up=22s
+[2026-11-23 20:06:05] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-23 21:42:11] ssid_change 'SDZX' -> '' up=5786s
+[2026-11-23 21:43:15] restart monitor
+[2026-11-23 21:43:15] boot up=23s
+[2026-11-23 21:43:15] ssid_change '__init__' -> 'SDZX' up=23s
+[2026-11-24 07:23:07] restart monitor
+[2026-11-24 07:23:08] boot up=22s
+[2026-11-24 07:23:08] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-24 08:55:55] restart monitor
+[2026-11-24 08:55:56] boot up=22s
+[2026-11-24 08:55:56] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-24 10:59:48] restart monitor
+[2026-11-24 10:59:48] boot up=22s
+[2026-11-24 10:59:48] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-24 11:01:22] ssid_change 'SDZX' -> '' up=116s
+[2026-11-24 15:37:36] restart monitor
+[2026-11-24 15:37:36] boot up=22s
+[2026-11-24 15:37:36] ssid_change '__init__' -> '' up=22s
+[2026-11-24 16:49:07] ssid_change '' -> 'SDZX' up=4313s
+[2026-11-24 18:24:08] restart monitor
+[2026-11-24 18:24:08] boot up=22s
+[2026-11-24 18:24:08] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-24 18:28:34] restart monitor
+[2026-11-24 18:28:34] boot up=23s
+[2026-11-24 18:28:34] ssid_change '__init__' -> 'SDZX' up=23s
+[2026-11-25 07:56:03] restart monitor
+[2026-11-25 07:56:03] boot up=22s
+[2026-11-25 07:56:03] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-25 08:50:28] restart monitor
+[2026-11-25 08:50:28] boot up=23s
+[2026-11-25 08:50:28] ssid_change '__init__' -> 'SDZX' up=23s
+[2026-11-25 12:42:51] restart monitor
+[2026-11-25 12:42:51] boot up=22s
+[2026-11-25 12:42:51] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-25 12:44:54] ssid_change 'SDZX' -> '' up=145s
+[2026-11-25 13:03:39] restart monitor
+[2026-11-25 13:03:39] boot up=22s
+[2026-11-25 13:03:39] ssid_change '__init__' -> '' up=22s
+[2026-11-25 13:04:39] ssid_change '' -> 'SDZX' up=82s
+[2026-11-25 13:06:32] restart monitor
+[2026-11-25 13:06:32] boot up=22s
+[2026-11-25 13:06:32] ssid_change '__init__' -> '' up=22s
+[2026-11-25 17:55:13] restart monitor
+[2026-11-25 17:55:14] boot up=22s
+[2026-11-25 17:55:14] ssid_change '__init__' -> '' up=22s
+[2026-11-25 18:55:30] restart monitor
+[2026-11-25 18:55:30] boot up=22s
+[2026-11-25 18:55:30] ssid_change '__init__' -> '' up=22s
+[2026-11-25 18:56:00] ssid_change '' -> 'SDZX' up=52s
+[2026-11-25 19:01:26] restart monitor
+[2026-11-25 19:01:26] boot up=22s
+[2026-11-25 19:01:26] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-25 20:23:02] ssid_change 'SDZX' -> '' up=4916s
+[2026-11-25 20:23:32] ssid_change '' -> 'SDZX' up=4946s
+[2026-11-25 20:42:41] ssid_change 'SDZX' -> '' up=6094s
+[2026-11-25 20:43:11] ssid_change '' -> 'SDZX' up=6125s
+[2026-11-26 09:56:57] restart monitor
+[2026-11-26 09:56:57] boot up=22s
+[2026-11-26 09:56:57] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-26 12:37:54] ssid_change 'SDZX' -> '' up=9676s
+[2026-11-26 12:39:03] ssid_change '' -> 'SDZX' up=9744s
+[2026-11-26 13:19:34] ssid_change 'SDZX' -> '' up=12176s
+[2026-11-26 13:20:04] ssid_change '' -> 'SDZX' up=12207s
+[2026-11-26 18:45:14] restart monitor
+[2026-11-26 18:45:14] boot up=22s
+[2026-11-26 18:45:14] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-26 20:35:29] restart monitor
+[2026-11-26 20:35:29] boot up=24s
+[2026-11-26 20:35:29] ssid_change '__init__' -> 'SDZX' up=24s
+[2026-11-26 21:40:21] restart monitor
+[2026-11-26 21:40:21] boot up=22s
+[2026-11-26 21:40:21] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-27 07:28:21] restart monitor
+[2026-11-27 07:28:21] boot up=22s
+[2026-11-27 07:28:21] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-27 07:31:05] restart monitor
+[2026-11-27 07:31:05] boot up=22s
+[2026-11-27 07:31:05] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-27 08:51:55] restart monitor
+[2026-11-27 08:51:55] boot up=22s
+[2026-11-27 08:51:55] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-27 08:56:37] restart monitor
+[2026-11-27 08:56:37] boot up=23s
+[2026-11-27 08:56:37] ssid_change '__init__' -> 'SDZX' up=23s
+[2026-11-27 10:28:18] restart monitor
+[2026-11-27 10:28:18] boot up=22s
+[2026-11-27 10:28:18] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-27 11:55:44] ssid_change 'SDZX' -> '' up=5269s
+[2026-11-27 11:56:15] ssid_change '' -> 'SDZX' up=5299s
+[2026-11-27 12:06:38] ssid_change 'SDZX' -> '' up=5922s
+[2026-11-27 12:07:09] ssid_change '' -> 'SDZX' up=5953s
+[2026-11-27 12:10:14] ssid_change 'SDZX' -> '' up=6138s
+[2026-11-27 12:10:45] ssid_change '' -> 'SDZX' up=6169s
+[2026-11-27 12:11:25] ssid_change 'SDZX' -> '' up=6209s
+[2026-11-27 12:11:55] ssid_change '' -> 'SDZX' up=6239s
+[2026-11-27 13:16:39] ssid_change 'SDZX' -> '' up=10123s
+[2026-11-27 13:17:10] ssid_change '' -> 'SDZX' up=10153s
+[2026-11-27 14:24:04] restart monitor
+[2026-11-27 14:24:04] boot up=22s
+[2026-11-27 14:24:04] ssid_change '__init__' -> 'SDZX' up=22s
+[2026-11-27 15:24:41] restart monitor
+[2026-11-27 15:24:41] boot up=23s
+[2026-11-27 15:24:41] ssid_change '__init__' -> 'SDZX' up=23s
+[2026-11-27 19:00:27] restart monitor
+[2026-11-27 19:00:27] boot up=20s
+[2026-11-27 19:00:27] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=20s
+[2026-11-27 19:06:08] ssid_change '<WIFI_SSID_5G>' -> '<WIFI_SSID>' up=361s
+[2026-11-27 19:18:01] ssid_change '<WIFI_SSID>' -> '<WIFI_SSID_5G>' up=1074s
+[2026-11-27 20:23:09] restart monitor
+[2026-11-27 20:23:09] boot up=20s
+[2026-11-27 20:23:09] ssid_change '__init__' -> '<WIFI_SSID_5G>' up=20s
